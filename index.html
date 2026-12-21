@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>台灣鳥類 LLM Wiki 暨互動棲地地圖</title>
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Leaflet.js -->
+  <link
+    rel="stylesheet"
+    href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+    crossorigin=""
+  />
+  <script
+    src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+    crossorigin=""
+  ></script>
+  <!-- marked.js（用於將 Markdown 渲染為 HTML） -->
+  <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+  <style>
+    html, body { height: 100%; margin: 0; }
+    #map { height: 100%; width: 100%; }
+
+    /* Wiki 側邊欄排版樣式 */
+    .wiki-body h1 { font-size: 1.35rem; font-weight: 700; color: #065f46; margin-bottom: 0.5rem; }
+    .wiki-body h2 { font-size: 1.05rem; font-weight: 700; color: #1e293b; border-bottom: 1px solid #e2e8f0; padding-bottom: 0.25rem; margin-top: 1.1rem; margin-bottom: 0.4rem; }
+    .wiki-body h3 { font-size: 0.95rem; font-weight: 600; color: #334155; margin-top: 0.75rem; margin-bottom: 0.25rem; }
+    .wiki-body ul { list-style: disc; padding-left: 1.25rem; margin-bottom: 0.5rem; }
+    .wiki-body li { margin-bottom: 0.25rem; line-height: 1.55; }
+    .wiki-body p { margin-bottom: 0.5rem; line-height: 1.6; }
+    .wiki-body blockquote { border-left: 3px solid #cbd5e1; padding-left: 0.75rem; color: #475569; margin: 0.5rem 0; }
+    .wiki-link { background: #ecfdf5; color: #047857; padding: 1px 5px; border-radius: 4px; font-weight: 500; font-size: 0.92em; }
+    .wiki-warning { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 0.75rem; border-radius: 0.375rem; margin: 0.75rem 0; font-size: 0.85rem; color: #78350f; }
+    .wiki-warning p:last-child, .wiki-warning ul:last-child { margin-bottom: 0; }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-800 flex flex-col h-screen overflow-hidden">
+
+  <!-- 頂部導覽列 -->
+  <header class="bg-emerald-800 text-white px-5 py-3 shadow-md flex items-center justify-between z-30">
+    <div>
+      <h1 class="text-lg font-bold tracking-wide">台灣鳥類 LLM Wiki · 互動棲地地圖</h1>
+      <p class="text-xs text-emerald-100">資料來源：habitats.geojson ＋ species/*.md（點擊標記檢視完整 Wiki）</p>
+    </div>
+    <div id="count-badge" class="bg-emerald-700 text-emerald-50 text-xs font-semibold px-3 py-1.5 rounded-full">
+      載入中...
+    </div>
+  </header>
+
+  <!-- 主體：左側篩選清單 + 中間地圖 + 右側 Wiki 側邊欄 -->
+  <div class="flex flex-1 overflow-hidden">
+
+    <!-- 左側邊欄 -->
+    <aside class="w-80 bg-white border-r border-slate-200 flex flex-col shadow-sm z-10 shrink-0">
+      <div class="p-4 border-b border-slate-200 space-y-3">
+        <!-- 關鍵字搜尋 -->
+        <div>
+          <label class="block text-xs font-semibold text-slate-600 mb-1">搜尋鳥種或棲地</label>
+          <input
+            id="search-input"
+            type="text"
+            placeholder="例如：台灣藍鵲、鹿谷鄉..."
+            class="w-full px-3 py-1.5 text-sm border border-slate-300 rounded-md focus:outline-none focus:ring-2 focus:ring-emerald-500"
+          />
+        </div>
+
+        <!-- 居留型態篩選 -->
+        <div>
+          <label class="block text-xs font-semibold text-slate-600 mb-1">居留型態</label>
+          <select
+            id="status-filter"
+            class="w-full px-3 py-1.5 text-sm border border-slate-300 rounded-md bg-white focus:outline-none focus:ring-2 focus:ring-emerald-500"
+          >
+            <option value="ALL">全部型態</option>
+          </select>
+        </div>
+
+        <!-- 月份篩選 -->
+        <div>
+          <label class="block text-xs font-semibold text-slate-600 mb-1">高峰月份</label>
+          <select
+            id="month-filter"
+            class="w-full px-3 py-1.5 text-sm border border-slate-300 rounded-md bg-white focus:outline-none focus:ring-2 focus:ring-emerald-500"
+          >
+            <option value="ALL">全年（不限月份）</option>
+            <option value="1">1 月</option>
+            <option value="2">2 月</option>
+            <option value="3">3 月</option>
+            <option value="4">4 月</option>
+            <option value="5">5 月</option>
+            <option value="6">6 月</option>
+            <option value="7">7 月</option>
+            <option value="8">8 月</option>
+            <option value="9">9 月</option>
+            <option value="10">10 月</option>
+            <option value="11">11 月</option>
+            <option value="12">12 月</option>
+          </select>
+        </div>
+
+        <button
+          id="reset-btn"
+          class="w-full py-1.5 text-xs font-medium text-emerald-700 bg-emerald-50 hover:bg-emerald-100 rounded-md transition"
+        >
+          重設所有篩選條件
+        </button>
+      </div>
+
+      <!-- 圖例 -->
+      <div class="px-4 py-2 bg-slate-50 border-b border-slate-200 flex flex-wrap gap-x-3 gap-y-1 text-[11px] text-slate-600">
+        <span class="flex items-center gap-1"><span class="w-2.5 h-2.5 rounded-full bg-emerald-600 inline-block"></span>留鳥</span>
+        <span class="flex items-center gap-1"><span class="w-2.5 h-2.5 rounded-full bg-amber-500 inline-block"></span>夏候鳥</span>
+        <span class="flex items-center gap-1"><span class="w-2.5 h-2.5 rounded-full bg-sky-600 inline-block"></span>冬候鳥</span>
+        <span class="flex items-center gap-1"><span class="w-2.5 h-2.5 rounded-full bg-purple-600 inline-block"></span>過境鳥</span>
+        <span class="flex items-center gap-1"><span class="w-2.5 h-2.5 rounded-full bg-slate-500 inline-block"></span>其他</span>
+      </div>
+
+      <!-- 棲地清單 -->
+      <div id="feature-list" class="flex-1 overflow-y-auto p-3 space-y-2">
+        <!-- 由 JS 動態填入 -->
+      </div>
+    </aside>
+
+    <!-- 中間地圖容器 -->
+    <main class="flex-1 relative min-w-0">
+      <div id="map"></div>
+    </main>
+
+    <!-- 右側可收合 Wiki 側邊欄 -->
+    <aside id="wiki-panel" class="w-96 bg-white border-l border-slate-200 shadow-lg flex flex-col hidden z-20 shrink-0">
+      <div class="px-4 py-3 bg-emerald-50 border-b border-emerald-100 flex items-center justify-between">
+        <h2 id="wiki-title" class="font-bold text-emerald-900 truncate pr-2">鳥種 Wiki</h2>
+        <button id="close-wiki" class="text-slate-500 hover:text-slate-800 text-xl leading-none px-1" title="關閉側邊欄">&times;</button>
+      </div>
+      <div id="wiki-content" class="wiki-body flex-1 overflow-y-auto p-4 text-sm text-slate-700">
+        點擊地圖標記以查看詳細生態 Wiki...
+      </div>
+    </aside>
+  </div>
+
+  <script>
+    // 1. 初始化地圖（中心點設在台灣）
+    const map = L.map("map").setView([23.8, 121.0], 7);
+
+    L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", {
+      attribution: "&copy; OpenStreetMap contributors",
+      maxZoom: 18,
+    }).addTo(map);
+
+    // 居留型態對應顏色
+    const STATUS_COLORS = {
+      "留鳥": "#059669",
+      "夏候鳥": "#f59e0b",
+      "冬候鳥": "#0284c7",
+      "過境鳥": "#9333ea",
+      "迷鳥": "#e11d48",
+    };
+
+    const markerLayer = L.layerGroup().addTo(map);
+    let allFeatures = [];
+
+    const searchInput = document.getElementById("search-input");
+    const statusFilter = document.getElementById("status-filter");
+    const monthFilter = document.getElementById("month-filter");
+    const resetBtn = document.getElementById("reset-btn");
+    const countBadge = document.getElementById("count-badge");
+    const featureList = document.getElementById("feature-list");
+
+    const wikiPanel = document.getElementById("wiki-panel");
+    const wikiTitle = document.getElementById("wiki-title");
+    const wikiContent = document.getElementById("wiki-content");
+
+    document.getElementById("close-wiki").addEventListener("click", () => {
+      wikiPanel.classList.add("hidden");
+      setTimeout(() => map.invalidateSize(), 200);
+    });
+
+    // 開啟並渲染右側 Wiki 內容
+    async function openWiki(props) {
+      wikiPanel.classList.remove("hidden");
+      wikiTitle.textContent = `${props.name_zh || "未命名鳥種"}｜Wiki 條目`;
+      setTimeout(() => map.invalidateSize(), 200);
+
+      if (!props.md_path) {
+        wikiContent.innerHTML = `<p class="text-amber-700 text-xs bg-amber-50 p-3 rounded border border-amber-200">此點位尚未包含 <code>md_path</code> 欄位，請確認 <code>md_to_geojson.py</code> 已加上 <code>"md_path": f"species/{md_file.name}"</code> 並重新產生 GeoJSON。</p>`;
+        return;
+      }
+
+      wikiContent.innerHTML = `<p class="text-slate-400 text-xs">載入 ${props.md_path} 中...</p>`;
+
+      try {
+        const res = await fetch(encodeURI(props.md_path));
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        let md = await res.text();
+
+        // 1. 移除開頭的 YAML Frontmatter (--- ... ---)
+        md = md.replace(/^---\s*[\s\S]*?---\s*/, "");
+
+        // 2. 將 Obsidian 雙向連結 [[名稱]] 轉成漂亮標籤
+        md = md.replace(/\[\[([^\]]+)\]\]/g, '<span class="wiki-link">$1</span>');
+
+        // 3. 將 > [!WARNING] 學術爭議區塊轉成醒目黃底框
+        md = md.replace(
+          /> \[!WARNING\]\s*(.*)(?:\r?\n>.*)*/g,
+          (block) => {
+            const clean = block
+              .replace(/^>\s?\[!WARNING\]\s*/gm, "⚠️ ")
+              .replace(/^>\s?/gm, "");
+            return `\n<div class="wiki-warning">\n\n${clean}\n\n</div>\n`;
+          }
+        );
+
+        // 4. 渲染 Markdown HTML
+        wikiContent.innerHTML = marked.parse(md);
+      } catch (err) {
+        wikiContent.innerHTML = `
+          <div class="p-3 bg-red-50 border border-red-200 rounded-md text-xs text-red-700">
+            <p class="font-bold mb-1">無法讀取 Wiki 檔案</p>
+            <p>路徑：<code>${props.md_path}</code></p>
+            <p class="mt-1">${err.message}</p>
+          </div>
+        `;
+      }
+    }
+
+    // 2. 載入 habitats.geojson
+    fetch("./habitats.geojson")
+      .then((res) => {
+        if (!res.ok) throw new Error(`無法載入 habitats.geojson (HTTP ${res.status})`);
+        return res.json();
+      })
+      .then((data) => {
+        allFeatures = data.features || [];
+
+        // 動態建立居留型態下拉選單
+        const statuses = [...new Set(allFeatures.map((f) => f.properties.status_tw).filter(Boolean))];
+        statuses.forEach((st) => {
+          const opt = document.createElement("option");
+          opt.value = st;
+          opt.textContent = st;
+          statusFilter.appendChild(opt);
+        });
+
+        render();
+      })
+      .catch((err) => {
+        countBadge.textContent = "載入失敗";
+        featureList.innerHTML = `
+          <div class="p-3 bg-red-50 border border-red-200 rounded-md text-xs text-red-700">
+            <p class="font-bold mb-1">無法讀取 habitats.geojson</p>
+            <p>${err.message}</p>
+            <p class="mt-2 text-slate-600">請確認是透過本地伺服器（如 <code>py -m http.server 8000</code>）開啟網頁，不要直接雙擊打開 HTML。</p>
+          </div>
+        `;
+      });
+
+    // 3. 篩選與渲染
+    function render() {
+      const keyword = searchInput.value.trim().toLowerCase();
+      const selectedStatus = statusFilter.value;
+      const selectedMonth = monthFilter.value === "ALL" ? null : parseInt(monthFilter.value, 10);
+
+      const filtered = allFeatures.filter((f) => {
+        const p = f.properties;
+        const matchKeyword =
+          !keyword ||
+          (p.name_zh && p.name_zh.toLowerCase().includes(keyword)) ||
+          (p.habitat && p.habitat.toLowerCase().includes(keyword)) ||
+          (p.id && p.id.toLowerCase().includes(keyword));
+
+        const matchStatus = selectedStatus === "ALL" || p.status_tw === selectedStatus;
+        const matchMonth =
+          selectedMonth === null ||
+          (Array.isArray(p.peak_months) && p.peak_months.includes(selectedMonth));
+
+        return matchKeyword && matchStatus && matchMonth;
+      });
+
+      markerLayer.clearLayers();
+      featureList.innerHTML = "";
+      countBadge.textContent = `顯示 ${filtered.length} / ${allFeatures.length} 個棲點`;
+
+      if (filtered.length === 0) {
+        featureList.innerHTML = `<p class="text-xs text-slate-400 text-center py-8">找不到符合條件的棲地紀錄</p>`;
+        return;
+      }
+
+      const bounds = [];
+
+      filtered.forEach((f) => {
+        const p = f.properties;
+        const [lon, lat] = f.geometry.coordinates;
+        const color = STATUS_COLORS[p.status_tw] || "#64748b";
+        const monthsText = Array.isArray(p.peak_months) && p.peak_months.length
+          ? p.peak_months.join("、") + " 月"
+          : "待補充";
+
+        // 建立圓點 Marker
+        const marker = L.circleMarker([lat, lon], {
+          radius: 8,
+          fillColor: color,
+          color: "#ffffff",
+          weight: 2,
+          opacity: 1,
+          fillOpacity: 0.9,
+        }).addTo(markerLayer);
+
+        const popupHtml = `
+          <div class="min-w-[180px] text-sm leading-relaxed">
+            <div class="font-bold text-slate-800 text-base">${p.name_zh || "未命名鳥種"}</div>
+            <div class="text-xs text-slate-500 italic mb-1.5">${(p.id || "").replace(/_/g, " ")}</div>
+            <div class="space-y-0.5 text-xs text-slate-700">
+              <div><span class="font-semibold">棲地：</span>${p.habitat || "未標註"}</div>
+              <div><span class="font-semibold">居留型態：</span>
+                <span class="px-1.5 py-0.5 rounded text-white text-[11px]" style="background:${color}">${p.status_tw || "未知"}</span>
+              </div>
+              <div><span class="font-semibold">高峰月份：</span>${monthsText}</div>
+              <div class="text-slate-400 pt-1">座標：${lat.toFixed(4)}, ${lon.toFixed(4)}</div>
+            </div>
+          </div>
+        `;
+        marker.bindPopup(popupHtml);
+        marker.on("click", () => openWiki(p));
+        bounds.push([lat, lon]);
+
+        // 建立左側清單卡片
+        const card = document.createElement("button");
+        card.className = "w-full text-left p-2.5 rounded-lg border border-slate-200 hover:border-emerald-400 hover:bg-emerald-50/40 transition";
+        card.innerHTML = `
+          <div class="flex items-center justify-between">
+            <span class="font-semibold text-sm text-slate-800">${p.name_zh || "未命名鳥種"}</span>
+            <span class="text-[10px] px-1.5 py-0.5 rounded-full text-white" style="background:${color}">${p.status_tw || "未知"}</span>
+          </div>
+          <div class="text-xs text-slate-600 mt-1">${p.habitat || "未標註棲地"}</div>
+          <div class="text-[11px] text-slate-400 mt-0.5">高峰：${monthsText}</div>
+        `;
+        card.addEventListener("click", () => {
+          map.setView([lat, lon], 12, { animate: true });
+          marker.openPopup();
+          openWiki(p);
+        });
+        featureList.appendChild(card);
+      });
+
+      if (bounds.length > 0) {
+        map.fitBounds(bounds, { padding: [40, 40], maxZoom: 11 });
+      }
+    }
+
+    // 4. 綁定事件
+    searchInput.addEventListener("input", render);
+    statusFilter.addEventListener("change", render);
+    monthFilter.addEventListener("change", render);
+    resetBtn.addEventListener("click", () => {
+      searchInput.value = "";
+      statusFilter.value = "ALL";
+      monthFilter.value = "ALL";
+      render();
+    });
+  </script>
+</body>
+</html>

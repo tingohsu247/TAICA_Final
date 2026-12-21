@@ -1,0 +1,695 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.532,
+          25.0569
+        ]
+      },
+      "properties": {
+        "id": "Psilopogon_nuchalis",
+        "name_zh": "五色鳥",
+        "status_tw": "留鳥",
+        "peak_months": [
+          3,
+          4,
+          5
+        ],
+        "habitat": "台北",
+        "season": "全年",
+        "md_path": "species/五色鳥.md"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.5365,
+          25.1764
+        ]
+      },
+      "properties": {
+        "id": "Psilopogon_nuchalis",
+        "name_zh": "五色鳥",
+        "status_tw": "留鳥",
+        "peak_months": [
+          3,
+          4,
+          5
+        ],
+        "habitat": "陽明山國家公園",
+        "season": "全年",
+        "md_path": "species/五色鳥.md"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.2996,
+          22.6825
+        ]
+      },
+      "properties": {
+        "id": "Psilopogon_nuchalis",
+        "name_zh": "五色鳥",
+        "status_tw": "留鳥",
+        "peak_months": [
+          3,
+          4,
+          5
+        ],
+        "habitat": "洲仔重要濕地",
+        "season": "全年",
+        "md_path": "species/五色鳥.md"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4669,
+          22.8832
+        ]
+      },
+      "properties": {
+        "id": "Psilopogon_nuchalis",
+        "name_zh": "五色鳥",
+        "status_tw": "留鳥",
+        "peak_months": [
+          3,
+          4,
+          5
+        ],
+        "habitat": "高雄",
+        "season": "全年",
+        "md_path": "species/五色鳥.md"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.9978,
+          24.5275
+        ]
+      },
+      "properties": {
+        "id": "Psilopogon_nuchalis",
+        "name_zh": "五色鳥",
+        "status_tw": "留鳥",
+        "peak_months": [
+          3,
+          4,
+          5
+        ],
+        "habitat": "苗栗縣南庄鄉",
+        "season": "全年",
+        "md_path": "species/五色鳥.md"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.3055,
+          24.4636
+        ]
+      },
+      "properties": {
+        "id": "Acridotheres_cristatellus",
+        "name_zh": "八哥",
+        "status_tw": "留鳥",
+        "peak_months": [
+          4,
+          5,
+          12
+        ],
+        "habitat": "金門縣金寧鄉",
+        "season": "全年",
+        "md_path": "species/八哥.md"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.4756,
+          25.121
+        ]
+      },
+      "properties": {
+        "id": "Acridotheres_cristatellus",
+        "name_zh": "八哥",
+        "status_tw": "留鳥",
+        "peak_months": [
+          4,
+          5,
+          12
+        ],
+        "habitat": "台北市北投區",
+        "season": "全年",
+        "md_path": "species/八哥.md"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.4015,
+          24.4739
+        ]
+      },
+      "properties": {
+        "id": "Acridotheres_cristatellus",
+        "name_zh": "八哥",
+        "status_tw": "留鳥",
+        "peak_months": [
+          4,
+          5,
+          12
+        ],
+        "habitat": "金門縣金沙鎮",
+        "season": "全年",
+        "md_path": "species/八哥.md"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.3882,
+          24.4479
+        ]
+      },
+      "properties": {
+        "id": "Acridotheres_cristatellus",
+        "name_zh": "八哥",
+        "status_tw": "留鳥",
+        "peak_months": [
+          4,
+          5,
+          12
+        ],
+        "habitat": "金門縣金湖鎮",
+        "season": "全年",
+        "md_path": "species/八哥.md"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.3011,
+          24.4186
+        ]
+      },
+      "properties": {
+        "id": "Acridotheres_cristatellus",
+        "name_zh": "八哥",
+        "status_tw": "留鳥",
+        "peak_months": [
+          4,
+          5,
+          12
+        ],
+        "habitat": "金門縣金城鎮",
+        "season": "全年",
+        "md_path": "species/八哥.md"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.5709,
+          25.0716
+        ]
+      },
+      "properties": {
+        "id": "Urocissa_caerulea",
+        "name_zh": "台灣藍鵲",
+        "status_tw": "留鳥",
+        "peak_months": [
+          3,
+          4,
+          5
+        ],
+        "habitat": "台北",
+        "season": "全年",
+        "md_path": "species/台灣藍鵲.md"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.5302,
+          25.17
+        ]
+      },
+      "properties": {
+        "id": "Urocissa_caerulea",
+        "name_zh": "台灣藍鵲",
+        "status_tw": "留鳥",
+        "peak_months": [
+          3,
+          4,
+          5
+        ],
+        "habitat": "陽明山國家公園",
+        "season": "全年",
+        "md_path": "species/台灣藍鵲.md"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.5509,
+          24.9441
+        ]
+      },
+      "properties": {
+        "id": "Urocissa_caerulea",
+        "name_zh": "台灣藍鵲",
+        "status_tw": "留鳥",
+        "peak_months": [
+          3,
+          4,
+          5
+        ],
+        "habitat": "台北",
+        "season": "全年",
+        "md_path": "species/台灣藍鵲.md"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.5317,
+          24.9291
+        ]
+      },
+      "properties": {
+        "id": "Urocissa_caerulea",
+        "name_zh": "台灣藍鵲",
+        "status_tw": "留鳥",
+        "peak_months": [
+          3,
+          4,
+          5
+        ],
+        "habitat": "新北市新店區",
+        "season": "全年",
+        "md_path": "species/台灣藍鵲.md"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.9153,
+          25.0107
+        ]
+      },
+      "properties": {
+        "id": "Urocissa_caerulea",
+        "name_zh": "台灣藍鵲",
+        "status_tw": "留鳥",
+        "peak_months": [
+          3,
+          4,
+          5
+        ],
+        "habitat": "新北市貢寮區",
+        "season": "全年",
+        "md_path": "species/台灣藍鵲.md"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.2103,
+          22.8389
+        ]
+      },
+      "properties": {
+        "id": "Nycticorax_nycticorax",
+        "name_zh": "夜鷺",
+        "status_tw": "留鳥",
+        "peak_months": [
+          1,
+          4,
+          12
+        ],
+        "habitat": "永安重要濕地",
+        "season": "全年",
+        "md_path": "species/夜鷺.md"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.7295,
+          24.4643
+        ]
+      },
+      "properties": {
+        "id": "Nycticorax_nycticorax",
+        "name_zh": "夜鷺",
+        "status_tw": "留鳥",
+        "peak_months": [
+          1,
+          4,
+          12
+        ],
+        "habitat": "苗栗縣通霄鎮",
+        "season": "全年",
+        "md_path": "species/夜鷺.md"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.5256,
+          25.0313
+        ]
+      },
+      "properties": {
+        "id": "Nycticorax_nycticorax",
+        "name_zh": "夜鷺",
+        "status_tw": "留鳥",
+        "peak_months": [
+          1,
+          4,
+          12
+        ],
+        "habitat": "台北市",
+        "season": "全年",
+        "md_path": "species/夜鷺.md"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.8032,
+          24.5521
+        ]
+      },
+      "properties": {
+        "id": "Nycticorax_nycticorax",
+        "name_zh": "夜鷺",
+        "status_tw": "留鳥",
+        "peak_months": [
+          1,
+          4,
+          12
+        ],
+        "habitat": "苗栗縣苗栗市",
+        "season": "全年",
+        "md_path": "species/夜鷺.md"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.1951,
+          22.8836
+        ]
+      },
+      "properties": {
+        "id": "Nycticorax_nycticorax",
+        "name_zh": "夜鷺",
+        "status_tw": "留鳥",
+        "peak_months": [
+          1,
+          4,
+          12
+        ],
+        "habitat": "茄萣濕地",
+        "season": "全年",
+        "md_path": "species/夜鷺.md"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.0885,
+          24.4623
+        ]
+      },
+      "properties": {
+        "id": "Anous_stolidus",
+        "name_zh": "玄燕鷗",
+        "status_tw": "夏候鳥",
+        "peak_months": [
+          5,
+          7,
+          9
+        ],
+        "habitat": "宜蘭縣",
+        "season": "夏季",
+        "md_path": "species/玄燕鷗.md"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.44,
+          23.2914
+        ]
+      },
+      "properties": {
+        "id": "Anous_stolidus",
+        "name_zh": "玄燕鷗",
+        "status_tw": "夏候鳥",
+        "peak_months": [
+          5,
+          7,
+          9
+        ],
+        "habitat": "澎湖縣望安鄉",
+        "season": "夏季",
+        "md_path": "species/玄燕鷗.md"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.496,
+          23.4107
+        ]
+      },
+      "properties": {
+        "id": "Anous_stolidus",
+        "name_zh": "玄燕鷗",
+        "status_tw": "夏候鳥",
+        "peak_months": [
+          5,
+          7,
+          9
+        ],
+        "habitat": "澎湖縣",
+        "season": "夏季",
+        "md_path": "species/玄燕鷗.md"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.0531,
+          23.1
+        ]
+      },
+      "properties": {
+        "id": "Anous_stolidus",
+        "name_zh": "玄燕鷗",
+        "status_tw": "夏候鳥",
+        "peak_months": [
+          5,
+          7,
+          9
+        ],
+        "habitat": "台南市七股區",
+        "season": "夏季",
+        "md_path": "species/玄燕鷗.md"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.291,
+          22.142
+        ]
+      },
+      "properties": {
+        "id": "Anous_stolidus",
+        "name_zh": "玄燕鷗",
+        "status_tw": "夏候鳥",
+        "peak_months": [
+          5,
+          7,
+          9
+        ],
+        "habitat": "台東縣",
+        "season": "夏季",
+        "md_path": "species/玄燕鷗.md"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.2103,
+          22.8385
+        ]
+      },
+      "properties": {
+        "id": "Ardea_cinerea",
+        "name_zh": "蒼鷺",
+        "status_tw": "冬候鳥",
+        "peak_months": [
+          1,
+          11,
+          12
+        ],
+        "habitat": "永安重要濕地",
+        "season": "冬季",
+        "md_path": "species/蒼鷺.md"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.4749,
+          25.1241
+        ]
+      },
+      "properties": {
+        "id": "Ardea_cinerea",
+        "name_zh": "蒼鷺",
+        "status_tw": "冬候鳥",
+        "peak_months": [
+          1,
+          11,
+          12
+        ],
+        "habitat": "台北市北投區",
+        "season": "冬季",
+        "md_path": "species/蒼鷺.md"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.7926,
+          24.728
+        ]
+      },
+      "properties": {
+        "id": "Ardea_cinerea",
+        "name_zh": "蒼鷺",
+        "status_tw": "冬候鳥",
+        "peak_months": [
+          1,
+          11,
+          12
+        ],
+        "habitat": "宜蘭",
+        "season": "冬季",
+        "md_path": "species/蒼鷺.md"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.9225,
+          25.0181
+        ]
+      },
+      "properties": {
+        "id": "Ardea_cinerea",
+        "name_zh": "蒼鷺",
+        "status_tw": "冬候鳥",
+        "peak_months": [
+          1,
+          11,
+          12
+        ],
+        "habitat": "新北市貢寮區",
+        "season": "冬季",
+        "md_path": "species/蒼鷺.md"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.4968,
+          25.0655
+        ]
+      },
+      "properties": {
+        "id": "Ardea_cinerea",
+        "name_zh": "蒼鷺",
+        "status_tw": "冬候鳥",
+        "peak_months": [
+          1,
+          11,
+          12
+        ],
+        "habitat": "台北",
+        "season": "冬季",
+        "md_path": "species/蒼鷺.md"
+      }
+    }
+  ]
+}

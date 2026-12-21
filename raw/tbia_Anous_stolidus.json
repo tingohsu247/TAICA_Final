@@ -1,0 +1,3020 @@
+{
+  "scientific_name": "Anous stolidus",
+  "year": 2025,
+  "source": "TBIA API V2",
+  "total_in_db": 665,
+  "total_fetched": 333,
+  "monthly_totals": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 48,
+    "5": 238,
+    "6": 35,
+    "7": 75,
+    "8": 56,
+    "9": 160,
+    "10": 53,
+    "11": 0,
+    "12": 0
+  },
+  "records": [
+    {
+      "month": 4,
+      "county": null,
+      "locality": null,
+      "lat": -16.4277275451,
+      "lon": 145.988517773,
+      "generalization": null,
+      "datasetName": "iNaturalist Research-grade Observations"
+    },
+    {
+      "month": 4,
+      "county": "宜蘭縣",
+      "locality": "宜蘭縣",
+      "lat": 24.48,
+      "lon": 122.02,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 4,
+      "county": null,
+      "locality": "宜蘭縣",
+      "lat": 24.47,
+      "lon": 122.17,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 4,
+      "county": null,
+      "locality": "宜蘭縣",
+      "lat": 24.47,
+      "lon": 122.17,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 4,
+      "county": "宜蘭縣",
+      "locality": "宜蘭縣",
+      "lat": 24.48,
+      "lon": 122.02,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 4,
+      "county": null,
+      "locality": "宜蘭縣",
+      "lat": 24.47,
+      "lon": 122.17,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 4,
+      "county": null,
+      "locality": "宜蘭縣",
+      "lat": 24.47,
+      "lon": 122.17,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 4,
+      "county": "宜蘭縣",
+      "locality": "宜蘭縣",
+      "lat": 24.48,
+      "lon": 122.02,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 4,
+      "county": null,
+      "locality": "宜蘭縣",
+      "lat": 24.47,
+      "lon": 122.17,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 4,
+      "county": "宜蘭縣",
+      "locality": "宜蘭縣",
+      "lat": 24.48,
+      "lon": 122.02,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 4,
+      "county": "宜蘭縣",
+      "locality": "宜蘭縣",
+      "lat": 24.48,
+      "lon": 122.02,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 4,
+      "county": null,
+      "locality": "宜蘭縣",
+      "lat": 24.47,
+      "lon": 122.17,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 4,
+      "county": null,
+      "locality": "宜蘭縣",
+      "lat": 24.47,
+      "lon": 122.17,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 4,
+      "county": "宜蘭縣",
+      "locality": "宜蘭縣",
+      "lat": 24.48,
+      "lon": 122.02,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 4,
+      "county": null,
+      "locality": "宜蘭縣",
+      "lat": 24.47,
+      "lon": 122.17,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 4,
+      "county": null,
+      "locality": "宜蘭縣",
+      "lat": 24.47,
+      "lon": 122.17,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 4,
+      "county": null,
+      "locality": "宜蘭縣",
+      "lat": 24.47,
+      "lon": 122.17,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 4,
+      "county": "宜蘭縣",
+      "locality": "宜蘭縣",
+      "lat": 24.48,
+      "lon": 122.02,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 4,
+      "county": null,
+      "locality": "宜蘭縣",
+      "lat": 24.47,
+      "lon": 122.17,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 4,
+      "county": "宜蘭縣",
+      "locality": "宜蘭縣",
+      "lat": 24.48,
+      "lon": 122.02,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 4,
+      "county": null,
+      "locality": "宜蘭縣",
+      "lat": 24.47,
+      "lon": 122.17,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 4,
+      "county": "宜蘭縣",
+      "locality": "宜蘭縣",
+      "lat": 24.48,
+      "lon": 122.02,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 4,
+      "county": "宜蘭縣",
+      "locality": "宜蘭縣",
+      "lat": 24.48,
+      "lon": 122.02,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 4,
+      "county": "宜蘭縣",
+      "locality": "宜蘭縣",
+      "lat": 24.4837306,
+      "lon": 122.0264169,
+      "generalization": null,
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 4,
+      "county": null,
+      "locality": "宜蘭縣",
+      "lat": 24.47,
+      "lon": 122.17,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 4,
+      "county": "宜蘭縣",
+      "locality": "宜蘭縣",
+      "lat": 24.48,
+      "lon": 122.02,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 4,
+      "county": null,
+      "locality": "宜蘭縣",
+      "lat": 24.47,
+      "lon": 122.17,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 4,
+      "county": "宜蘭縣",
+      "locality": "宜蘭縣",
+      "lat": 24.48,
+      "lon": 122.02,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 4,
+      "county": null,
+      "locality": "宜蘭縣",
+      "lat": 24.49,
+      "lon": 122.12,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 4,
+      "county": "宜蘭縣",
+      "locality": "宜蘭縣",
+      "lat": 24.48,
+      "lon": 122.02,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 4,
+      "county": "宜蘭縣",
+      "locality": "宜蘭縣",
+      "lat": 24.48,
+      "lon": 122.02,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 4,
+      "county": null,
+      "locality": "宜蘭縣",
+      "lat": 24.49,
+      "lon": 122.12,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 4,
+      "county": null,
+      "locality": "宜蘭縣",
+      "lat": 24.49,
+      "lon": 122.12,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 4,
+      "county": "宜蘭縣",
+      "locality": "宜蘭縣",
+      "lat": 24.48,
+      "lon": 122.02,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 4,
+      "county": null,
+      "locality": "宜蘭縣",
+      "lat": 24.49,
+      "lon": 122.12,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 4,
+      "county": null,
+      "locality": "宜蘭縣",
+      "lat": 24.49,
+      "lon": 122.12,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 4,
+      "county": null,
+      "locality": "宜蘭縣",
+      "lat": 24.49,
+      "lon": 122.12,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 4,
+      "county": "宜蘭縣",
+      "locality": "宜蘭縣",
+      "lat": 24.48,
+      "lon": 122.02,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 4,
+      "county": null,
+      "locality": "宜蘭縣",
+      "lat": 24.49,
+      "lon": 122.12,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 4,
+      "county": "宜蘭縣",
+      "locality": "宜蘭縣",
+      "lat": 24.48,
+      "lon": 122.02,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 4,
+      "county": null,
+      "locality": "宜蘭縣",
+      "lat": 24.49,
+      "lon": 122.12,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 4,
+      "county": "宜蘭縣",
+      "locality": "宜蘭縣",
+      "lat": 24.48,
+      "lon": 122.02,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 4,
+      "county": null,
+      "locality": "宜蘭縣",
+      "lat": 24.49,
+      "lon": 122.12,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 4,
+      "county": "宜蘭縣",
+      "locality": "宜蘭縣",
+      "lat": 24.48,
+      "lon": 122.02,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 4,
+      "county": "宜蘭縣",
+      "locality": "宜蘭縣",
+      "lat": 24.48,
+      "lon": 122.02,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 4,
+      "county": "宜蘭縣",
+      "locality": "宜蘭縣",
+      "lat": 24.48,
+      "lon": 122.02,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 4,
+      "county": null,
+      "locality": "宜蘭縣",
+      "lat": 24.47,
+      "lon": 122.17,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 4,
+      "county": null,
+      "locality": "宜蘭縣",
+      "lat": 24.49,
+      "lon": 122.12,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 5,
+      "county": null,
+      "locality": "Palau",
+      "lat": 7.5000958189,
+      "lon": 134.624769117,
+      "generalization": null,
+      "datasetName": "iNaturalist Research-grade Observations"
+    },
+    {
+      "month": 5,
+      "county": null,
+      "locality": "Palau",
+      "lat": 7.5124683609,
+      "lon": 134.6046146376,
+      "generalization": null,
+      "datasetName": "iNaturalist Research-grade Observations"
+    },
+    {
+      "month": 5,
+      "county": "宜蘭縣",
+      "locality": "宜蘭縣",
+      "lat": 24.48,
+      "lon": 122.02,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 5,
+      "county": null,
+      "locality": "宜蘭縣",
+      "lat": 24.5,
+      "lon": 122.14,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 5,
+      "county": null,
+      "locality": "宜蘭縣",
+      "lat": 24.5,
+      "lon": 122.17,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 5,
+      "county": null,
+      "locality": "宜蘭縣",
+      "lat": 24.51,
+      "lon": 122.15,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 5,
+      "county": "宜蘭縣",
+      "locality": "宜蘭縣",
+      "lat": 24.48,
+      "lon": 122.02,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 5,
+      "county": "宜蘭縣",
+      "locality": "宜蘭縣",
+      "lat": 24.48,
+      "lon": 122.02,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 5,
+      "county": null,
+      "locality": "宜蘭縣",
+      "lat": 24.5,
+      "lon": 122.17,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 5,
+      "county": null,
+      "locality": "宜蘭縣",
+      "lat": 24.51,
+      "lon": 122.15,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 5,
+      "county": null,
+      "locality": "宜蘭縣",
+      "lat": 24.5,
+      "lon": 122.14,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 5,
+      "county": null,
+      "locality": "宜蘭縣",
+      "lat": 24.5,
+      "lon": 122.17,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 5,
+      "county": null,
+      "locality": "宜蘭縣",
+      "lat": 24.51,
+      "lon": 122.15,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 5,
+      "county": null,
+      "locality": "宜蘭縣",
+      "lat": 24.5,
+      "lon": 122.14,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 5,
+      "county": "宜蘭縣",
+      "locality": "宜蘭縣",
+      "lat": 24.48,
+      "lon": 122.02,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 5,
+      "county": "宜蘭縣",
+      "locality": "宜蘭縣",
+      "lat": 24.48,
+      "lon": 122.02,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 5,
+      "county": null,
+      "locality": "宜蘭縣",
+      "lat": 24.5,
+      "lon": 122.17,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 5,
+      "county": null,
+      "locality": "宜蘭縣",
+      "lat": 24.51,
+      "lon": 122.15,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 5,
+      "county": null,
+      "locality": "宜蘭縣",
+      "lat": 24.5,
+      "lon": 122.14,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 5,
+      "county": "宜蘭縣",
+      "locality": "宜蘭縣",
+      "lat": 24.48,
+      "lon": 122.02,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 5,
+      "county": null,
+      "locality": "宜蘭縣",
+      "lat": 24.5,
+      "lon": 122.17,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 5,
+      "county": null,
+      "locality": "宜蘭縣",
+      "lat": 24.51,
+      "lon": 122.15,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 5,
+      "county": "宜蘭縣",
+      "locality": "宜蘭縣",
+      "lat": 24.48,
+      "lon": 122.02,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 5,
+      "county": null,
+      "locality": "宜蘭縣",
+      "lat": 24.5,
+      "lon": 122.14,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 5,
+      "county": null,
+      "locality": "宜蘭縣",
+      "lat": 24.5,
+      "lon": 122.17,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 5,
+      "county": null,
+      "locality": "宜蘭縣",
+      "lat": 24.51,
+      "lon": 122.15,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 5,
+      "county": null,
+      "locality": "宜蘭縣",
+      "lat": 24.5,
+      "lon": 122.14,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 5,
+      "county": "宜蘭縣",
+      "locality": "宜蘭縣",
+      "lat": 24.48,
+      "lon": 122.02,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 5,
+      "county": null,
+      "locality": "宜蘭縣",
+      "lat": 24.51,
+      "lon": 122.15,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 5,
+      "county": "宜蘭縣",
+      "locality": "宜蘭縣",
+      "lat": 24.48,
+      "lon": 122.02,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 5,
+      "county": null,
+      "locality": "宜蘭縣",
+      "lat": 24.5,
+      "lon": 122.14,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 5,
+      "county": null,
+      "locality": "宜蘭縣",
+      "lat": 24.5,
+      "lon": 122.17,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 5,
+      "county": "宜蘭縣",
+      "locality": "宜蘭縣",
+      "lat": 24.48,
+      "lon": 122.02,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 5,
+      "county": null,
+      "locality": "宜蘭縣",
+      "lat": 24.5,
+      "lon": 122.14,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 5,
+      "county": null,
+      "locality": "宜蘭縣",
+      "lat": 24.51,
+      "lon": 122.15,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 5,
+      "county": null,
+      "locality": "宜蘭縣",
+      "lat": 24.5,
+      "lon": 122.17,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 5,
+      "county": null,
+      "locality": "宜蘭縣",
+      "lat": 24.5,
+      "lon": 122.17,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 5,
+      "county": null,
+      "locality": "宜蘭縣",
+      "lat": 24.51,
+      "lon": 122.15,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 5,
+      "county": null,
+      "locality": "宜蘭縣",
+      "lat": 24.5,
+      "lon": 122.14,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 5,
+      "county": "宜蘭縣",
+      "locality": "宜蘭縣",
+      "lat": 24.48,
+      "lon": 122.02,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 5,
+      "county": "宜蘭縣",
+      "locality": "宜蘭縣",
+      "lat": 24.48,
+      "lon": 122.02,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 5,
+      "county": null,
+      "locality": "宜蘭縣",
+      "lat": 24.5,
+      "lon": 122.17,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 5,
+      "county": null,
+      "locality": "宜蘭縣",
+      "lat": 24.51,
+      "lon": 122.15,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 5,
+      "county": null,
+      "locality": "宜蘭縣",
+      "lat": 24.5,
+      "lon": 122.14,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 5,
+      "county": "宜蘭縣",
+      "locality": "宜蘭縣",
+      "lat": 24.48,
+      "lon": 122.02,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 5,
+      "county": null,
+      "locality": "宜蘭縣",
+      "lat": 24.5,
+      "lon": 122.17,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 5,
+      "county": null,
+      "locality": "宜蘭縣",
+      "lat": 24.51,
+      "lon": 122.15,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 5,
+      "county": null,
+      "locality": "宜蘭縣",
+      "lat": 24.5,
+      "lon": 122.14,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 5,
+      "county": "宜蘭縣",
+      "locality": "宜蘭縣",
+      "lat": 24.48,
+      "lon": 122.02,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 5,
+      "county": null,
+      "locality": "宜蘭縣",
+      "lat": 24.5,
+      "lon": 122.17,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 6,
+      "county": "臺南市",
+      "locality": "台南市七股區",
+      "lat": 23.1,
+      "lon": 120.06,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 6,
+      "county": "臺南市",
+      "locality": "台南市七股區",
+      "lat": 23.1,
+      "lon": 120.06,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 6,
+      "county": "臺南市",
+      "locality": "台南市七股區",
+      "lat": 23.1,
+      "lon": 120.06,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 6,
+      "county": "臺東縣",
+      "locality": "台東縣",
+      "lat": 21.99,
+      "lon": 121.3,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 6,
+      "county": "臺東縣",
+      "locality": "台東縣",
+      "lat": 21.99,
+      "lon": 121.3,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 6,
+      "county": "臺東縣",
+      "locality": "台東縣",
+      "lat": 21.99,
+      "lon": 121.3,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 6,
+      "county": "臺東縣",
+      "locality": "台東縣",
+      "lat": 21.99,
+      "lon": 121.3,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 6,
+      "county": "臺東縣",
+      "locality": "台東縣",
+      "lat": 21.99,
+      "lon": 121.3,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 6,
+      "county": "臺東縣",
+      "locality": "台東縣",
+      "lat": 21.99,
+      "lon": 121.3,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 6,
+      "county": "澎湖縣",
+      "locality": "澎湖縣",
+      "lat": 23.26,
+      "lon": 119.64,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 6,
+      "county": "澎湖縣",
+      "locality": "澎湖縣",
+      "lat": 23.26,
+      "lon": 119.64,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 6,
+      "county": "澎湖縣",
+      "locality": "澎湖縣",
+      "lat": 23.24,
+      "lon": 119.49,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 6,
+      "county": "澎湖縣",
+      "locality": "澎湖縣",
+      "lat": 23.24,
+      "lon": 119.49,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 6,
+      "county": "臺東縣",
+      "locality": "台東縣",
+      "lat": 21.99,
+      "lon": 121.3,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 6,
+      "county": "澎湖縣",
+      "locality": "澎湖縣",
+      "lat": 23.55,
+      "lon": 119.54,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 6,
+      "county": "澎湖縣",
+      "locality": "澎湖縣",
+      "lat": 23.54,
+      "lon": 119.53,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 6,
+      "county": "澎湖縣",
+      "locality": "澎湖縣",
+      "lat": 23.68,
+      "lon": 119.61,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 6,
+      "county": "澎湖縣",
+      "locality": "澎湖縣",
+      "lat": 23.53,
+      "lon": 119.53,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 6,
+      "county": "臺南市",
+      "locality": "台南市七股區",
+      "lat": 23.1,
+      "lon": 120.06,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 6,
+      "county": "臺南市",
+      "locality": "台南市七股區",
+      "lat": 23.1,
+      "lon": 120.06,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 6,
+      "county": "臺東縣",
+      "locality": "台東縣臺東市",
+      "lat": 22.68,
+      "lon": 121.06,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 6,
+      "county": "臺南市",
+      "locality": "台南市七股區",
+      "lat": 23.1,
+      "lon": 120.03,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 6,
+      "county": "臺南市",
+      "locality": "台南市七股區",
+      "lat": 23.1,
+      "lon": 120.03,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 6,
+      "county": "澎湖縣",
+      "locality": "澎湖縣七美鄉",
+      "lat": 23.2,
+      "lon": 119.42,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 6,
+      "county": "澎湖縣",
+      "locality": "澎湖縣西嶼鄉",
+      "lat": 23.56,
+      "lon": 119.47,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 6,
+      "county": "澎湖縣",
+      "locality": "澎湖縣望安鄉",
+      "lat": 23.32,
+      "lon": 119.32,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 6,
+      "county": "澎湖縣",
+      "locality": "澎湖縣望安鄉",
+      "lat": 23.28,
+      "lon": 119.5,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 6,
+      "county": "宜蘭縣",
+      "locality": "宜蘭縣頭城鎮",
+      "lat": 24.94,
+      "lon": 121.9,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 6,
+      "county": "澎湖縣",
+      "locality": "澎湖縣望安鄉",
+      "lat": 23.28,
+      "lon": 119.5,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 6,
+      "county": "臺東縣",
+      "locality": "台東縣",
+      "lat": 22.79,
+      "lon": 121.19,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 6,
+      "county": "臺南市",
+      "locality": "台南市七股區",
+      "lat": 23.1,
+      "lon": 120.06,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 6,
+      "county": "澎湖縣",
+      "locality": "澎湖縣望安鄉",
+      "lat": 23.28,
+      "lon": 119.5,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 6,
+      "county": "臺南市",
+      "locality": "台南市七股區",
+      "lat": 23.1,
+      "lon": 120.06,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 6,
+      "county": "澎湖縣",
+      "locality": "澎湖縣望安鄉",
+      "lat": 23.28,
+      "lon": 119.5,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 6,
+      "county": "臺東縣",
+      "locality": "台東縣",
+      "lat": 21.99,
+      "lon": 121.3,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 7,
+      "county": "澎湖縣",
+      "locality": "澎湖縣望安鄉",
+      "lat": 23.32,
+      "lon": 119.32,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 7,
+      "county": "澎湖縣",
+      "locality": "澎湖縣",
+      "lat": 23.32,
+      "lon": 119.33,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 7,
+      "county": "澎湖縣",
+      "locality": "澎湖縣望安鄉",
+      "lat": 23.28,
+      "lon": 119.5,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 7,
+      "county": "澎湖縣",
+      "locality": "澎湖縣望安鄉",
+      "lat": 23.32,
+      "lon": 119.32,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 7,
+      "county": "澎湖縣",
+      "locality": "澎湖縣望安鄉",
+      "lat": 23.28,
+      "lon": 119.5,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 7,
+      "county": "澎湖縣",
+      "locality": "澎湖縣望安鄉",
+      "lat": 23.32,
+      "lon": 119.32,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 7,
+      "county": "澎湖縣",
+      "locality": "澎湖縣望安鄉",
+      "lat": 23.28,
+      "lon": 119.5,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 7,
+      "county": "澎湖縣",
+      "locality": "澎湖縣望安鄉",
+      "lat": 23.32,
+      "lon": 119.32,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 7,
+      "county": "澎湖縣",
+      "locality": "澎湖縣望安鄉",
+      "lat": 23.28,
+      "lon": 119.5,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 7,
+      "county": "臺東縣",
+      "locality": "台東縣",
+      "lat": 22.71,
+      "lon": 121.32,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 7,
+      "county": "澎湖縣",
+      "locality": "澎湖縣望安鄉",
+      "lat": 23.32,
+      "lon": 119.32,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 7,
+      "county": "澎湖縣",
+      "locality": "澎湖縣望安鄉",
+      "lat": 23.28,
+      "lon": 119.5,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 7,
+      "county": "澎湖縣",
+      "locality": "澎湖縣望安鄉",
+      "lat": 23.32,
+      "lon": 119.32,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 7,
+      "county": "臺南市",
+      "locality": "台南市七股區",
+      "lat": 23.1,
+      "lon": 120.06,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 7,
+      "county": "澎湖縣",
+      "locality": "澎湖縣望安鄉",
+      "lat": 23.28,
+      "lon": 119.5,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 7,
+      "county": "澎湖縣",
+      "locality": "澎湖縣",
+      "lat": 23.44,
+      "lon": 119.48,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 7,
+      "county": "澎湖縣",
+      "locality": "澎湖縣",
+      "lat": 23.44,
+      "lon": 119.48,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 7,
+      "county": "澎湖縣",
+      "locality": "澎湖縣",
+      "lat": 23.51,
+      "lon": 119.51,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 7,
+      "county": "澎湖縣",
+      "locality": "澎湖縣",
+      "lat": 23.51,
+      "lon": 119.51,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 7,
+      "county": "澎湖縣",
+      "locality": "澎湖縣望安鄉",
+      "lat": 23.26,
+      "lon": 119.5,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 7,
+      "county": "澎湖縣",
+      "locality": "澎湖縣望安鄉",
+      "lat": 23.26,
+      "lon": 119.5,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 7,
+      "county": "澎湖縣",
+      "locality": "澎湖縣",
+      "lat": 23.32,
+      "lon": 119.33,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 7,
+      "county": "澎湖縣",
+      "locality": "澎湖縣",
+      "lat": 23.32,
+      "lon": 119.33,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 7,
+      "county": "宜蘭縣",
+      "locality": "宜蘭縣",
+      "lat": 24.48,
+      "lon": 122.02,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 7,
+      "county": "宜蘭縣",
+      "locality": "宜蘭縣",
+      "lat": 24.48,
+      "lon": 122.02,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 7,
+      "county": "宜蘭縣",
+      "locality": "宜蘭縣",
+      "lat": 24.48,
+      "lon": 122.02,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 7,
+      "county": "宜蘭縣",
+      "locality": "宜蘭縣",
+      "lat": 24.48,
+      "lon": 122.02,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 7,
+      "county": "宜蘭縣",
+      "locality": "宜蘭縣",
+      "lat": 24.48,
+      "lon": 122.02,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 7,
+      "county": "宜蘭縣",
+      "locality": "宜蘭縣",
+      "lat": 24.48,
+      "lon": 122.02,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 7,
+      "county": "宜蘭縣",
+      "locality": "宜蘭縣",
+      "lat": 24.48,
+      "lon": 122.02,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 7,
+      "county": "宜蘭縣",
+      "locality": "宜蘭縣",
+      "lat": 24.48,
+      "lon": 122.02,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 7,
+      "county": "宜蘭縣",
+      "locality": "宜蘭縣",
+      "lat": 24.48,
+      "lon": 122.02,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 7,
+      "county": "宜蘭縣",
+      "locality": "宜蘭縣",
+      "lat": 24.48,
+      "lon": 122.02,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 7,
+      "county": "宜蘭縣",
+      "locality": "宜蘭縣",
+      "lat": 24.48,
+      "lon": 122.02,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 7,
+      "county": "臺南市",
+      "locality": "台南市七股區",
+      "lat": 23.1,
+      "lon": 120.06,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 7,
+      "county": "宜蘭縣",
+      "locality": "宜蘭縣",
+      "lat": 24.48,
+      "lon": 122.02,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 7,
+      "county": null,
+      "locality": "宜蘭縣",
+      "lat": 24.49,
+      "lon": 122.14,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 7,
+      "county": null,
+      "locality": "宜蘭縣",
+      "lat": 24.49,
+      "lon": 122.14,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 7,
+      "county": "宜蘭縣",
+      "locality": "宜蘭縣",
+      "lat": 24.48,
+      "lon": 122.02,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 7,
+      "county": null,
+      "locality": "宜蘭縣",
+      "lat": 24.49,
+      "lon": 122.14,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 7,
+      "county": null,
+      "locality": "宜蘭縣",
+      "lat": 24.49,
+      "lon": 122.14,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 7,
+      "county": null,
+      "locality": "宜蘭縣",
+      "lat": 24.49,
+      "lon": 122.14,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 7,
+      "county": null,
+      "locality": "宜蘭縣",
+      "lat": 24.49,
+      "lon": 122.14,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 7,
+      "county": null,
+      "locality": "宜蘭縣",
+      "lat": 24.49,
+      "lon": 122.14,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 7,
+      "county": "宜蘭縣",
+      "locality": "宜蘭縣",
+      "lat": 24.48,
+      "lon": 122.02,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 7,
+      "county": null,
+      "locality": "宜蘭縣",
+      "lat": 24.49,
+      "lon": 122.14,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 7,
+      "county": "澎湖縣",
+      "locality": "澎湖縣望安鄉",
+      "lat": 23.28,
+      "lon": 119.5,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 7,
+      "county": "澎湖縣",
+      "locality": "澎湖縣望安鄉",
+      "lat": 23.28,
+      "lon": 119.5,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 7,
+      "county": "宜蘭縣",
+      "locality": "宜蘭縣",
+      "lat": 24.48,
+      "lon": 122.02,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 7,
+      "county": null,
+      "locality": "宜蘭縣",
+      "lat": 24.49,
+      "lon": 122.14,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 8,
+      "county": "宜蘭縣",
+      "locality": "宜蘭縣",
+      "lat": 24.4210798872,
+      "lon": 121.9853974879,
+      "generalization": null,
+      "datasetName": "iNaturalist Research-grade Observations"
+    },
+    {
+      "month": 8,
+      "county": null,
+      "locality": null,
+      "lat": 24.416609,
+      "lon": 122.151911,
+      "generalization": null,
+      "datasetName": "iNaturalist Research-grade Observations"
+    },
+    {
+      "month": 8,
+      "county": "宜蘭縣",
+      "locality": "宜蘭縣",
+      "lat": 24.48,
+      "lon": 122.02,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 8,
+      "county": "宜蘭縣",
+      "locality": "宜蘭縣",
+      "lat": 24.48,
+      "lon": 122.02,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 8,
+      "county": "宜蘭縣",
+      "locality": "宜蘭縣",
+      "lat": 24.48,
+      "lon": 122.02,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 8,
+      "county": "宜蘭縣",
+      "locality": "宜蘭縣",
+      "lat": 24.48,
+      "lon": 122.02,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 8,
+      "county": "宜蘭縣",
+      "locality": "宜蘭縣",
+      "lat": 24.48,
+      "lon": 122.02,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 8,
+      "county": "宜蘭縣",
+      "locality": "宜蘭縣",
+      "lat": 24.48,
+      "lon": 122.02,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 8,
+      "county": "宜蘭縣",
+      "locality": "宜蘭縣",
+      "lat": 24.48,
+      "lon": 122.02,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 8,
+      "county": "宜蘭縣",
+      "locality": "宜蘭縣",
+      "lat": 24.48,
+      "lon": 122.02,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 8,
+      "county": "宜蘭縣",
+      "locality": "宜蘭縣",
+      "lat": 24.48,
+      "lon": 122.02,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 8,
+      "county": "宜蘭縣",
+      "locality": "宜蘭縣",
+      "lat": 24.48,
+      "lon": 122.02,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 8,
+      "county": "宜蘭縣",
+      "locality": "宜蘭縣",
+      "lat": 24.48,
+      "lon": 122.02,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 8,
+      "county": "宜蘭縣",
+      "locality": "宜蘭縣",
+      "lat": 24.48,
+      "lon": 122.02,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 8,
+      "county": null,
+      "locality": "宜蘭縣",
+      "lat": 24.42,
+      "lon": 122.11,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 8,
+      "county": null,
+      "locality": "宜蘭縣",
+      "lat": 24.41,
+      "lon": 122.15,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 8,
+      "county": null,
+      "locality": "宜蘭縣",
+      "lat": 24.42,
+      "lon": 122.11,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 8,
+      "county": null,
+      "locality": "宜蘭縣",
+      "lat": 24.42,
+      "lon": 122.11,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 8,
+      "county": null,
+      "locality": "宜蘭縣",
+      "lat": 24.41,
+      "lon": 122.15,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 8,
+      "county": null,
+      "locality": "宜蘭縣",
+      "lat": 24.41,
+      "lon": 122.15,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 8,
+      "county": "宜蘭縣",
+      "locality": "宜蘭縣",
+      "lat": 24.48,
+      "lon": 122.02,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 8,
+      "county": null,
+      "locality": "宜蘭縣",
+      "lat": 24.41,
+      "lon": 122.15,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 8,
+      "county": null,
+      "locality": "宜蘭縣",
+      "lat": 24.42,
+      "lon": 122.11,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 8,
+      "county": null,
+      "locality": "宜蘭縣",
+      "lat": 24.41,
+      "lon": 122.15,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 8,
+      "county": null,
+      "locality": "宜蘭縣",
+      "lat": 24.42,
+      "lon": 122.11,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 8,
+      "county": null,
+      "locality": "宜蘭縣",
+      "lat": 24.41,
+      "lon": 122.15,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 8,
+      "county": null,
+      "locality": "宜蘭縣",
+      "lat": 24.42,
+      "lon": 122.11,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 8,
+      "county": null,
+      "locality": "宜蘭縣",
+      "lat": 24.41,
+      "lon": 122.15,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 8,
+      "county": null,
+      "locality": "宜蘭縣",
+      "lat": 24.42,
+      "lon": 122.11,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 8,
+      "county": null,
+      "locality": "宜蘭縣",
+      "lat": 24.41,
+      "lon": 122.15,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 8,
+      "county": null,
+      "locality": "宜蘭縣",
+      "lat": 24.42,
+      "lon": 122.11,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 8,
+      "county": null,
+      "locality": "宜蘭縣",
+      "lat": 24.41,
+      "lon": 122.15,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 8,
+      "county": null,
+      "locality": "宜蘭縣",
+      "lat": 24.42,
+      "lon": 122.11,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 8,
+      "county": null,
+      "locality": "宜蘭縣",
+      "lat": 24.41,
+      "lon": 122.15,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 8,
+      "county": null,
+      "locality": "宜蘭縣",
+      "lat": 24.42,
+      "lon": 122.11,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 8,
+      "county": null,
+      "locality": "宜蘭縣",
+      "lat": 24.41,
+      "lon": 122.15,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 8,
+      "county": null,
+      "locality": "宜蘭縣",
+      "lat": 24.42,
+      "lon": 122.11,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 8,
+      "county": "宜蘭縣",
+      "locality": "宜蘭縣",
+      "lat": 24.48,
+      "lon": 122.02,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 8,
+      "county": null,
+      "locality": "宜蘭縣",
+      "lat": 24.42,
+      "lon": 122.11,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 8,
+      "county": null,
+      "locality": "宜蘭縣",
+      "lat": 24.41,
+      "lon": 122.15,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 8,
+      "county": null,
+      "locality": "宜蘭縣",
+      "lat": 24.41,
+      "lon": 122.15,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 8,
+      "county": null,
+      "locality": "宜蘭縣",
+      "lat": 24.42,
+      "lon": 122.11,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 8,
+      "county": null,
+      "locality": "宜蘭縣",
+      "lat": 24.41,
+      "lon": 122.15,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 8,
+      "county": null,
+      "locality": "宜蘭縣",
+      "lat": 24.42,
+      "lon": 122.11,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 8,
+      "county": null,
+      "locality": "宜蘭縣",
+      "lat": 24.41,
+      "lon": 122.15,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 8,
+      "county": null,
+      "locality": "宜蘭縣",
+      "lat": 24.42,
+      "lon": 122.11,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 8,
+      "county": "宜蘭縣",
+      "locality": "宜蘭縣",
+      "lat": 24.48,
+      "lon": 122.02,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 8,
+      "county": null,
+      "locality": "宜蘭縣",
+      "lat": 24.42,
+      "lon": 122.11,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 8,
+      "county": null,
+      "locality": "宜蘭縣",
+      "lat": 24.41,
+      "lon": 122.15,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 8,
+      "county": null,
+      "locality": "宜蘭縣",
+      "lat": 24.41,
+      "lon": 122.15,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 9,
+      "county": "臺南市",
+      "locality": "台南市七股區",
+      "lat": 23.1,
+      "lon": 120.03,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 9,
+      "county": "臺南市",
+      "locality": "台南市七股區",
+      "lat": 23.1,
+      "lon": 120.06,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 9,
+      "county": "宜蘭縣",
+      "locality": "宜蘭縣",
+      "lat": 24.48,
+      "lon": 122.02,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 9,
+      "county": "宜蘭縣",
+      "locality": "宜蘭縣",
+      "lat": 24.51,
+      "lon": 122.03,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 9,
+      "county": null,
+      "locality": "宜蘭縣",
+      "lat": 24.46,
+      "lon": 122.12,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 9,
+      "county": "宜蘭縣",
+      "locality": "宜蘭縣",
+      "lat": 24.48,
+      "lon": 122.02,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 9,
+      "county": "宜蘭縣",
+      "locality": "宜蘭縣",
+      "lat": 24.48,
+      "lon": 122.02,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 9,
+      "county": "宜蘭縣",
+      "locality": "宜蘭縣",
+      "lat": 24.48,
+      "lon": 122.02,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 9,
+      "county": "宜蘭縣",
+      "locality": "宜蘭縣",
+      "lat": 24.51,
+      "lon": 122.03,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 9,
+      "county": "宜蘭縣",
+      "locality": "宜蘭縣",
+      "lat": 24.51,
+      "lon": 122.03,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 9,
+      "county": "宜蘭縣",
+      "locality": "宜蘭縣",
+      "lat": 24.51,
+      "lon": 122.03,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 9,
+      "county": null,
+      "locality": "宜蘭縣",
+      "lat": 24.46,
+      "lon": 122.12,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 9,
+      "county": null,
+      "locality": "宜蘭縣",
+      "lat": 24.46,
+      "lon": 122.12,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 9,
+      "county": null,
+      "locality": "宜蘭縣",
+      "lat": 24.46,
+      "lon": 122.12,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 9,
+      "county": null,
+      "locality": "宜蘭縣",
+      "lat": 24.46,
+      "lon": 122.12,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 9,
+      "county": "宜蘭縣",
+      "locality": "宜蘭縣",
+      "lat": 24.51,
+      "lon": 122.03,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 9,
+      "county": "宜蘭縣",
+      "locality": "宜蘭縣",
+      "lat": 24.48,
+      "lon": 122.02,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 9,
+      "county": null,
+      "locality": "宜蘭縣",
+      "lat": 24.46,
+      "lon": 122.12,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 9,
+      "county": "宜蘭縣",
+      "locality": "宜蘭縣",
+      "lat": 24.51,
+      "lon": 122.03,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 9,
+      "county": "宜蘭縣",
+      "locality": "宜蘭縣",
+      "lat": 24.48,
+      "lon": 122.02,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 9,
+      "county": null,
+      "locality": "宜蘭縣",
+      "lat": 24.46,
+      "lon": 122.12,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 9,
+      "county": "宜蘭縣",
+      "locality": "宜蘭縣",
+      "lat": 24.51,
+      "lon": 122.03,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 9,
+      "county": "宜蘭縣",
+      "locality": "宜蘭縣",
+      "lat": 24.48,
+      "lon": 122.02,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 9,
+      "county": null,
+      "locality": "宜蘭縣",
+      "lat": 24.46,
+      "lon": 122.12,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 9,
+      "county": "宜蘭縣",
+      "locality": "宜蘭縣",
+      "lat": 24.51,
+      "lon": 122.03,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 9,
+      "county": "宜蘭縣",
+      "locality": "宜蘭縣",
+      "lat": 24.48,
+      "lon": 122.02,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 9,
+      "county": "宜蘭縣",
+      "locality": "宜蘭縣",
+      "lat": 24.48,
+      "lon": 122.02,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 9,
+      "county": null,
+      "locality": "宜蘭縣",
+      "lat": 24.46,
+      "lon": 122.12,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 9,
+      "county": "宜蘭縣",
+      "locality": "宜蘭縣",
+      "lat": 24.51,
+      "lon": 122.03,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 9,
+      "county": "宜蘭縣",
+      "locality": "宜蘭縣",
+      "lat": 24.51,
+      "lon": 122.03,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 9,
+      "county": null,
+      "locality": "宜蘭縣",
+      "lat": 24.46,
+      "lon": 122.12,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 9,
+      "county": "宜蘭縣",
+      "locality": "宜蘭縣",
+      "lat": 24.48,
+      "lon": 122.02,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 9,
+      "county": "宜蘭縣",
+      "locality": "宜蘭縣",
+      "lat": 24.51,
+      "lon": 122.03,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 9,
+      "county": null,
+      "locality": "宜蘭縣",
+      "lat": 24.46,
+      "lon": 122.12,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 9,
+      "county": "花蓮縣",
+      "locality": "花蓮縣",
+      "lat": 23.47,
+      "lon": 121.55,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 9,
+      "county": "花蓮縣",
+      "locality": "花蓮縣",
+      "lat": 23.44,
+      "lon": 121.56,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 9,
+      "county": null,
+      "locality": "宜蘭縣",
+      "lat": 24.46,
+      "lon": 122.12,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 9,
+      "county": "宜蘭縣",
+      "locality": "宜蘭縣",
+      "lat": 24.51,
+      "lon": 122.03,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 9,
+      "county": "宜蘭縣",
+      "locality": "宜蘭縣",
+      "lat": 24.48,
+      "lon": 122.02,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 9,
+      "county": "宜蘭縣",
+      "locality": "宜蘭縣",
+      "lat": 24.46,
+      "lon": 122.01,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 9,
+      "county": null,
+      "locality": "宜蘭縣",
+      "lat": 24.43,
+      "lon": 122.09,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 9,
+      "county": null,
+      "locality": "宜蘭縣",
+      "lat": 24.42,
+      "lon": 122.12,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 9,
+      "county": null,
+      "locality": "宜蘭縣",
+      "lat": 24.45,
+      "lon": 122.12,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 9,
+      "county": "宜蘭縣",
+      "locality": "宜蘭縣",
+      "lat": 24.46,
+      "lon": 122.08,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 9,
+      "county": "宜蘭縣",
+      "locality": "宜蘭縣",
+      "lat": 24.48,
+      "lon": 122.02,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 9,
+      "county": "宜蘭縣",
+      "locality": "宜蘭縣",
+      "lat": 24.51,
+      "lon": 122.03,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 9,
+      "county": null,
+      "locality": "宜蘭縣",
+      "lat": 24.46,
+      "lon": 122.12,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 9,
+      "county": "宜蘭縣",
+      "locality": "宜蘭縣",
+      "lat": 24.48,
+      "lon": 122.02,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 9,
+      "county": "宜蘭縣",
+      "locality": "宜蘭縣",
+      "lat": 24.48,
+      "lon": 122.02,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 9,
+      "county": "宜蘭縣",
+      "locality": "宜蘭縣",
+      "lat": 24.48,
+      "lon": 122.02,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 10,
+      "county": null,
+      "locality": "宜蘭縣",
+      "lat": 24.4,
+      "lon": 122.09,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 10,
+      "county": null,
+      "locality": "宜蘭縣",
+      "lat": 24.39,
+      "lon": 122.12,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 10,
+      "county": null,
+      "locality": "宜蘭縣",
+      "lat": 24.38,
+      "lon": 122.17,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 10,
+      "county": "宜蘭縣",
+      "locality": "宜蘭縣",
+      "lat": 24.48,
+      "lon": 122.02,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 10,
+      "county": null,
+      "locality": "宜蘭縣",
+      "lat": 24.4,
+      "lon": 122.09,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 10,
+      "county": null,
+      "locality": "宜蘭縣",
+      "lat": 24.39,
+      "lon": 122.12,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 10,
+      "county": null,
+      "locality": "宜蘭縣",
+      "lat": 24.38,
+      "lon": 122.17,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 10,
+      "county": "宜蘭縣",
+      "locality": "宜蘭縣",
+      "lat": 24.48,
+      "lon": 122.02,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 10,
+      "county": null,
+      "locality": "宜蘭縣",
+      "lat": 24.4,
+      "lon": 122.09,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 10,
+      "county": null,
+      "locality": "宜蘭縣",
+      "lat": 24.39,
+      "lon": 122.12,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 10,
+      "county": null,
+      "locality": "宜蘭縣",
+      "lat": 24.38,
+      "lon": 122.17,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 10,
+      "county": "宜蘭縣",
+      "locality": "宜蘭縣",
+      "lat": 24.48,
+      "lon": 122.02,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 10,
+      "county": null,
+      "locality": "宜蘭縣",
+      "lat": 24.4,
+      "lon": 122.09,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 10,
+      "county": null,
+      "locality": "宜蘭縣",
+      "lat": 24.39,
+      "lon": 122.12,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 10,
+      "county": null,
+      "locality": "宜蘭縣",
+      "lat": 24.38,
+      "lon": 122.17,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 10,
+      "county": "宜蘭縣",
+      "locality": "宜蘭縣",
+      "lat": 24.48,
+      "lon": 122.02,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 10,
+      "county": "宜蘭縣",
+      "locality": "宜蘭縣",
+      "lat": 24.48,
+      "lon": 122.02,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 10,
+      "county": null,
+      "locality": "宜蘭縣",
+      "lat": 24.38,
+      "lon": 122.17,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 10,
+      "county": null,
+      "locality": "宜蘭縣",
+      "lat": 24.39,
+      "lon": 122.12,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 10,
+      "county": null,
+      "locality": "宜蘭縣",
+      "lat": 24.4,
+      "lon": 122.09,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 10,
+      "county": null,
+      "locality": "宜蘭縣",
+      "lat": 24.4,
+      "lon": 122.09,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 10,
+      "county": null,
+      "locality": "宜蘭縣",
+      "lat": 24.39,
+      "lon": 122.12,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 10,
+      "county": null,
+      "locality": "宜蘭縣",
+      "lat": 24.38,
+      "lon": 122.17,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 10,
+      "county": "宜蘭縣",
+      "locality": "宜蘭縣",
+      "lat": 24.48,
+      "lon": 122.02,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 10,
+      "county": null,
+      "locality": "宜蘭縣",
+      "lat": 24.4,
+      "lon": 122.09,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 10,
+      "county": null,
+      "locality": "宜蘭縣",
+      "lat": 24.39,
+      "lon": 122.12,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 10,
+      "county": null,
+      "locality": "宜蘭縣",
+      "lat": 24.38,
+      "lon": 122.17,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 10,
+      "county": "宜蘭縣",
+      "locality": "宜蘭縣",
+      "lat": 24.48,
+      "lon": 122.02,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 10,
+      "county": "宜蘭縣",
+      "locality": "宜蘭縣",
+      "lat": 24.48,
+      "lon": 122.02,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 10,
+      "county": null,
+      "locality": "宜蘭縣",
+      "lat": 24.4,
+      "lon": 122.09,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 10,
+      "county": null,
+      "locality": "宜蘭縣",
+      "lat": 24.39,
+      "lon": 122.12,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 10,
+      "county": null,
+      "locality": "宜蘭縣",
+      "lat": 24.38,
+      "lon": 122.17,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 10,
+      "county": "宜蘭縣",
+      "locality": "宜蘭縣",
+      "lat": 24.48,
+      "lon": 122.02,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 10,
+      "county": "宜蘭縣",
+      "locality": "宜蘭縣",
+      "lat": 24.48,
+      "lon": 122.02,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 10,
+      "county": null,
+      "locality": "宜蘭縣",
+      "lat": 24.39,
+      "lon": 122.12,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 10,
+      "county": null,
+      "locality": "宜蘭縣",
+      "lat": 24.38,
+      "lon": 122.17,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 10,
+      "county": null,
+      "locality": "宜蘭縣",
+      "lat": 24.4,
+      "lon": 122.09,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 10,
+      "county": "宜蘭縣",
+      "locality": "宜蘭縣",
+      "lat": 24.48,
+      "lon": 122.02,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 10,
+      "county": null,
+      "locality": "宜蘭縣",
+      "lat": 24.4,
+      "lon": 122.09,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 10,
+      "county": null,
+      "locality": "宜蘭縣",
+      "lat": 24.39,
+      "lon": 122.12,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 10,
+      "county": null,
+      "locality": "宜蘭縣",
+      "lat": 24.38,
+      "lon": 122.17,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 10,
+      "county": "宜蘭縣",
+      "locality": "宜蘭縣",
+      "lat": 24.48,
+      "lon": 122.02,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 10,
+      "county": null,
+      "locality": "宜蘭縣",
+      "lat": 24.4,
+      "lon": 122.09,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 10,
+      "county": null,
+      "locality": "宜蘭縣",
+      "lat": 24.39,
+      "lon": 122.12,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 10,
+      "county": null,
+      "locality": "宜蘭縣",
+      "lat": 24.38,
+      "lon": 122.17,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 10,
+      "county": null,
+      "locality": "宜蘭縣",
+      "lat": 24.4,
+      "lon": 122.09,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 10,
+      "county": null,
+      "locality": "宜蘭縣",
+      "lat": 24.39,
+      "lon": 122.12,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 10,
+      "county": null,
+      "locality": "宜蘭縣",
+      "lat": 24.38,
+      "lon": 122.17,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 10,
+      "county": "宜蘭縣",
+      "locality": "宜蘭縣",
+      "lat": 24.48,
+      "lon": 122.02,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 10,
+      "county": "宜蘭縣",
+      "locality": "宜蘭縣",
+      "lat": 24.48,
+      "lon": 122.02,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    }
+  ]
+}

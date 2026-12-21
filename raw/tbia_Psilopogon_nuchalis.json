@@ -1,0 +1,5423 @@
+{
+  "scientific_name": "Psilopogon nuchalis",
+  "year": 2025,
+  "source": "TBIA API V2",
+  "total_in_db": 43307,
+  "total_fetched": 600,
+  "monthly_totals": {
+    "1": 2994,
+    "2": 2203,
+    "3": 5480,
+    "4": 6721,
+    "5": 5943,
+    "6": 3685,
+    "7": 2854,
+    "8": 2784,
+    "9": 2960,
+    "10": 2611,
+    "11": 2399,
+    "12": 2673
+  },
+  "records": [
+    {
+      "month": 1,
+      "county": "花蓮縣",
+      "locality": "花蓮縣壽豐鄉",
+      "lat": 23.8454309,
+      "lon": 121.5112668,
+      "generalization": null,
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 1,
+      "county": "花蓮縣",
+      "locality": "花蓮縣壽豐鄉",
+      "lat": 23.8422906,
+      "lon": 121.5074761,
+      "generalization": null,
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 1,
+      "county": "臺北市",
+      "locality": "台北市萬華區",
+      "lat": 25.0385785,
+      "lon": 121.4910784,
+      "generalization": null,
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 1,
+      "county": "臺北市",
+      "locality": "台北市大安區",
+      "lat": 25.0299282,
+      "lon": 121.5361476,
+      "generalization": null,
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 1,
+      "county": "苗栗縣",
+      "locality": "苗栗縣苗栗市",
+      "lat": 24.5666046,
+      "lon": 120.8349454,
+      "generalization": null,
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 1,
+      "county": "高雄市",
+      "locality": "高雄市鳥松區",
+      "lat": 22.6657686,
+      "lon": 120.386084,
+      "generalization": null,
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 1,
+      "county": "臺北市",
+      "locality": "台北市北投區",
+      "lat": 25.1405302,
+      "lon": 121.5054363,
+      "generalization": null,
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 1,
+      "county": "花蓮縣",
+      "locality": "花蓮縣壽豐鄉",
+      "lat": 23.9331342,
+      "lon": 121.5126085,
+      "generalization": null,
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 1,
+      "county": "高雄市",
+      "locality": "高雄市大樹區",
+      "lat": 22.7571747,
+      "lon": 120.4402981,
+      "generalization": null,
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 1,
+      "county": "臺北市",
+      "locality": "台北市北投區",
+      "lat": 25.1280927,
+      "lon": 121.477654,
+      "generalization": null,
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 1,
+      "county": "高雄市",
+      "locality": "高雄市鳳山區",
+      "lat": 22.6158463,
+      "lon": 120.376296,
+      "generalization": null,
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 1,
+      "county": "新北市",
+      "locality": "新北市新店區",
+      "lat": 24.9029629,
+      "lon": 121.5581589,
+      "generalization": null,
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 1,
+      "county": "臺北市",
+      "locality": "台北市信義區",
+      "lat": 25.0393448,
+      "lon": 121.5602459,
+      "generalization": null,
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 1,
+      "county": "宜蘭縣",
+      "locality": "宜蘭縣礁溪鄉",
+      "lat": 24.8230874,
+      "lon": 121.8084384,
+      "generalization": null,
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 1,
+      "county": "宜蘭縣",
+      "locality": "宜蘭縣礁溪鄉",
+      "lat": 24.8230874,
+      "lon": 121.8084384,
+      "generalization": null,
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 1,
+      "county": "宜蘭縣",
+      "locality": "宜蘭縣礁溪鄉",
+      "lat": 24.8230874,
+      "lon": 121.8084384,
+      "generalization": null,
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 1,
+      "county": "新北市",
+      "locality": "新北市烏來區",
+      "lat": 24.7772056,
+      "lon": 121.5022619,
+      "generalization": null,
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 1,
+      "county": "南投縣",
+      "locality": "南投縣埔里鎮",
+      "lat": 23.9343911,
+      "lon": 120.9907394,
+      "generalization": null,
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 1,
+      "county": "臺中市",
+      "locality": "台中市和平區",
+      "lat": 24.2464709,
+      "lon": 120.9355546,
+      "generalization": null,
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 1,
+      "county": "宜蘭縣",
+      "locality": "宜蘭縣蘇澳鎮",
+      "lat": 24.6141794,
+      "lon": 121.8528476,
+      "generalization": null,
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 1,
+      "county": "宜蘭縣",
+      "locality": "宜蘭縣羅東鎮",
+      "lat": 24.6775545,
+      "lon": 121.7745606,
+      "generalization": null,
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 1,
+      "county": "花蓮縣",
+      "locality": "花蓮縣花蓮市",
+      "lat": 23.9852773,
+      "lon": 121.6125852,
+      "generalization": null,
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 1,
+      "county": "臺中市",
+      "locality": "台中市和平區",
+      "lat": 24.2464709,
+      "lon": 120.9355546,
+      "generalization": null,
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 1,
+      "county": "臺中市",
+      "locality": "台中市和平區",
+      "lat": 24.2477056,
+      "lon": 120.934284,
+      "generalization": null,
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 1,
+      "county": "花蓮縣",
+      "locality": "花蓮縣壽豐鄉",
+      "lat": 23.9284647,
+      "lon": 121.5102375,
+      "generalization": null,
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 1,
+      "county": "花蓮縣",
+      "locality": "花蓮縣壽豐鄉",
+      "lat": 23.9284647,
+      "lon": 121.5102375,
+      "generalization": null,
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 1,
+      "county": "花蓮縣",
+      "locality": "花蓮縣壽豐鄉",
+      "lat": 23.9284647,
+      "lon": 121.5102375,
+      "generalization": null,
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 1,
+      "county": "臺北市",
+      "locality": "台北市北投區",
+      "lat": 25.1368625,
+      "lon": 121.5029768,
+      "generalization": null,
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 1,
+      "county": "桃園市",
+      "locality": "桃園市復興區",
+      "lat": 24.831104,
+      "lon": 121.4085227,
+      "generalization": null,
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 1,
+      "county": "桃園市",
+      "locality": "桃園市復興區",
+      "lat": 24.831104,
+      "lon": 121.4085227,
+      "generalization": null,
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 1,
+      "county": "桃園市",
+      "locality": "桃園市大溪區",
+      "lat": 24.8358535,
+      "lon": 121.2807904,
+      "generalization": null,
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 1,
+      "county": "花蓮縣",
+      "locality": "花蓮縣壽豐鄉",
+      "lat": 23.9284647,
+      "lon": 121.5102375,
+      "generalization": null,
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 1,
+      "county": "高雄市",
+      "locality": "高雄市鳳山區",
+      "lat": 22.6440578,
+      "lon": 120.3590173,
+      "generalization": null,
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 1,
+      "county": "南投縣",
+      "locality": "南投縣國姓鄉",
+      "lat": 24.0582156,
+      "lon": 120.9070094,
+      "generalization": null,
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 1,
+      "county": "臺北市",
+      "locality": "台北市大安區",
+      "lat": 25.0299282,
+      "lon": 121.5361476,
+      "generalization": null,
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 1,
+      "county": "臺南市",
+      "locality": "台南市東區",
+      "lat": 22.9986146,
+      "lon": 120.2176809,
+      "generalization": null,
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 1,
+      "county": "高雄市",
+      "locality": "高雄市鼓山區",
+      "lat": 22.6592831,
+      "lon": 120.2864227,
+      "generalization": null,
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 1,
+      "county": "南投縣",
+      "locality": "南投縣埔里鎮",
+      "lat": 23.992191,
+      "lon": 120.956888,
+      "generalization": null,
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 1,
+      "county": "南投縣",
+      "locality": "南投縣埔里鎮",
+      "lat": 23.992243,
+      "lon": 120.956933,
+      "generalization": null,
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 1,
+      "county": "臺北市",
+      "locality": "台北市大安區",
+      "lat": 25.0299282,
+      "lon": 121.5361476,
+      "generalization": null,
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 1,
+      "county": "臺北市",
+      "locality": "台北市大安區",
+      "lat": 25.0299282,
+      "lon": 121.5361476,
+      "generalization": null,
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 1,
+      "county": "臺南市",
+      "locality": "台南市東山區",
+      "lat": 23.261956,
+      "lon": 120.50901,
+      "generalization": null,
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 1,
+      "county": "臺南市",
+      "locality": "台南市東山區",
+      "lat": 23.261956,
+      "lon": 120.50901,
+      "generalization": null,
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 1,
+      "county": "南投縣",
+      "locality": "南投縣埔里鎮",
+      "lat": 23.9917608,
+      "lon": 120.957105,
+      "generalization": null,
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 1,
+      "county": "南投縣",
+      "locality": "南投縣埔里鎮",
+      "lat": 23.998776,
+      "lon": 120.984769,
+      "generalization": null,
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 1,
+      "county": "臺北市",
+      "locality": "台北市大安區",
+      "lat": 25.0173093,
+      "lon": 121.5398866,
+      "generalization": null,
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 1,
+      "county": "臺南市",
+      "locality": "台南市東山區",
+      "lat": 23.261956,
+      "lon": 120.50901,
+      "generalization": null,
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 1,
+      "county": "高雄市",
+      "locality": "高雄市鳳山區",
+      "lat": 22.6211613,
+      "lon": 120.3390992,
+      "generalization": null,
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 1,
+      "county": "宜蘭縣",
+      "locality": "宜蘭縣礁溪鄉",
+      "lat": 24.823311,
+      "lon": 121.7943907,
+      "generalization": null,
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 1,
+      "county": "臺北市",
+      "locality": "台北市中正區",
+      "lat": 25.022597,
+      "lon": 121.520974,
+      "generalization": null,
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 2,
+      "county": "新北市",
+      "locality": "Taipei",
+      "lat": 24.936802,
+      "lon": 121.50045,
+      "generalization": null,
+      "datasetName": "Observation.org, Nature data from around the World"
+    },
+    {
+      "month": 2,
+      "county": "新北市",
+      "locality": "Taipei",
+      "lat": 24.936228,
+      "lon": 121.500153,
+      "generalization": null,
+      "datasetName": "Observation.org, Nature data from around the World"
+    },
+    {
+      "month": 2,
+      "county": "新北市",
+      "locality": "Taipei",
+      "lat": 24.936802,
+      "lon": 121.50045,
+      "generalization": null,
+      "datasetName": "Observation.org, Nature data from around the World"
+    },
+    {
+      "month": 2,
+      "county": "新北市",
+      "locality": "Taipei",
+      "lat": 24.936228,
+      "lon": 121.500153,
+      "generalization": null,
+      "datasetName": "Observation.org, Nature data from around the World"
+    },
+    {
+      "month": 2,
+      "county": "新北市",
+      "locality": "Taipei",
+      "lat": 24.936802,
+      "lon": 121.50045,
+      "generalization": null,
+      "datasetName": "Observation.org, Nature data from around the World"
+    },
+    {
+      "month": 2,
+      "county": "新北市",
+      "locality": "Taipei",
+      "lat": 24.940256,
+      "lon": 121.501259,
+      "generalization": null,
+      "datasetName": "Observation.org, Nature data from around the World"
+    },
+    {
+      "month": 2,
+      "county": "新北市",
+      "locality": "Taipei",
+      "lat": 24.936228,
+      "lon": 121.500153,
+      "generalization": null,
+      "datasetName": "Observation.org, Nature data from around the World"
+    },
+    {
+      "month": 2,
+      "county": "臺中市",
+      "locality": "臺中市和平區",
+      "lat": 24.3214156797163,
+      "lon": 120.973395689878,
+      "generalization": null,
+      "datasetName": "林業及自然保育署臺中分署山村社區里山倡議推動計畫(2)"
+    },
+    {
+      "month": 2,
+      "county": "臺中市",
+      "locality": "臺中市和平區",
+      "lat": 24.1971652219268,
+      "lon": 121.017285847791,
+      "generalization": null,
+      "datasetName": "林業及自然保育署臺中分署山村社區里山倡議推動計畫(2)"
+    },
+    {
+      "month": 2,
+      "county": "臺北市",
+      "locality": "Taipei City",
+      "lat": 25.032808,
+      "lon": 121.508273,
+      "generalization": null,
+      "datasetName": "Observation.org, Nature data from around the World"
+    },
+    {
+      "month": 2,
+      "county": "臺北市",
+      "locality": "Taipei City",
+      "lat": 25.03672,
+      "lon": 121.488596,
+      "generalization": null,
+      "datasetName": "Observation.org, Nature data from around the World"
+    },
+    {
+      "month": 2,
+      "county": "臺中市",
+      "locality": "臺中市和平區",
+      "lat": 24.2867715795024,
+      "lon": 120.907077683828,
+      "generalization": null,
+      "datasetName": "林業及自然保育署臺中分署山村社區里山倡議推動計畫(2)"
+    },
+    {
+      "month": 2,
+      "county": "基隆市",
+      "locality": "基隆市仁愛區",
+      "lat": 25.1281324,
+      "lon": 121.7355611,
+      "generalization": null,
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 2,
+      "county": "高雄市",
+      "locality": "高雄市桃源區",
+      "lat": 23.064491,
+      "lon": 120.718723,
+      "generalization": null,
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 2,
+      "county": "臺北市",
+      "locality": "台北市信義區",
+      "lat": 25.042696,
+      "lon": 121.5700126,
+      "generalization": null,
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 2,
+      "county": "臺北市",
+      "locality": "台北市大安區",
+      "lat": 25.0299282,
+      "lon": 121.5361476,
+      "generalization": null,
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 2,
+      "county": "臺中市",
+      "locality": "台中市霧峰區",
+      "lat": 24.049899,
+      "lon": 120.703681,
+      "generalization": null,
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 2,
+      "county": "臺北市",
+      "locality": "台北市大安區",
+      "lat": 25.0225904,
+      "lon": 121.5492793,
+      "generalization": null,
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 2,
+      "county": "臺北市",
+      "locality": "台北市中正區",
+      "lat": 25.033074,
+      "lon": 121.508146,
+      "generalization": null,
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 2,
+      "county": "嘉義縣",
+      "locality": "嘉義縣番路鄉",
+      "lat": 23.457125,
+      "lon": 120.503101,
+      "generalization": null,
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 2,
+      "county": "苗栗縣",
+      "locality": "苗栗縣後龍鎮",
+      "lat": 24.613775,
+      "lon": 120.8346633,
+      "generalization": null,
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 2,
+      "county": "屏東縣",
+      "locality": "屏東縣內埔鄉",
+      "lat": 22.657488,
+      "lon": 120.558584,
+      "generalization": null,
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 2,
+      "county": "高雄市",
+      "locality": "高雄市鼓山區",
+      "lat": 22.6592831,
+      "lon": 120.2864227,
+      "generalization": null,
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 2,
+      "county": "臺北市",
+      "locality": "台北市北投區",
+      "lat": 25.1280927,
+      "lon": 121.477654,
+      "generalization": null,
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 2,
+      "county": "苗栗縣",
+      "locality": "苗栗縣造橋鄉",
+      "lat": 24.6215133,
+      "lon": 120.83316,
+      "generalization": null,
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 2,
+      "county": "宜蘭縣",
+      "locality": "宜蘭縣礁溪鄉",
+      "lat": 24.826532,
+      "lon": 121.767853,
+      "generalization": null,
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 2,
+      "county": "嘉義縣",
+      "locality": "嘉義縣番路鄉",
+      "lat": 23.4589946,
+      "lon": 120.5225194,
+      "generalization": null,
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 2,
+      "county": "臺中市",
+      "locality": "台中市太平區",
+      "lat": 24.099478,
+      "lon": 120.793025,
+      "generalization": null,
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 2,
+      "county": "臺北市",
+      "locality": "台北市大安區",
+      "lat": 25.0299282,
+      "lon": 121.5361476,
+      "generalization": null,
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 2,
+      "county": "新北市",
+      "locality": "新北市新店區",
+      "lat": 24.924972,
+      "lon": 121.531583,
+      "generalization": null,
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 2,
+      "county": "新北市",
+      "locality": "新北市新店區",
+      "lat": 24.924972,
+      "lon": 121.531583,
+      "generalization": null,
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 2,
+      "county": "新北市",
+      "locality": "新北市新店區",
+      "lat": 24.924972,
+      "lon": 121.531583,
+      "generalization": null,
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 2,
+      "county": "臺南市",
+      "locality": "台南市東山區",
+      "lat": 23.28895,
+      "lon": 120.402055,
+      "generalization": null,
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 2,
+      "county": "南投縣",
+      "locality": "南投縣國姓鄉",
+      "lat": 24.095248,
+      "lon": 120.888116,
+      "generalization": null,
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 2,
+      "county": "新北市",
+      "locality": "新北市新店區",
+      "lat": 24.9441424,
+      "lon": 121.5436686,
+      "generalization": null,
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 2,
+      "county": "臺北市",
+      "locality": "台北市信義區",
+      "lat": 25.0317081,
+      "lon": 121.5704738,
+      "generalization": null,
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 2,
+      "county": "桃園市",
+      "locality": "桃園市八德區",
+      "lat": 24.930817,
+      "lon": 121.287206,
+      "generalization": null,
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 2,
+      "county": "新竹縣",
+      "locality": "新竹縣竹東鎮",
+      "lat": 24.7729,
+      "lon": 121.046492,
+      "generalization": null,
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 2,
+      "county": "臺中市",
+      "locality": "台中市新社區",
+      "lat": 24.148554,
+      "lon": 120.8444095,
+      "generalization": null,
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 2,
+      "county": "新竹縣",
+      "locality": "新竹縣竹北市",
+      "lat": 24.8717394,
+      "lon": 120.950954,
+      "generalization": null,
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 2,
+      "county": "臺北市",
+      "locality": "台北市大安區",
+      "lat": 25.0173093,
+      "lon": 121.5398866,
+      "generalization": null,
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 2,
+      "county": "苗栗縣",
+      "locality": "苗栗縣泰安鄉",
+      "lat": 24.4711398,
+      "lon": 120.9785474,
+      "generalization": null,
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 2,
+      "county": "臺北市",
+      "locality": "台北市北投區",
+      "lat": 25.1280927,
+      "lon": 121.477654,
+      "generalization": null,
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 2,
+      "county": "桃園市",
+      "locality": "桃園市大園區",
+      "lat": 25.0899131,
+      "lon": 121.2233377,
+      "generalization": null,
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 2,
+      "county": "雲林縣",
+      "locality": "雲林縣林內鄉",
+      "lat": 23.7263377,
+      "lon": 120.6212112,
+      "generalization": null,
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 2,
+      "county": "臺北市",
+      "locality": "台北市士林區",
+      "lat": 25.1355439,
+      "lon": 121.5474719,
+      "generalization": null,
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 2,
+      "county": "新竹市",
+      "locality": "新竹市東區",
+      "lat": 24.7917215,
+      "lon": 120.9854794,
+      "generalization": null,
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 2,
+      "county": "桃園市",
+      "locality": "桃園市龍潭區",
+      "lat": 24.830857,
+      "lon": 121.246693,
+      "generalization": null,
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 2,
+      "county": "臺北市",
+      "locality": "台北市中正區",
+      "lat": 25.033036,
+      "lon": 121.510527,
+      "generalization": null,
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 2,
+      "county": "新竹市",
+      "locality": "新竹市東區",
+      "lat": 24.789845,
+      "lon": 120.987218,
+      "generalization": null,
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 3,
+      "county": "臺北市",
+      "locality": "Taipei City",
+      "lat": 25.028984,
+      "lon": 121.535042,
+      "generalization": null,
+      "datasetName": "Observation.org, Nature data from around the World"
+    },
+    {
+      "month": 3,
+      "county": null,
+      "locality": null,
+      "lat": 0.0020181981000322803,
+      "lon": 118.7556541867854,
+      "generalization": null,
+      "datasetName": "大武山保留區範圍檢討及監測調查計畫(2/3)"
+    },
+    {
+      "month": 3,
+      "county": null,
+      "locality": null,
+      "lat": 0.0020181981000322803,
+      "lon": 118.7556541867854,
+      "generalization": null,
+      "datasetName": "大武山保留區範圍檢討及監測調查計畫(2/3)"
+    },
+    {
+      "month": 3,
+      "county": null,
+      "locality": null,
+      "lat": 0.0020181981000322803,
+      "lon": 118.7556541867854,
+      "generalization": null,
+      "datasetName": "大武山保留區範圍檢討及監測調查計畫(2/3)"
+    },
+    {
+      "month": 3,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 25.090953,
+      "lon": 121.583541,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局水利工程處轄管濕地及滯洪池生態監測資料"
+    },
+    {
+      "month": 3,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 25.091513,
+      "lon": 121.582245,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局水利工程處轄管濕地及滯洪池生態監測資料"
+    },
+    {
+      "month": 3,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 25.090956,
+      "lon": 121.580163,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局水利工程處轄管濕地及滯洪池生態監測資料"
+    },
+    {
+      "month": 3,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 25.089831,
+      "lon": 121.596837,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局水利工程處轄管濕地及滯洪池生態監測資料"
+    },
+    {
+      "month": 3,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 25.088704,
+      "lon": 121.597893,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局水利工程處轄管濕地及滯洪池生態監測資料"
+    },
+    {
+      "month": 3,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 25.092712,
+      "lon": 121.596139,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局水利工程處轄管濕地及滯洪池生態監測資料"
+    },
+    {
+      "month": 3,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 25.090771,
+      "lon": 121.597455,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局水利工程處轄管濕地及滯洪池生態監測資料"
+    },
+    {
+      "month": 3,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 25.113548,
+      "lon": 121.487139,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局水利工程處轄管濕地及滯洪池生態監測資料"
+    },
+    {
+      "month": 3,
+      "county": "臺北市",
+      "locality": "公園禁止事項",
+      "lat": 25.041241,
+      "lon": 121.516782,
+      "generalization": null,
+      "datasetName": "Birda - Global Observation Dataset"
+    },
+    {
+      "month": 3,
+      "county": "臺北市",
+      "locality": "北星寶宮步道600公尺",
+      "lat": 25.026548,
+      "lon": 121.575292,
+      "generalization": null,
+      "datasetName": "Birda - Global Observation Dataset"
+    },
+    {
+      "month": 3,
+      "county": "新北市",
+      "locality": "新北市板橋區",
+      "lat": 25.0247369,
+      "lon": 121.4759588,
+      "generalization": null,
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 3,
+      "county": "基隆市",
+      "locality": "基隆市仁愛區",
+      "lat": 25.1281324,
+      "lon": 121.7355611,
+      "generalization": null,
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 3,
+      "county": "桃園市",
+      "locality": "桃園市蘆竹區",
+      "lat": 25.0672069,
+      "lon": 121.2945956,
+      "generalization": null,
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 3,
+      "county": "桃園市",
+      "locality": "桃園市蘆竹區",
+      "lat": 25.0678908,
+      "lon": 121.2965462,
+      "generalization": null,
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 3,
+      "county": "高雄市",
+      "locality": "高雄市橋頭區",
+      "lat": 22.7306043,
+      "lon": 120.3067863,
+      "generalization": null,
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 3,
+      "county": "高雄市",
+      "locality": "高雄市大社區",
+      "lat": 22.74189,
+      "lon": 120.376457,
+      "generalization": null,
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 3,
+      "county": "桃園市",
+      "locality": "桃園市蘆竹區",
+      "lat": 25.0704291,
+      "lon": 121.2985646,
+      "generalization": null,
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 3,
+      "county": "臺南市",
+      "locality": "台南市仁德區",
+      "lat": 22.9457986,
+      "lon": 120.2306364,
+      "generalization": null,
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 3,
+      "county": "新北市",
+      "locality": "新北市貢寮區",
+      "lat": 25.0281778,
+      "lon": 121.9350549,
+      "generalization": null,
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 3,
+      "county": "新北市",
+      "locality": "新北市貢寮區",
+      "lat": 25.0281778,
+      "lon": 121.9350549,
+      "generalization": null,
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 3,
+      "county": "新北市",
+      "locality": "新北市貢寮區",
+      "lat": 25.0281778,
+      "lon": 121.9350549,
+      "generalization": null,
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 3,
+      "county": "臺北市",
+      "locality": "台北市信義區",
+      "lat": 25.042696,
+      "lon": 121.5700126,
+      "generalization": null,
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 3,
+      "county": "臺北市",
+      "locality": "台北市中正區",
+      "lat": 25.033074,
+      "lon": 121.508146,
+      "generalization": null,
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 3,
+      "county": "桃園市",
+      "locality": "桃園市八德區",
+      "lat": 24.9544332,
+      "lon": 121.3014149,
+      "generalization": null,
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 3,
+      "county": "南投縣",
+      "locality": "南投縣集集鎮",
+      "lat": 23.8279088,
+      "lon": 120.7769333,
+      "generalization": null,
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 3,
+      "county": "臺中市",
+      "locality": "台中市西屯區",
+      "lat": 24.1795688,
+      "lon": 120.6037765,
+      "generalization": null,
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 3,
+      "county": "高雄市",
+      "locality": "高雄市鳥松區",
+      "lat": 22.6609776,
+      "lon": 120.3526879,
+      "generalization": null,
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 3,
+      "county": "花蓮縣",
+      "locality": "花蓮縣吉安鄉",
+      "lat": 23.9531512,
+      "lon": 121.5991347,
+      "generalization": null,
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 3,
+      "county": "新北市",
+      "locality": "新北市新店區",
+      "lat": 24.990368,
+      "lon": 121.536269,
+      "generalization": null,
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 3,
+      "county": "臺北市",
+      "locality": "台北市文山區",
+      "lat": 24.9823334,
+      "lon": 121.5699649,
+      "generalization": null,
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 3,
+      "county": "南投縣",
+      "locality": "南投縣草屯鎮",
+      "lat": 23.958386,
+      "lon": 120.7171817,
+      "generalization": null,
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 3,
+      "county": "南投縣",
+      "locality": "南投縣集集鎮",
+      "lat": 23.825355,
+      "lon": 120.769937,
+      "generalization": null,
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 3,
+      "county": "彰化縣",
+      "locality": "彰化縣花壇鄉",
+      "lat": 24.0421392,
+      "lon": 120.5607798,
+      "generalization": null,
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 3,
+      "county": "彰化縣",
+      "locality": "彰化縣花壇鄉",
+      "lat": 24.0421392,
+      "lon": 120.5607798,
+      "generalization": null,
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 3,
+      "county": "臺北市",
+      "locality": "台北市南港區",
+      "lat": 25.0547626,
+      "lon": 121.6035981,
+      "generalization": null,
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 3,
+      "county": "臺北市",
+      "locality": "台北市內湖區",
+      "lat": 25.0893531,
+      "lon": 121.620959,
+      "generalization": null,
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 3,
+      "county": "新北市",
+      "locality": "新北市金山區",
+      "lat": 25.2291343,
+      "lon": 121.6373527,
+      "generalization": null,
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 3,
+      "county": "新北市",
+      "locality": "新北市新店區",
+      "lat": 24.93882,
+      "lon": 121.50261,
+      "generalization": null,
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 3,
+      "county": "嘉義縣",
+      "locality": "嘉義縣梅山鄉",
+      "lat": 23.5632593,
+      "lon": 120.5954309,
+      "generalization": null,
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 3,
+      "county": "基隆市",
+      "locality": "基隆市中山區",
+      "lat": 25.145868,
+      "lon": 121.744379,
+      "generalization": null,
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 3,
+      "county": "新北市",
+      "locality": "新北市新店區",
+      "lat": 24.9008399,
+      "lon": 121.5664673,
+      "generalization": null,
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 3,
+      "county": "臺北市",
+      "locality": "台北市信義區",
+      "lat": 25.0263086,
+      "lon": 121.5794893,
+      "generalization": null,
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 3,
+      "county": "南投縣",
+      "locality": "南投縣埔里鎮",
+      "lat": 23.9319759,
+      "lon": 121.015803,
+      "generalization": null,
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 3,
+      "county": "南投縣",
+      "locality": "南投縣草屯鎮",
+      "lat": 23.96466,
+      "lon": 120.684541,
+      "generalization": null,
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 3,
+      "county": "臺中市",
+      "locality": "台中市東勢區",
+      "lat": 24.218519,
+      "lon": 120.8829,
+      "generalization": null,
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 3,
+      "county": "臺中市",
+      "locality": "台中市東勢區",
+      "lat": 24.218519,
+      "lon": 120.8829,
+      "generalization": null,
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 4,
+      "county": "臺北市",
+      "locality": "Taipei City",
+      "lat": 25.030745,
+      "lon": 121.5357,
+      "generalization": null,
+      "datasetName": "Observation.org, Nature data from around the World"
+    },
+    {
+      "month": 4,
+      "county": "臺北市",
+      "locality": "Taipei City",
+      "lat": 25.042341,
+      "lon": 121.514862,
+      "generalization": null,
+      "datasetName": "Observation.org, Nature data from around the World"
+    },
+    {
+      "month": 4,
+      "county": "臺北市",
+      "locality": "Taipei City",
+      "lat": 25.032902,
+      "lon": 121.533875,
+      "generalization": null,
+      "datasetName": "Observation.org, Nature data from around the World"
+    },
+    {
+      "month": 4,
+      "county": "臺北市",
+      "locality": "Taipei City",
+      "lat": 25.033085,
+      "lon": 121.522268,
+      "generalization": null,
+      "datasetName": "Observation.org, Nature data from around the World"
+    },
+    {
+      "month": 4,
+      "county": "臺北市",
+      "locality": "Taipei City",
+      "lat": 25.036199,
+      "lon": 121.521999,
+      "generalization": null,
+      "datasetName": "Observation.org, Nature data from around the World"
+    },
+    {
+      "month": 4,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 25.106965,
+      "lon": 121.470244,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局水利工程處轄管濕地及滯洪池生態監測資料"
+    },
+    {
+      "month": 4,
+      "county": "新北市",
+      "locality": "Taipei",
+      "lat": 25.130988,
+      "lon": 121.428452,
+      "generalization": null,
+      "datasetName": "Observation.org, Nature data from around the World"
+    },
+    {
+      "month": 4,
+      "county": "宜蘭縣",
+      "locality": "雙連埤重要濕地",
+      "lat": 24.748444,
+      "lon": 121.63863,
+      "generalization": null,
+      "datasetName": "113-114 年度雙連埤重要濕地(國家級)生態水質調查、濕地復育工作、濕地環境教育及社區參與計畫"
+    },
+    {
+      "month": 4,
+      "county": "宜蘭縣",
+      "locality": "雙連埤重要濕地",
+      "lat": 24.749972,
+      "lon": 121.63677,
+      "generalization": null,
+      "datasetName": "113-114 年度雙連埤重要濕地(國家級)生態水質調查、濕地復育工作、濕地環境教育及社區參與計畫"
+    },
+    {
+      "month": 4,
+      "county": "宜蘭縣",
+      "locality": "雙連埤重要濕地",
+      "lat": 24.753111,
+      "lon": 121.63686,
+      "generalization": null,
+      "datasetName": "113-114 年度雙連埤重要濕地(國家級)生態水質調查、濕地復育工作、濕地環境教育及社區參與計畫"
+    },
+    {
+      "month": 4,
+      "county": "高雄市",
+      "locality": "洲仔重要濕地",
+      "lat": 22.681638,
+      "lon": 120.29877,
+      "generalization": null,
+      "datasetName": "113-114年度洲仔重要濕地(國家級)生態調查、友善生態旅遊及環境教育社區參與計畫"
+    },
+    {
+      "month": 4,
+      "county": "高雄市",
+      "locality": "洲仔重要濕地",
+      "lat": 22.682888,
+      "lon": 120.29891,
+      "generalization": null,
+      "datasetName": "113-114年度洲仔重要濕地(國家級)生態調查、友善生態旅遊及環境教育社區參與計畫"
+    },
+    {
+      "month": 4,
+      "county": "高雄市",
+      "locality": "洲仔重要濕地",
+      "lat": 22.683111,
+      "lon": 120.29952,
+      "generalization": null,
+      "datasetName": "113-114年度洲仔重要濕地(國家級)生態調查、友善生態旅遊及環境教育社區參與計畫"
+    },
+    {
+      "month": 4,
+      "county": "高雄市",
+      "locality": "洲仔重要濕地",
+      "lat": 22.683222,
+      "lon": 120.30086,
+      "generalization": null,
+      "datasetName": "113-114年度洲仔重要濕地(國家級)生態調查、友善生態旅遊及環境教育社區參與計畫"
+    },
+    {
+      "month": 4,
+      "county": "高雄市",
+      "locality": "洲仔重要濕地",
+      "lat": 22.682722,
+      "lon": 120.3008,
+      "generalization": null,
+      "datasetName": "113-114年度洲仔重要濕地(國家級)生態調查、友善生態旅遊及環境教育社區參與計畫"
+    },
+    {
+      "month": 4,
+      "county": "高雄市",
+      "locality": "洲仔重要濕地",
+      "lat": 22.682722,
+      "lon": 120.3008,
+      "generalization": null,
+      "datasetName": "113-114年度洲仔重要濕地(國家級)生態調查、友善生態旅遊及環境教育社區參與計畫"
+    },
+    {
+      "month": 4,
+      "county": "臺北市",
+      "locality": "關渡重要濕地",
+      "lat": 25.119416,
+      "lon": 121.47155,
+      "generalization": null,
+      "datasetName": "113-114年度關渡及大漢新店重要濕地（國家級）核心保育區與環境教育區物種基礎調查計畫書"
+    },
+    {
+      "month": 4,
+      "county": "臺北市",
+      "locality": "大漢新店重要濕地",
+      "lat": 25.038416,
+      "lon": 121.4915,
+      "generalization": null,
+      "datasetName": "113-114年度關渡及大漢新店重要濕地（國家級）核心保育區與環境教育區物種基礎調查計畫書"
+    },
+    {
+      "month": 4,
+      "county": "高雄市",
+      "locality": "鳥松重要濕地",
+      "lat": 22.652888,
+      "lon": 120.35025,
+      "generalization": null,
+      "datasetName": "114年度水潤鳥松，生態樂園-鳥松濕地經營管理計畫"
+    },
+    {
+      "month": 4,
+      "county": "高雄市",
+      "locality": "援中港重要濕地",
+      "lat": 22.729777,
+      "lon": 120.27072,
+      "generalization": null,
+      "datasetName": "114年度援中港濕地經營管理暨民眾參與計畫"
+    },
+    {
+      "month": 4,
+      "county": "臺北市",
+      "locality": "陽明山國家公園",
+      "lat": 25.172836,
+      "lon": 121.530818,
+      "generalization": null,
+      "datasetName": "赤腹游蛇棲地生態監測計畫"
+    },
+    {
+      "month": 4,
+      "county": "苗栗縣",
+      "locality": "苗栗縣南庄鄉",
+      "lat": 24.53538,
+      "lon": 120.99031,
+      "generalization": null,
+      "datasetName": "苗栗賽夏巴卡山保護區預定地野生動物調查計畫"
+    },
+    {
+      "month": 4,
+      "county": "高雄市",
+      "locality": "林園人工重要濕地",
+      "lat": 22.483222,
+      "lon": 120.41797,
+      "generalization": null,
+      "datasetName": "114年度林園人工濕地碳匯調查及環境教育推廣計畫"
+    },
+    {
+      "month": 4,
+      "county": "高雄市",
+      "locality": "半屏湖重要濕地",
+      "lat": 22.691388,
+      "lon": 120.30633,
+      "generalization": null,
+      "datasetName": "114年度半屏湖濕地環境教育暨經營管理計畫"
+    },
+    {
+      "month": 4,
+      "county": "苗栗縣",
+      "locality": "苗栗縣南庄鄉",
+      "lat": 24.52141,
+      "lon": 120.99372,
+      "generalization": null,
+      "datasetName": "苗栗賽夏巴卡山保護區預定地野生動物調查計畫"
+    },
+    {
+      "month": 4,
+      "county": "苗栗縣",
+      "locality": "苗栗縣南庄鄉",
+      "lat": 24.53538,
+      "lon": 120.99031,
+      "generalization": null,
+      "datasetName": "苗栗賽夏巴卡山保護區預定地野生動物調查計畫"
+    },
+    {
+      "month": 4,
+      "county": "苗栗縣",
+      "locality": "苗栗縣南庄鄉",
+      "lat": 24.5069588435693,
+      "lon": 120.985925737514,
+      "generalization": null,
+      "datasetName": "苗栗賽夏巴卡山保護區預定地野生動物調查計畫"
+    },
+    {
+      "month": 4,
+      "county": "臺北市",
+      "locality": "陽明山國家公園",
+      "lat": 25.177065,
+      "lon": 121.535393,
+      "generalization": null,
+      "datasetName": "赤腹游蛇棲地生態監測計畫"
+    },
+    {
+      "month": 4,
+      "county": "臺北市",
+      "locality": "陽明山國家公園",
+      "lat": 25.179215,
+      "lon": 121.539887,
+      "generalization": null,
+      "datasetName": "赤腹游蛇棲地生態監測計畫"
+    },
+    {
+      "month": 4,
+      "county": "臺北市",
+      "locality": "陽明山國家公園",
+      "lat": 25.176464,
+      "lon": 121.536529,
+      "generalization": null,
+      "datasetName": "赤腹游蛇棲地生態監測計畫"
+    },
+    {
+      "month": 4,
+      "county": "臺北市",
+      "locality": "陽明山國家公園",
+      "lat": 25.176365,
+      "lon": 121.53751,
+      "generalization": null,
+      "datasetName": "赤腹游蛇棲地生態監測計畫"
+    },
+    {
+      "month": 4,
+      "county": "臺北市",
+      "locality": "陽明山國家公園",
+      "lat": 25.176484,
+      "lon": 121.538342,
+      "generalization": null,
+      "datasetName": "赤腹游蛇棲地生態監測計畫"
+    },
+    {
+      "month": 4,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 25.047428,
+      "lon": 121.608508,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局公園路燈工程管理處生態化公園及重要濕地生態監測資料"
+    },
+    {
+      "month": 4,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 25.047214,
+      "lon": 121.60827,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局公園路燈工程管理處生態化公園及重要濕地生態監測資料"
+    },
+    {
+      "month": 4,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 25.047282,
+      "lon": 121.606123,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局公園路燈工程管理處生態化公園及重要濕地生態監測資料"
+    },
+    {
+      "month": 4,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 25.043678,
+      "lon": 121.592661,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局公園路燈工程管理處生態化公園及重要濕地生態監測資料"
+    },
+    {
+      "month": 4,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 25.04297,
+      "lon": 121.592096,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局公園路燈工程管理處生態化公園及重要濕地生態監測資料"
+    },
+    {
+      "month": 4,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 25.04035,
+      "lon": 121.592595,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局公園路燈工程管理處生態化公園及重要濕地生態監測資料"
+    },
+    {
+      "month": 4,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 25.042538,
+      "lon": 121.591844,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局公園路燈工程管理處生態化公園及重要濕地生態監測資料"
+    },
+    {
+      "month": 4,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 25.043272,
+      "lon": 121.591145,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局公園路燈工程管理處生態化公園及重要濕地生態監測資料"
+    },
+    {
+      "month": 4,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 25.047774,
+      "lon": 121.595859,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局公園路燈工程管理處生態化公園及重要濕地生態監測資料"
+    },
+    {
+      "month": 4,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 25.045507,
+      "lon": 121.595074,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局公園路燈工程管理處生態化公園及重要濕地生態監測資料"
+    },
+    {
+      "month": 4,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 25.048008,
+      "lon": 121.596121,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局公園路燈工程管理處生態化公園及重要濕地生態監測資料"
+    },
+    {
+      "month": 4,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 25.047466,
+      "lon": 121.607961,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局公園路燈工程管理處生態化公園及重要濕地生態監測資料"
+    },
+    {
+      "month": 4,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 25.046319,
+      "lon": 121.608279,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局公園路燈工程管理處生態化公園及重要濕地生態監測資料"
+    },
+    {
+      "month": 4,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 25.016459,
+      "lon": 121.557173,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局公園路燈工程管理處生態化公園及重要濕地生態監測資料"
+    },
+    {
+      "month": 4,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 25.016328,
+      "lon": 121.557777,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局公園路燈工程管理處生態化公園及重要濕地生態監測資料"
+    },
+    {
+      "month": 4,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 25.062836,
+      "lon": 121.540555,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局公園路燈工程管理處生態化公園及重要濕地生態監測資料"
+    },
+    {
+      "month": 4,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 25.015739,
+      "lon": 121.557438,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局公園路燈工程管理處生態化公園及重要濕地生態監測資料"
+    },
+    {
+      "month": 4,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 25.015235,
+      "lon": 121.557826,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局公園路燈工程管理處生態化公園及重要濕地生態監測資料"
+    },
+    {
+      "month": 5,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 25.090187,
+      "lon": 121.596994,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局水利工程處轄管濕地及滯洪池生態監測資料"
+    },
+    {
+      "month": 5,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 25.08895,
+      "lon": 121.5987,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局水利工程處轄管濕地及滯洪池生態監測資料"
+    },
+    {
+      "month": 5,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 25.092678,
+      "lon": 121.596205,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局水利工程處轄管濕地及滯洪池生態監測資料"
+    },
+    {
+      "month": 5,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 25.091398,
+      "lon": 121.581232,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局水利工程處轄管濕地及滯洪池生態監測資料"
+    },
+    {
+      "month": 5,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 25.091723,
+      "lon": 121.580601,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局水利工程處轄管濕地及滯洪池生態監測資料"
+    },
+    {
+      "month": 5,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 25.091647,
+      "lon": 121.580034,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局水利工程處轄管濕地及滯洪池生態監測資料"
+    },
+    {
+      "month": 5,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 25.112666,
+      "lon": 121.484419,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局水利工程處轄管濕地及滯洪池生態監測資料"
+    },
+    {
+      "month": 5,
+      "county": "南投縣",
+      "locality": "南投--名間崁頂賞鷹平台(Nantou--Mingjian Kanding Raptors Observation Platform)",
+      "lat": 23.81565,
+      "lon": 120.660074,
+      "generalization": null,
+      "datasetName": "Birda - Global Observation Dataset"
+    },
+    {
+      "month": 5,
+      "county": "高雄市",
+      "locality": "洲仔重要濕地",
+      "lat": 22.680722,
+      "lon": 120.29805,
+      "generalization": null,
+      "datasetName": "113-114年度洲仔重要濕地(國家級)生態調查、友善生態旅遊及環境教育社區參與計畫"
+    },
+    {
+      "month": 5,
+      "county": "高雄市",
+      "locality": "洲仔重要濕地",
+      "lat": 22.681638,
+      "lon": 120.29877,
+      "generalization": null,
+      "datasetName": "113-114年度洲仔重要濕地(國家級)生態調查、友善生態旅遊及環境教育社區參與計畫"
+    },
+    {
+      "month": 5,
+      "county": "高雄市",
+      "locality": "洲仔重要濕地",
+      "lat": 22.682888,
+      "lon": 120.29891,
+      "generalization": null,
+      "datasetName": "113-114年度洲仔重要濕地(國家級)生態調查、友善生態旅遊及環境教育社區參與計畫"
+    },
+    {
+      "month": 5,
+      "county": "高雄市",
+      "locality": "洲仔重要濕地",
+      "lat": 22.683111,
+      "lon": 120.29952,
+      "generalization": null,
+      "datasetName": "113-114年度洲仔重要濕地(國家級)生態調查、友善生態旅遊及環境教育社區參與計畫"
+    },
+    {
+      "month": 5,
+      "county": "高雄市",
+      "locality": "洲仔重要濕地",
+      "lat": 22.683222,
+      "lon": 120.30086,
+      "generalization": null,
+      "datasetName": "113-114年度洲仔重要濕地(國家級)生態調查、友善生態旅遊及環境教育社區參與計畫"
+    },
+    {
+      "month": 5,
+      "county": "高雄市",
+      "locality": "洲仔重要濕地",
+      "lat": 22.682722,
+      "lon": 120.3008,
+      "generalization": null,
+      "datasetName": "113-114年度洲仔重要濕地(國家級)生態調查、友善生態旅遊及環境教育社區參與計畫"
+    },
+    {
+      "month": 5,
+      "county": "臺北市",
+      "locality": "關渡重要濕地",
+      "lat": 25.119416,
+      "lon": 121.47155,
+      "generalization": null,
+      "datasetName": "113-114年度關渡及大漢新店重要濕地（國家級）核心保育區與環境教育區物種基礎調查計畫書"
+    },
+    {
+      "month": 5,
+      "county": "臺北市",
+      "locality": "大漢新店重要濕地",
+      "lat": 25.038416,
+      "lon": 121.4915,
+      "generalization": null,
+      "datasetName": "113-114年度關渡及大漢新店重要濕地（國家級）核心保育區與環境教育區物種基礎調查計畫書"
+    },
+    {
+      "month": 5,
+      "county": "高雄市",
+      "locality": "鳥松重要濕地",
+      "lat": 22.652888,
+      "lon": 120.35025,
+      "generalization": null,
+      "datasetName": "114年度水潤鳥松，生態樂園-鳥松濕地經營管理計畫"
+    },
+    {
+      "month": 5,
+      "county": "花蓮縣",
+      "locality": "馬太鞍重要濕地",
+      "lat": 23.662083,
+      "lon": 121.41455,
+      "generalization": null,
+      "datasetName": "113-114年度馬太鞍重要濕地(國家級)生物資源調查暨濕地友善環境推動計畫"
+    },
+    {
+      "month": 5,
+      "county": "花蓮縣",
+      "locality": "馬太鞍重要濕地",
+      "lat": 23.662083,
+      "lon": 121.41455,
+      "generalization": null,
+      "datasetName": "113-114年度馬太鞍重要濕地(國家級)生物資源調查暨濕地友善環境推動計畫"
+    },
+    {
+      "month": 5,
+      "county": "花蓮縣",
+      "locality": "馬太鞍重要濕地",
+      "lat": 23.661527,
+      "lon": 121.41044,
+      "generalization": null,
+      "datasetName": "113-114年度馬太鞍重要濕地(國家級)生物資源調查暨濕地友善環境推動計畫"
+    },
+    {
+      "month": 5,
+      "county": "花蓮縣",
+      "locality": "馬太鞍重要濕地",
+      "lat": 23.661527,
+      "lon": 121.41044,
+      "generalization": null,
+      "datasetName": "113-114年度馬太鞍重要濕地(國家級)生物資源調查暨濕地友善環境推動計畫"
+    },
+    {
+      "month": 5,
+      "county": "花蓮縣",
+      "locality": "馬太鞍重要濕地",
+      "lat": 23.661527,
+      "lon": 121.41044,
+      "generalization": null,
+      "datasetName": "113-114年度馬太鞍重要濕地(國家級)生物資源調查暨濕地友善環境推動計畫"
+    },
+    {
+      "month": 5,
+      "county": "花蓮縣",
+      "locality": "馬太鞍重要濕地",
+      "lat": 23.666555,
+      "lon": 121.41416,
+      "generalization": null,
+      "datasetName": "113-114年度馬太鞍重要濕地(國家級)生物資源調查暨濕地友善環境推動計畫"
+    },
+    {
+      "month": 5,
+      "county": "高雄市",
+      "locality": "援中港重要濕地",
+      "lat": 22.721,
+      "lon": 120.25894,
+      "generalization": null,
+      "datasetName": "114年度援中港濕地經營管理暨民眾參與計畫"
+    },
+    {
+      "month": 5,
+      "county": "高雄市",
+      "locality": "援中港重要濕地",
+      "lat": 22.729777,
+      "lon": 120.27072,
+      "generalization": null,
+      "datasetName": "114年度援中港濕地經營管理暨民眾參與計畫"
+    },
+    {
+      "month": 5,
+      "county": "臺北市",
+      "locality": "陽明山國家公園",
+      "lat": 25.173769,
+      "lon": 121.534349,
+      "generalization": null,
+      "datasetName": "赤腹游蛇棲地生態監測計畫"
+    },
+    {
+      "month": 5,
+      "county": "臺北市",
+      "locality": "陽明山國家公園",
+      "lat": 25.178589,
+      "lon": 121.539865,
+      "generalization": null,
+      "datasetName": "赤腹游蛇棲地生態監測計畫"
+    },
+    {
+      "month": 5,
+      "county": "臺北市",
+      "locality": "陽明山國家公園",
+      "lat": 25.177414,
+      "lon": 121.537408,
+      "generalization": null,
+      "datasetName": "赤腹游蛇棲地生態監測計畫"
+    },
+    {
+      "month": 5,
+      "county": "高雄市",
+      "locality": "林園人工重要濕地",
+      "lat": 22.483222,
+      "lon": 120.41797,
+      "generalization": null,
+      "datasetName": "114年度林園人工濕地碳匯調查及環境教育推廣計畫"
+    },
+    {
+      "month": 5,
+      "county": "臺北市",
+      "locality": "陽明山國家公園",
+      "lat": 25.177956,
+      "lon": 121.537702,
+      "generalization": null,
+      "datasetName": "赤腹游蛇棲地生態監測計畫"
+    },
+    {
+      "month": 5,
+      "county": "臺北市",
+      "locality": "陽明山國家公園",
+      "lat": 25.177112,
+      "lon": 121.536302,
+      "generalization": null,
+      "datasetName": "赤腹游蛇棲地生態監測計畫"
+    },
+    {
+      "month": 5,
+      "county": "臺北市",
+      "locality": "陽明山國家公園",
+      "lat": 25.170998,
+      "lon": 121.533032,
+      "generalization": null,
+      "datasetName": "赤腹游蛇棲地生態監測計畫"
+    },
+    {
+      "month": 5,
+      "county": "臺北市",
+      "locality": "陽明山國家公園",
+      "lat": 25.175475,
+      "lon": 121.53593,
+      "generalization": null,
+      "datasetName": "赤腹游蛇棲地生態監測計畫"
+    },
+    {
+      "month": 5,
+      "county": "臺北市",
+      "locality": "陽明山國家公園",
+      "lat": 25.172197,
+      "lon": 121.533332,
+      "generalization": null,
+      "datasetName": "赤腹游蛇棲地生態監測計畫"
+    },
+    {
+      "month": 5,
+      "county": "臺北市",
+      "locality": "陽明山國家公園",
+      "lat": 25.173948,
+      "lon": 121.531809,
+      "generalization": null,
+      "datasetName": "赤腹游蛇棲地生態監測計畫"
+    },
+    {
+      "month": 5,
+      "county": "臺北市",
+      "locality": "陽明山國家公園",
+      "lat": 25.173701,
+      "lon": 121.534184,
+      "generalization": null,
+      "datasetName": "赤腹游蛇棲地生態監測計畫"
+    },
+    {
+      "month": 5,
+      "county": "臺北市",
+      "locality": "陽明山國家公園",
+      "lat": 25.177882,
+      "lon": 121.540556,
+      "generalization": null,
+      "datasetName": "赤腹游蛇棲地生態監測計畫"
+    },
+    {
+      "month": 5,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 25.021236,
+      "lon": 121.505996,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局公園路燈工程管理處生態化公園及重要濕地生態監測資料"
+    },
+    {
+      "month": 5,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 24.986803,
+      "lon": 121.559566,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局公園路燈工程管理處生態化公園及重要濕地生態監測資料"
+    },
+    {
+      "month": 5,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 25.022333,
+      "lon": 121.505476,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局公園路燈工程管理處生態化公園及重要濕地生態監測資料"
+    },
+    {
+      "month": 5,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 25.022601,
+      "lon": 121.50484,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局公園路燈工程管理處生態化公園及重要濕地生態監測資料"
+    },
+    {
+      "month": 5,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 24.986459,
+      "lon": 121.559178,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局公園路燈工程管理處生態化公園及重要濕地生態監測資料"
+    },
+    {
+      "month": 5,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 25.024504,
+      "lon": 121.504862,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局公園路燈工程管理處生態化公園及重要濕地生態監測資料"
+    },
+    {
+      "month": 5,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 24.987626,
+      "lon": 121.55698,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局公園路燈工程管理處生態化公園及重要濕地生態監測資料"
+    },
+    {
+      "month": 5,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 24.98744,
+      "lon": 121.557477,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局公園路燈工程管理處生態化公園及重要濕地生態監測資料"
+    },
+    {
+      "month": 5,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 25.023115,
+      "lon": 121.505505,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局公園路燈工程管理處生態化公園及重要濕地生態監測資料"
+    },
+    {
+      "month": 5,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 25.082184,
+      "lon": 121.603281,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局公園路燈工程管理處生態化公園及重要濕地生態監測資料"
+    },
+    {
+      "month": 5,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 25.080065,
+      "lon": 121.603953,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局公園路燈工程管理處生態化公園及重要濕地生態監測資料"
+    },
+    {
+      "month": 5,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 25.077961,
+      "lon": 121.606409,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局公園路燈工程管理處生態化公園及重要濕地生態監測資料"
+    },
+    {
+      "month": 5,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 25.080988,
+      "lon": 121.58583,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局公園路燈工程管理處生態化公園及重要濕地生態監測資料"
+    },
+    {
+      "month": 6,
+      "county": "臺北市",
+      "locality": "大安森林公園平面圖",
+      "lat": 25.03149,
+      "lon": 121.535515,
+      "generalization": null,
+      "datasetName": "Birda - Global Observation Dataset"
+    },
+    {
+      "month": 6,
+      "county": "宜蘭縣",
+      "locality": "宜蘭縣蘇澳鎮",
+      "lat": 24.4605146928305,
+      "lon": 121.817204549856,
+      "generalization": null,
+      "datasetName": "114年南澳溪流域保育軸帶-朝陽環山廢耕地資源調查計畫案"
+    },
+    {
+      "month": 6,
+      "county": "高雄市",
+      "locality": "洲仔重要濕地",
+      "lat": 22.680722,
+      "lon": 120.29805,
+      "generalization": null,
+      "datasetName": "113-114年度洲仔重要濕地(國家級)生態調查、友善生態旅遊及環境教育社區參與計畫"
+    },
+    {
+      "month": 6,
+      "county": "高雄市",
+      "locality": "洲仔重要濕地",
+      "lat": 22.681638,
+      "lon": 120.29877,
+      "generalization": null,
+      "datasetName": "113-114年度洲仔重要濕地(國家級)生態調查、友善生態旅遊及環境教育社區參與計畫"
+    },
+    {
+      "month": 6,
+      "county": "高雄市",
+      "locality": "洲仔重要濕地",
+      "lat": 22.682888,
+      "lon": 120.29891,
+      "generalization": null,
+      "datasetName": "113-114年度洲仔重要濕地(國家級)生態調查、友善生態旅遊及環境教育社區參與計畫"
+    },
+    {
+      "month": 6,
+      "county": "臺北市",
+      "locality": "關渡重要濕地",
+      "lat": 25.119416,
+      "lon": 121.47155,
+      "generalization": null,
+      "datasetName": "113-114年度關渡及大漢新店重要濕地（國家級）核心保育區與環境教育區物種基礎調查計畫書"
+    },
+    {
+      "month": 6,
+      "county": "高雄市",
+      "locality": "鳥松重要濕地",
+      "lat": 22.652888,
+      "lon": 120.35025,
+      "generalization": null,
+      "datasetName": "114年度水潤鳥松，生態樂園-鳥松濕地經營管理計畫"
+    },
+    {
+      "month": 6,
+      "county": "臺北市",
+      "locality": "陽明山國家公園",
+      "lat": 25.176996,
+      "lon": 121.536759,
+      "generalization": null,
+      "datasetName": "赤腹游蛇棲地生態監測計畫"
+    },
+    {
+      "month": 6,
+      "county": "臺北市",
+      "locality": "陽明山國家公園",
+      "lat": 25.177412,
+      "lon": 121.536455,
+      "generalization": null,
+      "datasetName": "赤腹游蛇棲地生態監測計畫"
+    },
+    {
+      "month": 6,
+      "county": "臺北市",
+      "locality": "陽明山國家公園",
+      "lat": 25.172799,
+      "lon": 121.53401,
+      "generalization": null,
+      "datasetName": "赤腹游蛇棲地生態監測計畫"
+    },
+    {
+      "month": 6,
+      "county": "臺北市",
+      "locality": "陽明山國家公園",
+      "lat": 25.177744,
+      "lon": 121.537513,
+      "generalization": null,
+      "datasetName": "赤腹游蛇棲地生態監測計畫"
+    },
+    {
+      "month": 6,
+      "county": "高雄市",
+      "locality": "林園人工重要濕地",
+      "lat": 22.483222,
+      "lon": 120.41797,
+      "generalization": null,
+      "datasetName": "114年度林園人工濕地碳匯調查及環境教育推廣計畫"
+    },
+    {
+      "month": 6,
+      "county": "新北市",
+      "locality": "新北市貢寮區",
+      "lat": 25.0188371963887,
+      "lon": 121.923824221541,
+      "generalization": null,
+      "datasetName": "114年度新北市田寮洋地區生態調查及棲地營造暨友善耕作轉作協力委託專業服務案"
+    },
+    {
+      "month": 6,
+      "county": "臺北市",
+      "locality": "陽明山國家公園",
+      "lat": 25.176659,
+      "lon": 121.537298,
+      "generalization": null,
+      "datasetName": "赤腹游蛇棲地生態監測計畫"
+    },
+    {
+      "month": 6,
+      "county": "臺北市",
+      "locality": "陽明山國家公園",
+      "lat": 25.17641,
+      "lon": 121.537552,
+      "generalization": null,
+      "datasetName": "赤腹游蛇棲地生態監測計畫"
+    },
+    {
+      "month": 6,
+      "county": "臺北市",
+      "locality": "陽明山國家公園",
+      "lat": 25.178199,
+      "lon": 121.535701,
+      "generalization": null,
+      "datasetName": "赤腹游蛇棲地生態監測計畫"
+    },
+    {
+      "month": 6,
+      "county": "臺北市",
+      "locality": "陽明山國家公園",
+      "lat": 25.178815,
+      "lon": 121.540073,
+      "generalization": null,
+      "datasetName": "赤腹游蛇棲地生態監測計畫"
+    },
+    {
+      "month": 6,
+      "county": "臺北市",
+      "locality": "陽明山國家公園",
+      "lat": 25.175796,
+      "lon": 121.536263,
+      "generalization": null,
+      "datasetName": "赤腹游蛇棲地生態監測計畫"
+    },
+    {
+      "month": 6,
+      "county": "臺北市",
+      "locality": "陽明山國家公園",
+      "lat": 25.177884,
+      "lon": 121.537288,
+      "generalization": null,
+      "datasetName": "赤腹游蛇棲地生態監測計畫"
+    },
+    {
+      "month": 6,
+      "county": "臺北市",
+      "locality": "陽明山國家公園",
+      "lat": 25.172596,
+      "lon": 121.533802,
+      "generalization": null,
+      "datasetName": "赤腹游蛇棲地生態監測計畫"
+    },
+    {
+      "month": 6,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 25.113937,
+      "lon": 121.49077,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局水利工程處轄管濕地及滯洪池生態監測資料"
+    },
+    {
+      "month": 6,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 24.985671,
+      "lon": 121.579531,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局水利工程處轄管濕地及滯洪池生態監測資料"
+    },
+    {
+      "month": 6,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 24.984434,
+      "lon": 121.576001,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局水利工程處轄管濕地及滯洪池生態監測資料"
+    },
+    {
+      "month": 6,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 24.983925,
+      "lon": 121.575055,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局水利工程處轄管濕地及滯洪池生態監測資料"
+    },
+    {
+      "month": 6,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 24.983295,
+      "lon": 121.573611,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局水利工程處轄管濕地及滯洪池生態監測資料"
+    },
+    {
+      "month": 6,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 24.982563,
+      "lon": 121.572436,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局水利工程處轄管濕地及滯洪池生態監測資料"
+    },
+    {
+      "month": 6,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 25.11285,
+      "lon": 121.491797,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局水利工程處轄管濕地及滯洪池生態監測資料"
+    },
+    {
+      "month": 6,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 25.010062,
+      "lon": 121.532607,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局水利工程處轄管濕地及滯洪池生態監測資料"
+    },
+    {
+      "month": 6,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 25.009929,
+      "lon": 121.532384,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局水利工程處轄管濕地及滯洪池生態監測資料"
+    },
+    {
+      "month": 6,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 25.009839,
+      "lon": 121.533468,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局水利工程處轄管濕地及滯洪池生態監測資料"
+    },
+    {
+      "month": 6,
+      "county": "臺北市",
+      "locality": "Taipei, Taiwan",
+      "lat": 25.119474528,
+      "lon": 121.5341630971,
+      "generalization": null,
+      "datasetName": "iNaturalist Research-grade Observations"
+    },
+    {
+      "month": 6,
+      "county": "新北市",
+      "locality": "Taipei, Taiwan",
+      "lat": 25.1734106425,
+      "lon": 121.5178606287,
+      "generalization": null,
+      "datasetName": "iNaturalist Research-grade Observations"
+    },
+    {
+      "month": 6,
+      "county": "彰化縣",
+      "locality": "Changhua, Taiwan",
+      "lat": 23.8773073563,
+      "lon": 120.6249975041,
+      "generalization": null,
+      "datasetName": "iNaturalist Research-grade Observations"
+    },
+    {
+      "month": 6,
+      "county": "基隆市",
+      "locality": "Keelung City, Taiwan",
+      "lat": 25.158859367,
+      "lon": 121.7052071985,
+      "generalization": null,
+      "datasetName": "iNaturalist Research-grade Observations"
+    },
+    {
+      "month": 6,
+      "county": "苗栗縣",
+      "locality": "Miaoli, Taiwan",
+      "lat": 24.4348287219,
+      "lon": 120.7345760541,
+      "generalization": null,
+      "datasetName": "iNaturalist Research-grade Observations"
+    },
+    {
+      "month": 6,
+      "county": "臺北市",
+      "locality": "Taipei, Taiwan",
+      "lat": 25.1205683631,
+      "lon": 121.5330290524,
+      "generalization": null,
+      "datasetName": "iNaturalist Research-grade Observations"
+    },
+    {
+      "month": 6,
+      "county": "苗栗縣",
+      "locality": "Miaoli, Taiwan",
+      "lat": 24.5178490768,
+      "lon": 120.7266818776,
+      "generalization": null,
+      "datasetName": "iNaturalist Research-grade Observations"
+    },
+    {
+      "month": 6,
+      "county": "桃園市",
+      "locality": "Taoyuan, Taiwan",
+      "lat": 24.9520111111,
+      "lon": 121.3006694444,
+      "generalization": null,
+      "datasetName": "iNaturalist Research-grade Observations"
+    },
+    {
+      "month": 6,
+      "county": "桃園市",
+      "locality": "Taoyuan, Taiwan",
+      "lat": 24.9520111111,
+      "lon": 121.3006694444,
+      "generalization": null,
+      "datasetName": "iNaturalist Research-grade Observations"
+    },
+    {
+      "month": 6,
+      "county": "新北市",
+      "locality": "Taipei, Taiwan",
+      "lat": 25.1034202576,
+      "lon": 121.829750061,
+      "generalization": null,
+      "datasetName": "iNaturalist Research-grade Observations"
+    },
+    {
+      "month": 6,
+      "county": "臺南市",
+      "locality": "Tainan old, Taiwan",
+      "lat": 22.9553018,
+      "lon": 120.2305374,
+      "generalization": null,
+      "datasetName": "iNaturalist Research-grade Observations"
+    },
+    {
+      "month": 6,
+      "county": "臺南市",
+      "locality": "Tainan old, Taiwan",
+      "lat": 22.9947983,
+      "lon": 120.2362522,
+      "generalization": null,
+      "datasetName": "iNaturalist Research-grade Observations"
+    },
+    {
+      "month": 6,
+      "county": "花蓮縣",
+      "locality": "Hualien, Taiwan",
+      "lat": 23.9789138975,
+      "lon": 121.5941580454,
+      "generalization": null,
+      "datasetName": "iNaturalist Research-grade Observations"
+    },
+    {
+      "month": 6,
+      "county": "臺中市",
+      "locality": "Taichung old, Taiwan",
+      "lat": 24.2088639371,
+      "lon": 120.5958130579,
+      "generalization": null,
+      "datasetName": "iNaturalist Research-grade Observations"
+    },
+    {
+      "month": 6,
+      "county": "臺南市",
+      "locality": "Chiayi, Taiwan",
+      "lat": 23.33144,
+      "lon": 120.48277,
+      "generalization": null,
+      "datasetName": "iNaturalist Research-grade Observations"
+    },
+    {
+      "month": 6,
+      "county": "新竹市",
+      "locality": "Hsinchu, Taiwan",
+      "lat": 24.7749576767,
+      "lon": 120.9717823439,
+      "generalization": null,
+      "datasetName": "iNaturalist Research-grade Observations"
+    },
+    {
+      "month": 6,
+      "county": "彰化縣",
+      "locality": "Changhwa, Taiwan",
+      "lat": 24.023305,
+      "lon": 120.598205,
+      "generalization": null,
+      "datasetName": "iNaturalist Research-grade Observations"
+    },
+    {
+      "month": 6,
+      "county": "屏東縣",
+      "locality": "Pingtung, Taiwan",
+      "lat": 21.9906739737,
+      "lon": 120.76053791,
+      "generalization": null,
+      "datasetName": "iNaturalist Research-grade Observations"
+    },
+    {
+      "month": 6,
+      "county": "臺北市",
+      "locality": "Taipei, Taiwan",
+      "lat": 25.1231410969,
+      "lon": 121.5204775973,
+      "generalization": null,
+      "datasetName": "iNaturalist Research-grade Observations"
+    },
+    {
+      "month": 6,
+      "county": "臺北市",
+      "locality": "Taipei, Taiwan",
+      "lat": 25.0177000034,
+      "lon": 121.5390756158,
+      "generalization": null,
+      "datasetName": "iNaturalist Research-grade Observations"
+    },
+    {
+      "month": 7,
+      "county": "高雄市",
+      "locality": "高雄--高雄公園 (Kaohsiung City--Kaohsiung Park)",
+      "lat": 22.568513,
+      "lon": 120.344421,
+      "generalization": null,
+      "datasetName": "Birda - Global Observation Dataset"
+    },
+    {
+      "month": 7,
+      "county": "高雄市",
+      "locality": "洲仔重要濕地",
+      "lat": 22.680722,
+      "lon": 120.29805,
+      "generalization": null,
+      "datasetName": "113-114年度洲仔重要濕地(國家級)生態調查、友善生態旅遊及環境教育社區參與計畫"
+    },
+    {
+      "month": 7,
+      "county": "高雄市",
+      "locality": "洲仔重要濕地",
+      "lat": 22.681638,
+      "lon": 120.29877,
+      "generalization": null,
+      "datasetName": "113-114年度洲仔重要濕地(國家級)生態調查、友善生態旅遊及環境教育社區參與計畫"
+    },
+    {
+      "month": 7,
+      "county": "高雄市",
+      "locality": "洲仔重要濕地",
+      "lat": 22.683111,
+      "lon": 120.29952,
+      "generalization": null,
+      "datasetName": "113-114年度洲仔重要濕地(國家級)生態調查、友善生態旅遊及環境教育社區參與計畫"
+    },
+    {
+      "month": 7,
+      "county": "高雄市",
+      "locality": "洲仔重要濕地",
+      "lat": 22.683222,
+      "lon": 120.30086,
+      "generalization": null,
+      "datasetName": "113-114年度洲仔重要濕地(國家級)生態調查、友善生態旅遊及環境教育社區參與計畫"
+    },
+    {
+      "month": 7,
+      "county": "臺北市",
+      "locality": "關渡重要濕地",
+      "lat": 25.119416,
+      "lon": 121.47155,
+      "generalization": null,
+      "datasetName": "113-114年度關渡及大漢新店重要濕地（國家級）核心保育區與環境教育區物種基礎調查計畫書"
+    },
+    {
+      "month": 7,
+      "county": "高雄市",
+      "locality": "鳥松重要濕地",
+      "lat": 22.652888,
+      "lon": 120.35025,
+      "generalization": null,
+      "datasetName": "114年度水潤鳥松，生態樂園-鳥松濕地經營管理計畫"
+    },
+    {
+      "month": 7,
+      "county": "高雄市",
+      "locality": "鳥松重要濕地",
+      "lat": 22.652888,
+      "lon": 120.35025,
+      "generalization": null,
+      "datasetName": "114年度水潤鳥松，生態樂園-鳥松濕地經營管理計畫"
+    },
+    {
+      "month": 7,
+      "county": "臺北市",
+      "locality": "陽明山國家公園",
+      "lat": 25.178695,
+      "lon": 121.539802,
+      "generalization": null,
+      "datasetName": "赤腹游蛇棲地生態監測計畫"
+    },
+    {
+      "month": 7,
+      "county": "臺北市",
+      "locality": "陽明山國家公園",
+      "lat": 25.175906,
+      "lon": 121.535992,
+      "generalization": null,
+      "datasetName": "赤腹游蛇棲地生態監測計畫"
+    },
+    {
+      "month": 7,
+      "county": "臺北市",
+      "locality": "陽明山國家公園",
+      "lat": 25.177567,
+      "lon": 121.535355,
+      "generalization": null,
+      "datasetName": "赤腹游蛇棲地生態監測計畫"
+    },
+    {
+      "month": 7,
+      "county": "苗栗縣",
+      "locality": "苗栗縣南庄鄉",
+      "lat": 24.5233263919813,
+      "lon": 121.004423170131,
+      "generalization": null,
+      "datasetName": "苗栗賽夏巴卡山保護區預定地野生動物調查計畫"
+    },
+    {
+      "month": 7,
+      "county": "苗栗縣",
+      "locality": "苗栗縣南庄鄉",
+      "lat": 24.5309883030032,
+      "lon": 120.992956243232,
+      "generalization": null,
+      "datasetName": "苗栗賽夏巴卡山保護區預定地野生動物調查計畫"
+    },
+    {
+      "month": 7,
+      "county": "苗栗縣",
+      "locality": "苗栗縣南庄鄉",
+      "lat": 24.5247,
+      "lon": 121.0074,
+      "generalization": null,
+      "datasetName": "苗栗賽夏巴卡山保護區預定地野生動物調查計畫"
+    },
+    {
+      "month": 7,
+      "county": "臺北市",
+      "locality": "陽明山國家公園",
+      "lat": 25.176277,
+      "lon": 121.537522,
+      "generalization": null,
+      "datasetName": "赤腹游蛇棲地生態監測計畫"
+    },
+    {
+      "month": 7,
+      "county": "臺北市",
+      "locality": "陽明山國家公園",
+      "lat": 25.177233,
+      "lon": 121.536402,
+      "generalization": null,
+      "datasetName": "赤腹游蛇棲地生態監測計畫"
+    },
+    {
+      "month": 7,
+      "county": "臺北市",
+      "locality": "陽明山國家公園",
+      "lat": 25.175077,
+      "lon": 121.535229,
+      "generalization": null,
+      "datasetName": "赤腹游蛇棲地生態監測計畫"
+    },
+    {
+      "month": 7,
+      "county": "臺北市",
+      "locality": "陽明山國家公園",
+      "lat": 25.177443,
+      "lon": 121.53617,
+      "generalization": null,
+      "datasetName": "赤腹游蛇棲地生態監測計畫"
+    },
+    {
+      "month": 7,
+      "county": "臺北市",
+      "locality": "陽明山國家公園",
+      "lat": 25.17295,
+      "lon": 121.533813,
+      "generalization": null,
+      "datasetName": "赤腹游蛇棲地生態監測計畫"
+    },
+    {
+      "month": 7,
+      "county": "臺北市",
+      "locality": "陽明山國家公園",
+      "lat": 25.176275,
+      "lon": 121.537488,
+      "generalization": null,
+      "datasetName": "赤腹游蛇棲地生態監測計畫"
+    },
+    {
+      "month": 7,
+      "county": "臺北市",
+      "locality": "陽明山國家公園",
+      "lat": 25.178887,
+      "lon": 121.539722,
+      "generalization": null,
+      "datasetName": "赤腹游蛇棲地生態監測計畫"
+    },
+    {
+      "month": 7,
+      "county": "臺北市",
+      "locality": "陽明山國家公園",
+      "lat": 25.176281,
+      "lon": 121.536252,
+      "generalization": null,
+      "datasetName": "赤腹游蛇棲地生態監測計畫"
+    },
+    {
+      "month": 7,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 25.112827,
+      "lon": 121.49129,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局水利工程處轄管濕地及滯洪池生態監測資料"
+    },
+    {
+      "month": 7,
+      "county": "苗栗縣",
+      "locality": "苗栗縣南庄鄉",
+      "lat": 24.52141,
+      "lon": 120.99372,
+      "generalization": null,
+      "datasetName": "苗栗賽夏巴卡山保護區預定地野生動物調查計畫"
+    },
+    {
+      "month": 7,
+      "county": "苗栗縣",
+      "locality": "苗栗縣南庄鄉",
+      "lat": 24.53538,
+      "lon": 120.99031,
+      "generalization": null,
+      "datasetName": "苗栗賽夏巴卡山保護區預定地野生動物調查計畫"
+    },
+    {
+      "month": 7,
+      "county": "苗栗縣",
+      "locality": "苗栗縣南庄鄉",
+      "lat": 24.51772,
+      "lon": 121.00603,
+      "generalization": null,
+      "datasetName": "苗栗賽夏巴卡山保護區預定地野生動物調查計畫"
+    },
+    {
+      "month": 7,
+      "county": "苗栗縣",
+      "locality": "苗栗縣南庄鄉",
+      "lat": 24.5233263919813,
+      "lon": 121.004423170131,
+      "generalization": null,
+      "datasetName": "苗栗賽夏巴卡山保護區預定地野生動物調查計畫"
+    },
+    {
+      "month": 7,
+      "county": "新北市",
+      "locality": "新北市貢寮區",
+      "lat": 25.0188372796632,
+      "lon": 121.923825203012,
+      "generalization": null,
+      "datasetName": "114年度新北市田寮洋地區生態調查及棲地營造暨友善耕作轉作協力委託專業服務案"
+    },
+    {
+      "month": 7,
+      "county": "臺北市",
+      "locality": "Taipei, Taiwan",
+      "lat": 25.0271138333,
+      "lon": 121.635025,
+      "generalization": null,
+      "datasetName": "iNaturalist Research-grade Observations"
+    },
+    {
+      "month": 7,
+      "county": "新北市",
+      "locality": "Taipei, Taiwan",
+      "lat": 24.9448388382,
+      "lon": 121.3731902914,
+      "generalization": null,
+      "datasetName": "iNaturalist Research-grade Observations"
+    },
+    {
+      "month": 7,
+      "county": "臺南市",
+      "locality": "Kaohsiung, Taiwan",
+      "lat": 22.961745,
+      "lon": 120.360075,
+      "generalization": null,
+      "datasetName": "iNaturalist Research-grade Observations"
+    },
+    {
+      "month": 7,
+      "county": "臺南市",
+      "locality": "Kaohsiung, Taiwan",
+      "lat": 22.9617816667,
+      "lon": 120.3585583333,
+      "generalization": null,
+      "datasetName": "iNaturalist Research-grade Observations"
+    },
+    {
+      "month": 7,
+      "county": "臺南市",
+      "locality": "Kaohsiung, Taiwan",
+      "lat": 22.9619266667,
+      "lon": 120.3685583333,
+      "generalization": null,
+      "datasetName": "iNaturalist Research-grade Observations"
+    },
+    {
+      "month": 7,
+      "county": "臺南市",
+      "locality": "Kaohsiung, Taiwan",
+      "lat": 22.962115,
+      "lon": 120.3685566667,
+      "generalization": null,
+      "datasetName": "iNaturalist Research-grade Observations"
+    },
+    {
+      "month": 7,
+      "county": "臺北市",
+      "locality": "Taipei, Taiwan",
+      "lat": 25.1557767,
+      "lon": 121.5532416,
+      "generalization": null,
+      "datasetName": "iNaturalist Research-grade Observations"
+    },
+    {
+      "month": 7,
+      "county": "新北市",
+      "locality": "Taipei, Taiwan",
+      "lat": 25.088424358,
+      "lon": 121.8272763811,
+      "generalization": null,
+      "datasetName": "iNaturalist Research-grade Observations"
+    },
+    {
+      "month": 7,
+      "county": "屏東縣",
+      "locality": "Pingtung, Taiwan",
+      "lat": 21.9630910317,
+      "lon": 120.8130059392,
+      "generalization": null,
+      "datasetName": "iNaturalist Research-grade Observations"
+    },
+    {
+      "month": 7,
+      "county": "臺北市",
+      "locality": "Taipei, Taiwan",
+      "lat": 25.087435,
+      "lon": 121.555395,
+      "generalization": null,
+      "datasetName": "iNaturalist Research-grade Observations"
+    },
+    {
+      "month": 7,
+      "county": "臺北市",
+      "locality": "Taipei, Taiwan",
+      "lat": 25.0872259732,
+      "lon": 121.5562553273,
+      "generalization": null,
+      "datasetName": "iNaturalist Research-grade Observations"
+    },
+    {
+      "month": 7,
+      "county": "臺北市",
+      "locality": "Taipei, Taiwan",
+      "lat": 25.0189487349,
+      "lon": 121.5359487391,
+      "generalization": null,
+      "datasetName": "iNaturalist Research-grade Observations"
+    },
+    {
+      "month": 7,
+      "county": "臺北市",
+      "locality": "Taipei, Taiwan",
+      "lat": 25.0934794,
+      "lon": 121.5317689,
+      "generalization": null,
+      "datasetName": "iNaturalist Research-grade Observations"
+    },
+    {
+      "month": 7,
+      "county": "宜蘭縣",
+      "locality": "Ilan, Taiwan",
+      "lat": 24.7593433333,
+      "lon": 121.6097516667,
+      "generalization": null,
+      "datasetName": "iNaturalist Research-grade Observations"
+    },
+    {
+      "month": 7,
+      "county": "高雄市",
+      "locality": "Kaohsiung, Taiwan",
+      "lat": 22.89156076,
+      "lon": 120.6254267499,
+      "generalization": null,
+      "datasetName": "iNaturalist Research-grade Observations"
+    },
+    {
+      "month": 7,
+      "county": "高雄市",
+      "locality": "Kaohsiung, Taiwan",
+      "lat": 22.8916022,
+      "lon": 120.6254242,
+      "generalization": null,
+      "datasetName": "iNaturalist Research-grade Observations"
+    },
+    {
+      "month": 7,
+      "county": "臺中市",
+      "locality": "Taichung City, Taiwan",
+      "lat": 24.1912401775,
+      "lon": 120.7432748541,
+      "generalization": null,
+      "datasetName": "iNaturalist Research-grade Observations"
+    },
+    {
+      "month": 7,
+      "county": "新北市",
+      "locality": "Taipei, Taiwan",
+      "lat": 25.0514098632,
+      "lon": 121.4309690296,
+      "generalization": null,
+      "datasetName": "iNaturalist Research-grade Observations"
+    },
+    {
+      "month": 7,
+      "county": "新北市",
+      "locality": "Taipei, Taiwan",
+      "lat": 25.0513221667,
+      "lon": 121.43093,
+      "generalization": null,
+      "datasetName": "iNaturalist Research-grade Observations"
+    },
+    {
+      "month": 7,
+      "county": "新北市",
+      "locality": "Taipei, Taiwan",
+      "lat": 25.0513638889,
+      "lon": 121.430825,
+      "generalization": null,
+      "datasetName": "iNaturalist Research-grade Observations"
+    },
+    {
+      "month": 7,
+      "county": "新北市",
+      "locality": "Taipei, Taiwan",
+      "lat": 25.0513278333,
+      "lon": 121.430855,
+      "generalization": null,
+      "datasetName": "iNaturalist Research-grade Observations"
+    },
+    {
+      "month": 7,
+      "county": "新北市",
+      "locality": "Taipei, Taiwan",
+      "lat": 25.0513555556,
+      "lon": 121.4310305556,
+      "generalization": null,
+      "datasetName": "iNaturalist Research-grade Observations"
+    },
+    {
+      "month": 8,
+      "county": "桃園市",
+      "locality": "桃園市復興區",
+      "lat": 24.70669,
+      "lon": 121.42492,
+      "generalization": null,
+      "datasetName": "公共工程資訊網-大溪33林班邊坡穩定及落石防護工程"
+    },
+    {
+      "month": 8,
+      "county": "宜蘭縣",
+      "locality": "雙連埤重要濕地",
+      "lat": 24.748444,
+      "lon": 121.63863,
+      "generalization": null,
+      "datasetName": "113-114 年度雙連埤重要濕地(國家級)生態水質調查、濕地復育工作、濕地環境教育及社區參與計畫"
+    },
+    {
+      "month": 8,
+      "county": "高雄市",
+      "locality": "洲仔重要濕地",
+      "lat": 22.681638,
+      "lon": 120.29877,
+      "generalization": null,
+      "datasetName": "113-114年度洲仔重要濕地(國家級)生態調查、友善生態旅遊及環境教育社區參與計畫"
+    },
+    {
+      "month": 8,
+      "county": "高雄市",
+      "locality": "洲仔重要濕地",
+      "lat": 22.682888,
+      "lon": 120.29891,
+      "generalization": null,
+      "datasetName": "113-114年度洲仔重要濕地(國家級)生態調查、友善生態旅遊及環境教育社區參與計畫"
+    },
+    {
+      "month": 8,
+      "county": "高雄市",
+      "locality": "洲仔重要濕地",
+      "lat": 22.683111,
+      "lon": 120.29952,
+      "generalization": null,
+      "datasetName": "113-114年度洲仔重要濕地(國家級)生態調查、友善生態旅遊及環境教育社區參與計畫"
+    },
+    {
+      "month": 8,
+      "county": "高雄市",
+      "locality": "洲仔重要濕地",
+      "lat": 22.683222,
+      "lon": 120.30086,
+      "generalization": null,
+      "datasetName": "113-114年度洲仔重要濕地(國家級)生態調查、友善生態旅遊及環境教育社區參與計畫"
+    },
+    {
+      "month": 8,
+      "county": "高雄市",
+      "locality": "洲仔重要濕地",
+      "lat": 22.682722,
+      "lon": 120.3008,
+      "generalization": null,
+      "datasetName": "113-114年度洲仔重要濕地(國家級)生態調查、友善生態旅遊及環境教育社區參與計畫"
+    },
+    {
+      "month": 8,
+      "county": "高雄市",
+      "locality": "洲仔重要濕地",
+      "lat": 22.682722,
+      "lon": 120.3008,
+      "generalization": null,
+      "datasetName": "113-114年度洲仔重要濕地(國家級)生態調查、友善生態旅遊及環境教育社區參與計畫"
+    },
+    {
+      "month": 8,
+      "county": "臺北市",
+      "locality": "關渡重要濕地",
+      "lat": 25.119416,
+      "lon": 121.47155,
+      "generalization": null,
+      "datasetName": "113-114年度關渡及大漢新店重要濕地（國家級）核心保育區與環境教育區物種基礎調查計畫書"
+    },
+    {
+      "month": 8,
+      "county": "高雄市",
+      "locality": "鳥松重要濕地",
+      "lat": 22.652888,
+      "lon": 120.35025,
+      "generalization": null,
+      "datasetName": "114年度水潤鳥松，生態樂園-鳥松濕地經營管理計畫"
+    },
+    {
+      "month": 8,
+      "county": "臺北市",
+      "locality": "陽明山國家公園",
+      "lat": 25.176583,
+      "lon": 121.539364,
+      "generalization": null,
+      "datasetName": "赤腹游蛇棲地生態監測計畫"
+    },
+    {
+      "month": 8,
+      "county": "臺北市",
+      "locality": "陽明山國家公園",
+      "lat": 25.17632,
+      "lon": 121.537288,
+      "generalization": null,
+      "datasetName": "赤腹游蛇棲地生態監測計畫"
+    },
+    {
+      "month": 8,
+      "county": "臺北市",
+      "locality": "陽明山國家公園",
+      "lat": 25.176559,
+      "lon": 121.536623,
+      "generalization": null,
+      "datasetName": "赤腹游蛇棲地生態監測計畫"
+    },
+    {
+      "month": 8,
+      "county": "苗栗縣",
+      "locality": "苗栗縣南庄鄉",
+      "lat": 24.52144,
+      "lon": 120.98104,
+      "generalization": null,
+      "datasetName": "苗栗賽夏巴卡山保護區預定地野生動物調查計畫"
+    },
+    {
+      "month": 8,
+      "county": "高雄市",
+      "locality": "半屏湖重要濕地",
+      "lat": 22.691388,
+      "lon": 120.30633,
+      "generalization": null,
+      "datasetName": "114年度半屏湖濕地環境教育暨經營管理計畫"
+    },
+    {
+      "month": 8,
+      "county": "臺北市",
+      "locality": "陽明山國家公園",
+      "lat": 25.178577,
+      "lon": 121.538297,
+      "generalization": null,
+      "datasetName": "赤腹游蛇棲地生態監測計畫"
+    },
+    {
+      "month": 8,
+      "county": "臺北市",
+      "locality": "陽明山國家公園",
+      "lat": 25.177079,
+      "lon": 121.5367,
+      "generalization": null,
+      "datasetName": "赤腹游蛇棲地生態監測計畫"
+    },
+    {
+      "month": 8,
+      "county": "臺北市",
+      "locality": "陽明山國家公園",
+      "lat": 25.171779,
+      "lon": 121.53238,
+      "generalization": null,
+      "datasetName": "赤腹游蛇棲地生態監測計畫"
+    },
+    {
+      "month": 8,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 25.047901,
+      "lon": 121.595464,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局公園路燈工程管理處生態化公園及重要濕地生態監測資料"
+    },
+    {
+      "month": 8,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 25.045398,
+      "lon": 121.595015,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局公園路燈工程管理處生態化公園及重要濕地生態監測資料"
+    },
+    {
+      "month": 8,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 25.04811,
+      "lon": 121.607774,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局公園路燈工程管理處生態化公園及重要濕地生態監測資料"
+    },
+    {
+      "month": 8,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 25.046242,
+      "lon": 121.607799,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局公園路燈工程管理處生態化公園及重要濕地生態監測資料"
+    },
+    {
+      "month": 8,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 25.107091,
+      "lon": 121.469578,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局水利工程處轄管濕地及滯洪池生態監測資料"
+    },
+    {
+      "month": 8,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 25.107769,
+      "lon": 121.468533,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局水利工程處轄管濕地及滯洪池生態監測資料"
+    },
+    {
+      "month": 8,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 25.113298,
+      "lon": 121.487888,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局水利工程處轄管濕地及滯洪池生態監測資料"
+    },
+    {
+      "month": 8,
+      "county": "苗栗縣",
+      "locality": "苗栗縣南庄鄉",
+      "lat": 24.5069588435693,
+      "lon": 120.985925737514,
+      "generalization": null,
+      "datasetName": "苗栗賽夏巴卡山保護區預定地野生動物調查計畫"
+    },
+    {
+      "month": 8,
+      "county": "新北市",
+      "locality": "新北市貢寮區",
+      "lat": 25.0188373747138,
+      "lon": 121.923826323278,
+      "generalization": null,
+      "datasetName": "114年度新北市田寮洋地區生態調查及棲地營造暨友善耕作轉作協力委託專業服務案"
+    },
+    {
+      "month": 8,
+      "county": "花蓮縣",
+      "locality": "Hualien, Taiwan",
+      "lat": 23.90922,
+      "lon": 121.5977566667,
+      "generalization": null,
+      "datasetName": "iNaturalist Research-grade Observations"
+    },
+    {
+      "month": 8,
+      "county": "花蓮縣",
+      "locality": "Hualien, Taiwan",
+      "lat": 23.9113966667,
+      "lon": 121.5994066667,
+      "generalization": null,
+      "datasetName": "iNaturalist Research-grade Observations"
+    },
+    {
+      "month": 8,
+      "county": "桃園市",
+      "locality": "Taoyuan, Taiwan",
+      "lat": 24.9525784941,
+      "lon": 121.3012766848,
+      "generalization": null,
+      "datasetName": "iNaturalist Research-grade Observations"
+    },
+    {
+      "month": 8,
+      "county": "花蓮縣",
+      "locality": "Hualien, Taiwan",
+      "lat": 23.62698,
+      "lon": 121.4973366667,
+      "generalization": null,
+      "datasetName": "iNaturalist Research-grade Observations"
+    },
+    {
+      "month": 8,
+      "county": "桃園市",
+      "locality": "Taoyuan, Taiwan",
+      "lat": 24.95007,
+      "lon": 121.2993466667,
+      "generalization": null,
+      "datasetName": "iNaturalist Research-grade Observations"
+    },
+    {
+      "month": 8,
+      "county": "桃園市",
+      "locality": "Taoyuan, Taiwan",
+      "lat": 24.9544297451,
+      "lon": 121.301284372,
+      "generalization": null,
+      "datasetName": "iNaturalist Research-grade Observations"
+    },
+    {
+      "month": 8,
+      "county": "花蓮縣",
+      "locality": "Hualien, Taiwan",
+      "lat": 23.7170033333,
+      "lon": 121.39812,
+      "generalization": null,
+      "datasetName": "iNaturalist Research-grade Observations"
+    },
+    {
+      "month": 8,
+      "county": "新竹市",
+      "locality": "Hsinchu, Taiwan",
+      "lat": 24.7959916667,
+      "lon": 120.9967883333,
+      "generalization": null,
+      "datasetName": "iNaturalist Research-grade Observations"
+    },
+    {
+      "month": 8,
+      "county": "新北市",
+      "locality": "Taipei, Taiwan",
+      "lat": 25.2908277,
+      "lon": 121.5671383,
+      "generalization": null,
+      "datasetName": "iNaturalist Research-grade Observations"
+    },
+    {
+      "month": 8,
+      "county": "花蓮縣",
+      "locality": "Hualien, Taiwan",
+      "lat": 23.6556516667,
+      "lon": 121.4196433333,
+      "generalization": null,
+      "datasetName": "iNaturalist Research-grade Observations"
+    },
+    {
+      "month": 8,
+      "county": "臺北市",
+      "locality": "Taipei, Taiwan",
+      "lat": 25.0171355245,
+      "lon": 121.5374364877,
+      "generalization": null,
+      "datasetName": "iNaturalist Research-grade Observations"
+    },
+    {
+      "month": 8,
+      "county": "臺東縣",
+      "locality": "Taitung, Taiwan",
+      "lat": 22.3405983333,
+      "lon": 120.8834616667,
+      "generalization": null,
+      "datasetName": "iNaturalist Research-grade Observations"
+    },
+    {
+      "month": 8,
+      "county": "臺東縣",
+      "locality": "Taitung, Taiwan",
+      "lat": 22.3239816667,
+      "lon": 120.8675133333,
+      "generalization": null,
+      "datasetName": "iNaturalist Research-grade Observations"
+    },
+    {
+      "month": 8,
+      "county": "臺北市",
+      "locality": "Taipei, Taiwan",
+      "lat": 25.0203,
+      "lon": 121.5427033333,
+      "generalization": null,
+      "datasetName": "iNaturalist Research-grade Observations"
+    },
+    {
+      "month": 8,
+      "county": "高雄市",
+      "locality": "Kaohsiung, Taiwan",
+      "lat": 22.6177172997,
+      "lon": 120.3399089748,
+      "generalization": null,
+      "datasetName": "iNaturalist Research-grade Observations"
+    },
+    {
+      "month": 8,
+      "county": "高雄市",
+      "locality": "Kaohsiung, Taiwan",
+      "lat": 22.6198310226,
+      "lon": 120.3400089131,
+      "generalization": null,
+      "datasetName": "iNaturalist Research-grade Observations"
+    },
+    {
+      "month": 8,
+      "county": "臺北市",
+      "locality": "Taipei, Taiwan",
+      "lat": 25.0104981723,
+      "lon": 121.5593372751,
+      "generalization": null,
+      "datasetName": "iNaturalist Research-grade Observations"
+    },
+    {
+      "month": 8,
+      "county": "臺北市",
+      "locality": "Taipei, Taiwan",
+      "lat": 25.0121933372,
+      "lon": 121.5572908621,
+      "generalization": null,
+      "datasetName": "iNaturalist Research-grade Observations"
+    },
+    {
+      "month": 8,
+      "county": "新竹市",
+      "locality": "Hsinchu, Taiwan",
+      "lat": 24.788125,
+      "lon": 120.9911083333,
+      "generalization": null,
+      "datasetName": "iNaturalist Research-grade Observations"
+    },
+    {
+      "month": 8,
+      "county": "高雄市",
+      "locality": "Kaohsiung City, Taiwan",
+      "lat": 22.65835555,
+      "lon": 120.2843388833,
+      "generalization": null,
+      "datasetName": "iNaturalist Research-grade Observations"
+    },
+    {
+      "month": 8,
+      "county": "新竹縣",
+      "locality": "Hsinchu, Taiwan",
+      "lat": 24.6943051218,
+      "lon": 121.0480636731,
+      "generalization": null,
+      "datasetName": "iNaturalist Research-grade Observations"
+    },
+    {
+      "month": 8,
+      "county": "臺北市",
+      "locality": "Taipei, Taiwan",
+      "lat": 25.017275,
+      "lon": 121.5519065782,
+      "generalization": null,
+      "datasetName": "iNaturalist Research-grade Observations"
+    },
+    {
+      "month": 8,
+      "county": "苗栗縣",
+      "locality": "Miaoli, Taiwan",
+      "lat": 24.5495218669,
+      "lon": 120.970836749,
+      "generalization": null,
+      "datasetName": "iNaturalist Research-grade Observations"
+    },
+    {
+      "month": 9,
+      "county": "苗栗縣",
+      "locality": "苗栗縣南庄鄉",
+      "lat": 24.58736,
+      "lon": 121.04683,
+      "generalization": null,
+      "datasetName": "公共工程資訊網-大東河2號防砂設施修復工程"
+    },
+    {
+      "month": 9,
+      "county": "高雄市",
+      "locality": "洲仔重要濕地",
+      "lat": 22.681638,
+      "lon": 120.29877,
+      "generalization": null,
+      "datasetName": "113-114年度洲仔重要濕地(國家級)生態調查、友善生態旅遊及環境教育社區參與計畫"
+    },
+    {
+      "month": 9,
+      "county": "高雄市",
+      "locality": "洲仔重要濕地",
+      "lat": 22.682888,
+      "lon": 120.29891,
+      "generalization": null,
+      "datasetName": "113-114年度洲仔重要濕地(國家級)生態調查、友善生態旅遊及環境教育社區參與計畫"
+    },
+    {
+      "month": 9,
+      "county": "高雄市",
+      "locality": "洲仔重要濕地",
+      "lat": 22.683111,
+      "lon": 120.29952,
+      "generalization": null,
+      "datasetName": "113-114年度洲仔重要濕地(國家級)生態調查、友善生態旅遊及環境教育社區參與計畫"
+    },
+    {
+      "month": 9,
+      "county": "高雄市",
+      "locality": "洲仔重要濕地",
+      "lat": 22.682722,
+      "lon": 120.3008,
+      "generalization": null,
+      "datasetName": "113-114年度洲仔重要濕地(國家級)生態調查、友善生態旅遊及環境教育社區參與計畫"
+    },
+    {
+      "month": 9,
+      "county": "臺北市",
+      "locality": "關渡重要濕地",
+      "lat": 25.119416,
+      "lon": 121.47155,
+      "generalization": null,
+      "datasetName": "113-114年度關渡及大漢新店重要濕地（國家級）核心保育區與環境教育區物種基礎調查計畫書"
+    },
+    {
+      "month": 9,
+      "county": "臺北市",
+      "locality": "大漢新店重要濕地",
+      "lat": 25.038416,
+      "lon": 121.4915,
+      "generalization": null,
+      "datasetName": "113-114年度關渡及大漢新店重要濕地（國家級）核心保育區與環境教育區物種基礎調查計畫書"
+    },
+    {
+      "month": 9,
+      "county": "高雄市",
+      "locality": "鳥松重要濕地",
+      "lat": 22.652888,
+      "lon": 120.35025,
+      "generalization": null,
+      "datasetName": "114年度水潤鳥松，生態樂園-鳥松濕地經營管理計畫"
+    },
+    {
+      "month": 9,
+      "county": "苗栗縣",
+      "locality": "苗栗縣南庄鄉",
+      "lat": 24.52141,
+      "lon": 120.99372,
+      "generalization": null,
+      "datasetName": "苗栗賽夏巴卡山保護區預定地野生動物調查計畫"
+    },
+    {
+      "month": 9,
+      "county": "新北市",
+      "locality": "新北市貢寮區",
+      "lat": 25.0188375463096,
+      "lon": 121.923828345704,
+      "generalization": null,
+      "datasetName": "114年度新北市田寮洋地區生態調查及棲地營造暨友善耕作轉作協力委託專業服務案"
+    },
+    {
+      "month": 9,
+      "county": "新北市",
+      "locality": "新北市貢寮區",
+      "lat": 25.0188374613529,
+      "lon": 121.923827344405,
+      "generalization": null,
+      "datasetName": "114年度新北市田寮洋地區生態調查及棲地營造暨友善耕作轉作協力委託專業服務案"
+    },
+    {
+      "month": 9,
+      "county": "臺北市",
+      "locality": "陽明山國家公園",
+      "lat": 25.17803,
+      "lon": 121.537386,
+      "generalization": null,
+      "datasetName": "赤腹游蛇棲地生態監測計畫"
+    },
+    {
+      "month": 9,
+      "county": "臺北市",
+      "locality": "陽明山國家公園",
+      "lat": 25.17767,
+      "lon": 121.537383,
+      "generalization": null,
+      "datasetName": "赤腹游蛇棲地生態監測計畫"
+    },
+    {
+      "month": 9,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 25.083337,
+      "lon": 121.582528,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局公園路燈工程管理處生態化公園及重要濕地生態監測資料"
+    },
+    {
+      "month": 9,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 25.082238,
+      "lon": 121.583864,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局公園路燈工程管理處生態化公園及重要濕地生態監測資料"
+    },
+    {
+      "month": 9,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 25.081397,
+      "lon": 121.585992,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局公園路燈工程管理處生態化公園及重要濕地生態監測資料"
+    },
+    {
+      "month": 9,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 25.083583,
+      "lon": 121.582947,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局公園路燈工程管理處生態化公園及重要濕地生態監測資料"
+    },
+    {
+      "month": 9,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 25.083711,
+      "lon": 121.583456,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局公園路燈工程管理處生態化公園及重要濕地生態監測資料"
+    },
+    {
+      "month": 9,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 25.08338,
+      "lon": 121.584694,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局公園路燈工程管理處生態化公園及重要濕地生態監測資料"
+    },
+    {
+      "month": 9,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 25.11446,
+      "lon": 121.525513,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局水利工程處轄管濕地及滯洪池生態監測資料"
+    },
+    {
+      "month": 9,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 25.113983,
+      "lon": 121.525739,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局水利工程處轄管濕地及滯洪池生態監測資料"
+    },
+    {
+      "month": 9,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 25.091455,
+      "lon": 121.581689,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局水利工程處轄管濕地及滯洪池生態監測資料"
+    },
+    {
+      "month": 9,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 25.091482,
+      "lon": 121.596496,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局水利工程處轄管濕地及滯洪池生態監測資料"
+    },
+    {
+      "month": 9,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 25.091568,
+      "lon": 121.582995,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局水利工程處轄管濕地及滯洪池生態監測資料"
+    },
+    {
+      "month": 9,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 25.090806,
+      "lon": 121.583629,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局水利工程處轄管濕地及滯洪池生態監測資料"
+    },
+    {
+      "month": 9,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 24.984372,
+      "lon": 121.576402,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局水利工程處轄管濕地及滯洪池生態監測資料"
+    },
+    {
+      "month": 9,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 24.983028,
+      "lon": 121.573286,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局水利工程處轄管濕地及滯洪池生態監測資料"
+    },
+    {
+      "month": 9,
+      "county": "新北市",
+      "locality": "新北市貢寮區",
+      "lat": 25.0188376489306,
+      "lon": 121.923829555195,
+      "generalization": null,
+      "datasetName": "114年度新北市田寮洋地區生態調查及棲地營造暨友善耕作轉作協力委託專業服務案"
+    },
+    {
+      "month": 9,
+      "county": "臺南市",
+      "locality": "Chiayi, Taiwan",
+      "lat": 23.2623694399,
+      "lon": 120.49892419,
+      "generalization": null,
+      "datasetName": "iNaturalist Research-grade Observations"
+    },
+    {
+      "month": 9,
+      "county": "桃園市",
+      "locality": "Taoyuan, Taiwan",
+      "lat": 24.9524116667,
+      "lon": 121.3014083333,
+      "generalization": null,
+      "datasetName": "iNaturalist Research-grade Observations"
+    },
+    {
+      "month": 9,
+      "county": "彰化縣",
+      "locality": "Changhwa, Taiwan",
+      "lat": 23.8391519858,
+      "lon": 120.4940842465,
+      "generalization": null,
+      "datasetName": "iNaturalist Research-grade Observations"
+    },
+    {
+      "month": 9,
+      "county": "臺北市",
+      "locality": "Taipei, Taiwan",
+      "lat": 25.01628055,
+      "lon": 121.53972,
+      "generalization": null,
+      "datasetName": "iNaturalist Research-grade Observations"
+    },
+    {
+      "month": 9,
+      "county": "新北市",
+      "locality": "Taipei, Taiwan",
+      "lat": 25.2908277,
+      "lon": 121.5671383,
+      "generalization": null,
+      "datasetName": "iNaturalist Research-grade Observations"
+    },
+    {
+      "month": 9,
+      "county": "新北市",
+      "locality": "Taipei, Taiwan",
+      "lat": 25.2908277,
+      "lon": 121.5671383,
+      "generalization": null,
+      "datasetName": "iNaturalist Research-grade Observations"
+    },
+    {
+      "month": 9,
+      "county": "臺中市",
+      "locality": "Taichung old, Taiwan",
+      "lat": 24.1780376434,
+      "lon": 120.6165466309,
+      "generalization": null,
+      "datasetName": "iNaturalist Research-grade Observations"
+    },
+    {
+      "month": 9,
+      "county": "屏東縣",
+      "locality": "Pingtung, Taiwan",
+      "lat": 22.53700452,
+      "lon": 120.58379518,
+      "generalization": null,
+      "datasetName": "iNaturalist Research-grade Observations"
+    },
+    {
+      "month": 9,
+      "county": "臺北市",
+      "locality": "Taipei, Taiwan",
+      "lat": 25.029669952,
+      "lon": 121.5369710326,
+      "generalization": null,
+      "datasetName": "iNaturalist Research-grade Observations"
+    },
+    {
+      "month": 9,
+      "county": "苗栗縣",
+      "locality": "Hsinchu, Taiwan",
+      "lat": 24.6782633333,
+      "lon": 120.9482116667,
+      "generalization": null,
+      "datasetName": "iNaturalist Research-grade Observations"
+    },
+    {
+      "month": 9,
+      "county": "臺南市",
+      "locality": "Tainan City, Taiwan",
+      "lat": 23.0036914129,
+      "lon": 120.2117632841,
+      "generalization": null,
+      "datasetName": "iNaturalist Research-grade Observations"
+    },
+    {
+      "month": 9,
+      "county": "彰化縣",
+      "locality": "Changhwa, Taiwan",
+      "lat": 24.037996,
+      "lon": 120.615605,
+      "generalization": null,
+      "datasetName": "iNaturalist Research-grade Observations"
+    },
+    {
+      "month": 9,
+      "county": "南投縣",
+      "locality": "Nantou, Taiwan",
+      "lat": 23.7598495914,
+      "lon": 120.7162797093,
+      "generalization": null,
+      "datasetName": "iNaturalist Research-grade Observations"
+    },
+    {
+      "month": 9,
+      "county": "臺北市",
+      "locality": "Taipei, Taiwan",
+      "lat": 25.0158832734,
+      "lon": 121.5580262521,
+      "generalization": null,
+      "datasetName": "iNaturalist Research-grade Observations"
+    },
+    {
+      "month": 9,
+      "county": "臺中市",
+      "locality": "Taichung old, Taiwan",
+      "lat": 24.2438785495,
+      "lon": 120.8352910826,
+      "generalization": null,
+      "datasetName": "iNaturalist Research-grade Observations"
+    },
+    {
+      "month": 9,
+      "county": "臺中市",
+      "locality": "Taichung old, Taiwan",
+      "lat": 24.2031936955,
+      "lon": 121.0056478349,
+      "generalization": null,
+      "datasetName": "iNaturalist Research-grade Observations"
+    },
+    {
+      "month": 9,
+      "county": "高雄市",
+      "locality": "Kaohsiung City, Taiwan",
+      "lat": 22.6799314649,
+      "lon": 120.2929831703,
+      "generalization": null,
+      "datasetName": "iNaturalist Research-grade Observations"
+    },
+    {
+      "month": 9,
+      "county": "臺北市",
+      "locality": "Taipei, Taiwan",
+      "lat": 25.1022000835,
+      "lon": 121.5967545579,
+      "generalization": null,
+      "datasetName": "iNaturalist Research-grade Observations"
+    },
+    {
+      "month": 9,
+      "county": "新竹市",
+      "locality": "Hsinchu, Taiwan",
+      "lat": 24.7793494,
+      "lon": 121.0018948997,
+      "generalization": null,
+      "datasetName": "iNaturalist Research-grade Observations"
+    },
+    {
+      "month": 9,
+      "county": "花蓮縣",
+      "locality": "Hualien, Taiwan",
+      "lat": 23.45057195,
+      "lon": 121.4934174135,
+      "generalization": null,
+      "datasetName": "iNaturalist Research-grade Observations"
+    },
+    {
+      "month": 9,
+      "county": "彰化縣",
+      "locality": "Changhua, Taiwan",
+      "lat": 23.8229200686,
+      "lon": 120.6136061624,
+      "generalization": null,
+      "datasetName": "iNaturalist Research-grade Observations"
+    },
+    {
+      "month": 9,
+      "county": "彰化縣",
+      "locality": "Changhua, Taiwan",
+      "lat": 23.8126688026,
+      "lon": 120.6705709174,
+      "generalization": null,
+      "datasetName": "iNaturalist Research-grade Observations"
+    },
+    {
+      "month": 10,
+      "county": "高雄市",
+      "locality": "鳥松重要濕地",
+      "lat": 22.652888,
+      "lon": 120.35025,
+      "generalization": null,
+      "datasetName": "114年度水潤鳥松，生態樂園-鳥松濕地經營管理計畫"
+    },
+    {
+      "month": 10,
+      "county": "高雄市",
+      "locality": "援中港重要濕地",
+      "lat": 22.721,
+      "lon": 120.25894,
+      "generalization": null,
+      "datasetName": "114年度援中港濕地經營管理暨民眾參與計畫"
+    },
+    {
+      "month": 10,
+      "county": "高雄市",
+      "locality": "半屏湖重要濕地",
+      "lat": 22.691388,
+      "lon": 120.30633,
+      "generalization": null,
+      "datasetName": "114年度半屏湖濕地環境教育暨經營管理計畫"
+    },
+    {
+      "month": 10,
+      "county": "新北市",
+      "locality": "新北市貢寮區",
+      "lat": 25.0188377490282,
+      "lon": 121.923830734944,
+      "generalization": null,
+      "datasetName": "114年度新北市田寮洋地區生態調查及棲地營造暨友善耕作轉作協力委託專業服務案"
+    },
+    {
+      "month": 10,
+      "county": "臺北市",
+      "locality": "陽明山國家公園",
+      "lat": 25.178157,
+      "lon": 121.537363,
+      "generalization": null,
+      "datasetName": "赤腹游蛇棲地生態監測計畫"
+    },
+    {
+      "month": 10,
+      "county": "臺北市",
+      "locality": "陽明山國家公園",
+      "lat": 25.178088,
+      "lon": 121.537378,
+      "generalization": null,
+      "datasetName": "赤腹游蛇棲地生態監測計畫"
+    },
+    {
+      "month": 10,
+      "county": "臺北市",
+      "locality": "陽明山國家公園",
+      "lat": 25.177398,
+      "lon": 121.535983,
+      "generalization": null,
+      "datasetName": "赤腹游蛇棲地生態監測計畫"
+    },
+    {
+      "month": 10,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 25.023421,
+      "lon": 121.504908,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局公園路燈工程管理處生態化公園及重要濕地生態監測資料"
+    },
+    {
+      "month": 10,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 25.022845,
+      "lon": 121.503744,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局公園路燈工程管理處生態化公園及重要濕地生態監測資料"
+    },
+    {
+      "month": 10,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 25.022121,
+      "lon": 121.504736,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局公園路燈工程管理處生態化公園及重要濕地生態監測資料"
+    },
+    {
+      "month": 10,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 25.080168,
+      "lon": 121.603332,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局公園路燈工程管理處生態化公園及重要濕地生態監測資料"
+    },
+    {
+      "month": 10,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 25.082119,
+      "lon": 121.602703,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局公園路燈工程管理處生態化公園及重要濕地生態監測資料"
+    },
+    {
+      "month": 10,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 25.08005,
+      "lon": 121.606124,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局公園路燈工程管理處生態化公園及重要濕地生態監測資料"
+    },
+    {
+      "month": 10,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 25.083681,
+      "lon": 121.582056,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局公園路燈工程管理處生態化公園及重要濕地生態監測資料"
+    },
+    {
+      "month": 10,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 25.083719,
+      "lon": 121.584158,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局公園路燈工程管理處生態化公園及重要濕地生態監測資料"
+    },
+    {
+      "month": 10,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 25.047234,
+      "lon": 121.606476,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局公園路燈工程管理處生態化公園及重要濕地生態監測資料"
+    },
+    {
+      "month": 10,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 25.047435,
+      "lon": 121.606413,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局公園路燈工程管理處生態化公園及重要濕地生態監測資料"
+    },
+    {
+      "month": 10,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 25.03328,
+      "lon": 121.581451,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局公園路燈工程管理處生態化公園及重要濕地生態監測資料"
+    },
+    {
+      "month": 10,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 25.063543,
+      "lon": 121.539565,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局公園路燈工程管理處生態化公園及重要濕地生態監測資料"
+    },
+    {
+      "month": 10,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 25.01577,
+      "lon": 121.557351,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局公園路燈工程管理處生態化公園及重要濕地生態監測資料"
+    },
+    {
+      "month": 10,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 25.091563,
+      "lon": 121.580769,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局水利工程處轄管濕地及滯洪池生態監測資料"
+    },
+    {
+      "month": 10,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 25.091612,
+      "lon": 121.579677,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局水利工程處轄管濕地及滯洪池生態監測資料"
+    },
+    {
+      "month": 10,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 25.091298,
+      "lon": 121.581738,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局水利工程處轄管濕地及滯洪池生態監測資料"
+    },
+    {
+      "month": 10,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 25.109634,
+      "lon": 121.522944,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局水利工程處轄管濕地及滯洪池生態監測資料"
+    },
+    {
+      "month": 10,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 25.089747,
+      "lon": 121.596773,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局水利工程處轄管濕地及滯洪池生態監測資料"
+    },
+    {
+      "month": 10,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 25.088374,
+      "lon": 121.597598,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局水利工程處轄管濕地及滯洪池生態監測資料"
+    },
+    {
+      "month": 10,
+      "county": "新北市",
+      "locality": "新北市貢寮區",
+      "lat": 25.0188297543817,
+      "lon": 121.923823381164,
+      "generalization": null,
+      "datasetName": "114年度新北市田寮洋地區生態調查及棲地營造暨友善耕作轉作協力委託專業服務案"
+    },
+    {
+      "month": 10,
+      "county": "新竹市",
+      "locality": "Hsinchu, Taiwan",
+      "lat": 24.79138,
+      "lon": 120.9830633333,
+      "generalization": null,
+      "datasetName": "iNaturalist Research-grade Observations"
+    },
+    {
+      "month": 10,
+      "county": "高雄市",
+      "locality": "Kaohsiung City, Taiwan",
+      "lat": 22.64479164,
+      "lon": 120.26703079,
+      "generalization": null,
+      "datasetName": "iNaturalist Research-grade Observations"
+    },
+    {
+      "month": 10,
+      "county": "高雄市",
+      "locality": "Kaohsiung, Taiwan",
+      "lat": 22.7337266667,
+      "lon": 120.3761516667,
+      "generalization": null,
+      "datasetName": "iNaturalist Research-grade Observations"
+    },
+    {
+      "month": 10,
+      "county": "高雄市",
+      "locality": "Kaohsiung, Taiwan",
+      "lat": 22.6198979573,
+      "lon": 120.3404437882,
+      "generalization": null,
+      "datasetName": "iNaturalist Research-grade Observations"
+    },
+    {
+      "month": 10,
+      "county": "屏東縣",
+      "locality": "Pingtung, Taiwan",
+      "lat": 21.9021183844,
+      "lon": 120.851947926,
+      "generalization": null,
+      "datasetName": "iNaturalist Research-grade Observations"
+    },
+    {
+      "month": 10,
+      "county": "臺北市",
+      "locality": "Taipei, Taiwan",
+      "lat": 25.1204664914,
+      "lon": 121.5342629509,
+      "generalization": null,
+      "datasetName": "iNaturalist Research-grade Observations"
+    },
+    {
+      "month": 10,
+      "county": "高雄市",
+      "locality": "Kaohsiung, Taiwan",
+      "lat": 22.6983350157,
+      "lon": 120.3099811393,
+      "generalization": null,
+      "datasetName": "iNaturalist Research-grade Observations"
+    },
+    {
+      "month": 10,
+      "county": "臺北市",
+      "locality": "Taipei, Taiwan",
+      "lat": 25.0291916667,
+      "lon": 121.5354383333,
+      "generalization": null,
+      "datasetName": "iNaturalist Research-grade Observations"
+    },
+    {
+      "month": 10,
+      "county": "新竹市",
+      "locality": "Hsinchu, Taiwan",
+      "lat": 24.7804561997,
+      "lon": 121.0009407997,
+      "generalization": null,
+      "datasetName": "iNaturalist Research-grade Observations"
+    },
+    {
+      "month": 10,
+      "county": "臺中市",
+      "locality": "Taichung old, Taiwan",
+      "lat": 24.2163033333,
+      "lon": 120.88615,
+      "generalization": null,
+      "datasetName": "iNaturalist Research-grade Observations"
+    },
+    {
+      "month": 10,
+      "county": "桃園市",
+      "locality": "Taoyuan, Taiwan",
+      "lat": 24.895195,
+      "lon": 121.16597,
+      "generalization": null,
+      "datasetName": "iNaturalist Research-grade Observations"
+    },
+    {
+      "month": 10,
+      "county": "新竹市",
+      "locality": "Hsinchu, Taiwan",
+      "lat": 24.8030866667,
+      "lon": 120.9892883333,
+      "generalization": null,
+      "datasetName": "iNaturalist Research-grade Observations"
+    },
+    {
+      "month": 10,
+      "county": "臺南市",
+      "locality": "Tainan City, Taiwan",
+      "lat": 22.9973366667,
+      "lon": 120.2175616667,
+      "generalization": null,
+      "datasetName": "iNaturalist Research-grade Observations"
+    },
+    {
+      "month": 10,
+      "county": "屏東縣",
+      "locality": "Pingtung, Taiwan",
+      "lat": 22.6992416667,
+      "lon": 120.6430194444,
+      "generalization": null,
+      "datasetName": "iNaturalist Research-grade Observations"
+    },
+    {
+      "month": 10,
+      "county": "臺北市",
+      "locality": "Taipei, Taiwan",
+      "lat": 24.964655,
+      "lon": 121.5890366667,
+      "generalization": null,
+      "datasetName": "iNaturalist Research-grade Observations"
+    },
+    {
+      "month": 10,
+      "county": "高雄市",
+      "locality": "Kaohsiung, Taiwan",
+      "lat": 22.9765318341,
+      "lon": 120.5192284521,
+      "generalization": null,
+      "datasetName": "iNaturalist Research-grade Observations"
+    },
+    {
+      "month": 10,
+      "county": "屏東縣",
+      "locality": "Pingtung, Taiwan",
+      "lat": 21.964498131,
+      "lon": 120.8134974352,
+      "generalization": null,
+      "datasetName": "iNaturalist Research-grade Observations"
+    },
+    {
+      "month": 10,
+      "county": "臺南市",
+      "locality": "Chiayi, Taiwan",
+      "lat": 23.2674666798,
+      "lon": 120.4919026393,
+      "generalization": null,
+      "datasetName": "iNaturalist Research-grade Observations"
+    },
+    {
+      "month": 10,
+      "county": "臺北市",
+      "locality": "Taipei, Taiwan",
+      "lat": 25.0261466667,
+      "lon": 121.5370483333,
+      "generalization": null,
+      "datasetName": "iNaturalist Research-grade Observations"
+    },
+    {
+      "month": 10,
+      "county": "新北市",
+      "locality": "Taipei, Taiwan",
+      "lat": 24.9343944444,
+      "lon": 121.4064388889,
+      "generalization": null,
+      "datasetName": "iNaturalist Research-grade Observations"
+    },
+    {
+      "month": 10,
+      "county": "新北市",
+      "locality": "Taipei, Taiwan",
+      "lat": 24.9383638816,
+      "lon": 121.5000398952,
+      "generalization": null,
+      "datasetName": "iNaturalist Research-grade Observations"
+    },
+    {
+      "month": 10,
+      "county": "臺北市",
+      "locality": "Taipei, Taiwan",
+      "lat": 25.0299463562,
+      "lon": 121.536987407,
+      "generalization": null,
+      "datasetName": "iNaturalist Research-grade Observations"
+    },
+    {
+      "month": 10,
+      "county": "雲林縣",
+      "locality": "Chiayi, Taiwan",
+      "lat": 23.5780666667,
+      "lon": 120.6842833333,
+      "generalization": null,
+      "datasetName": "iNaturalist Research-grade Observations"
+    },
+    {
+      "month": 11,
+      "county": "新竹縣",
+      "locality": "新竹縣尖石鄉",
+      "lat": 24.58994,
+      "lon": 121.29221,
+      "generalization": null,
+      "datasetName": "公共工程資訊網-大溪區120林班泰崗崩塌地復育工程"
+    },
+    {
+      "month": 11,
+      "county": "高雄市",
+      "locality": "鳥松重要濕地",
+      "lat": 22.652888,
+      "lon": 120.35025,
+      "generalization": null,
+      "datasetName": "114年度水潤鳥松，生態樂園-鳥松濕地經營管理計畫"
+    },
+    {
+      "month": 11,
+      "county": "宜蘭縣",
+      "locality": "宜蘭縣蘇澳鎮",
+      "lat": 24.4605146928305,
+      "lon": 121.817204549856,
+      "generalization": null,
+      "datasetName": "114年南澳溪流域保育軸帶-朝陽環山廢耕地資源調查計畫案"
+    },
+    {
+      "month": 11,
+      "county": "臺北市",
+      "locality": "Taipei, Taiwan",
+      "lat": 25.0298604258,
+      "lon": 121.5367695225,
+      "generalization": null,
+      "datasetName": "iNaturalist Research-grade Observations"
+    },
+    {
+      "month": 11,
+      "county": "高雄市",
+      "locality": "Kaohsiung, Taiwan",
+      "lat": 23.2633435572,
+      "lon": 120.8251818704,
+      "generalization": null,
+      "datasetName": "iNaturalist Research-grade Observations"
+    },
+    {
+      "month": 11,
+      "county": "新北市",
+      "locality": "Taipei, Taiwan",
+      "lat": 25.0616,
+      "lon": 121.4347833333,
+      "generalization": null,
+      "datasetName": "iNaturalist Research-grade Observations"
+    },
+    {
+      "month": 11,
+      "county": "臺北市",
+      "locality": "Taipei, Taiwan",
+      "lat": 25.0322331206,
+      "lon": 121.5081598874,
+      "generalization": null,
+      "datasetName": "iNaturalist Research-grade Observations"
+    },
+    {
+      "month": 11,
+      "county": "臺北市",
+      "locality": "Taipei, Taiwan",
+      "lat": 25.0301221667,
+      "lon": 121.5368116667,
+      "generalization": null,
+      "datasetName": "iNaturalist Research-grade Observations"
+    },
+    {
+      "month": 11,
+      "county": "花蓮縣",
+      "locality": "Hualien, Taiwan",
+      "lat": 24.0040303414,
+      "lon": 121.6266416386,
+      "generalization": null,
+      "datasetName": "iNaturalist Research-grade Observations"
+    },
+    {
+      "month": 11,
+      "county": "臺北市",
+      "locality": "Taipei, Taiwan",
+      "lat": 25.0351412821,
+      "lon": 121.5449619297,
+      "generalization": null,
+      "datasetName": "iNaturalist Research-grade Observations"
+    },
+    {
+      "month": 11,
+      "county": "新竹市",
+      "locality": "Hsinchu, Taiwan",
+      "lat": 24.79153,
+      "lon": 120.9833966667,
+      "generalization": null,
+      "datasetName": "iNaturalist Research-grade Observations"
+    },
+    {
+      "month": 11,
+      "county": "臺中市",
+      "locality": "Taichung old, Taiwan",
+      "lat": 24.2092875514,
+      "lon": 120.5960570871,
+      "generalization": null,
+      "datasetName": "iNaturalist Research-grade Observations"
+    },
+    {
+      "month": 11,
+      "county": "臺南市",
+      "locality": "Tainan City, Taiwan",
+      "lat": 23.0027386363,
+      "lon": 120.2106837047,
+      "generalization": null,
+      "datasetName": "iNaturalist Research-grade Observations"
+    },
+    {
+      "month": 11,
+      "county": "臺北市",
+      "locality": "Taipei, Taiwan",
+      "lat": 25.0314838957,
+      "lon": 121.5357357024,
+      "generalization": null,
+      "datasetName": "iNaturalist Research-grade Observations"
+    },
+    {
+      "month": 11,
+      "county": "臺北市",
+      "locality": "Taipei, Taiwan",
+      "lat": 25.0300721667,
+      "lon": 121.536895,
+      "generalization": null,
+      "datasetName": "iNaturalist Research-grade Observations"
+    },
+    {
+      "month": 11,
+      "county": "臺北市",
+      "locality": "Taipei, Taiwan",
+      "lat": 25.0312894728,
+      "lon": 121.535628414,
+      "generalization": null,
+      "datasetName": "iNaturalist Research-grade Observations"
+    },
+    {
+      "month": 11,
+      "county": "臺南市",
+      "locality": "Tainan old, Taiwan",
+      "lat": 23.2442007423,
+      "lon": 120.3153649109,
+      "generalization": null,
+      "datasetName": "iNaturalist Research-grade Observations"
+    },
+    {
+      "month": 11,
+      "county": "桃園市",
+      "locality": "Taipei, Taiwan",
+      "lat": 25.0307166811,
+      "lon": 121.3874750036,
+      "generalization": null,
+      "datasetName": "iNaturalist Research-grade Observations"
+    },
+    {
+      "month": 11,
+      "county": "臺北市",
+      "locality": "Taipei, Taiwan",
+      "lat": 25.0315130615,
+      "lon": 121.5357464312,
+      "generalization": null,
+      "datasetName": "iNaturalist Research-grade Observations"
+    },
+    {
+      "month": 11,
+      "county": "南投縣",
+      "locality": "Nantou, Taiwan",
+      "lat": 23.960508549,
+      "lon": 120.9746084114,
+      "generalization": null,
+      "datasetName": "iNaturalist Research-grade Observations"
+    },
+    {
+      "month": 11,
+      "county": "新北市",
+      "locality": "New Taipei City, Taiwan",
+      "lat": 24.9967116667,
+      "lon": 121.4553533333,
+      "generalization": null,
+      "datasetName": "iNaturalist Research-grade Observations"
+    },
+    {
+      "month": 11,
+      "county": "臺中市",
+      "locality": "Taichung City, Taiwan",
+      "lat": 24.1579872714,
+      "lon": 120.6681205365,
+      "generalization": null,
+      "datasetName": "iNaturalist Research-grade Observations"
+    },
+    {
+      "month": 11,
+      "county": "南投縣",
+      "locality": "Nantou, Taiwan",
+      "lat": 23.8521366667,
+      "lon": 120.9134666667,
+      "generalization": null,
+      "datasetName": "iNaturalist Research-grade Observations"
+    },
+    {
+      "month": 11,
+      "county": "高雄市",
+      "locality": "大樹人工重要濕地",
+      "lat": 22.654722,
+      "lon": 120.43027,
+      "generalization": null,
+      "datasetName": "114年度水鳥共榮，曠野生息-大樹舊鐵橋濕地保育計畫"
+    },
+    {
+      "month": 11,
+      "county": "臺中市",
+      "locality": "Taichung",
+      "lat": 24.24652,
+      "lon": 120.935431,
+      "generalization": null,
+      "datasetName": "Observation.org, Nature data from around the World"
+    },
+    {
+      "month": 11,
+      "county": "臺中市",
+      "locality": "Taichung",
+      "lat": 24.245188,
+      "lon": 120.974933,
+      "generalization": null,
+      "datasetName": "Observation.org, Nature data from around the World"
+    },
+    {
+      "month": 11,
+      "county": "臺北市",
+      "locality": "Taipei City",
+      "lat": 25.028427,
+      "lon": 121.535492,
+      "generalization": null,
+      "datasetName": "Observation.org, Nature data from around the World"
+    },
+    {
+      "month": 11,
+      "county": "臺中市",
+      "locality": "Taichung",
+      "lat": 24.24652,
+      "lon": 120.935431,
+      "generalization": null,
+      "datasetName": "Observation.org, Nature data from around the World"
+    },
+    {
+      "month": 11,
+      "county": "新北市",
+      "locality": "Taipei, Taiwan",
+      "lat": 25.1458166667,
+      "lon": 121.4728444444,
+      "generalization": null,
+      "datasetName": "iNaturalist Research-grade Observations"
+    },
+    {
+      "month": 11,
+      "county": "屏東縣",
+      "locality": "Pingtung, Taiwan",
+      "lat": 22.5854055556,
+      "lon": 120.6648583333,
+      "generalization": null,
+      "datasetName": "iNaturalist Research-grade Observations"
+    },
+    {
+      "month": 11,
+      "county": "苗栗縣",
+      "locality": "Hsinchu, Taiwan",
+      "lat": 24.6148166667,
+      "lon": 120.985645,
+      "generalization": null,
+      "datasetName": "iNaturalist Research-grade Observations"
+    },
+    {
+      "month": 11,
+      "county": "臺北市",
+      "locality": "Taipei, Taiwan",
+      "lat": 25.0316528333,
+      "lon": 121.5103533333,
+      "generalization": null,
+      "datasetName": "iNaturalist Research-grade Observations"
+    },
+    {
+      "month": 11,
+      "county": "臺中市",
+      "locality": "Taichung old, Taiwan",
+      "lat": 24.2433736487,
+      "lon": 120.9345070578,
+      "generalization": null,
+      "datasetName": "iNaturalist Research-grade Observations"
+    },
+    {
+      "month": 11,
+      "county": null,
+      "locality": null,
+      "lat": 0.001092651439142468,
+      "lon": 118.75477771550041,
+      "generalization": null,
+      "datasetName": "南投分署轄狩獵自主管理之評估與監測計畫"
+    },
+    {
+      "month": 11,
+      "county": "高雄市",
+      "locality": null,
+      "lat": 22.51775,
+      "lon": 120.36625,
+      "generalization": null,
+      "datasetName": "台灣中油_興建工程處洲際碼頭生態監測(CPC_KDX  KICT ecological survey 2023-2025)"
+    },
+    {
+      "month": 11,
+      "county": "高雄市",
+      "locality": null,
+      "lat": 22.515389,
+      "lon": 120.354833,
+      "generalization": null,
+      "datasetName": "台灣中油_興建工程處洲際碼頭生態監測(CPC_KDX  KICT ecological survey 2023-2025)"
+    },
+    {
+      "month": 11,
+      "county": "高雄市",
+      "locality": null,
+      "lat": 22.51775,
+      "lon": 120.36625,
+      "generalization": null,
+      "datasetName": "台灣中油_興建工程處洲際碼頭生態監測(CPC_KDX  KICT ecological survey 2023-2025)"
+    },
+    {
+      "month": 11,
+      "county": "高雄市",
+      "locality": null,
+      "lat": 22.515389,
+      "lon": 120.354833,
+      "generalization": null,
+      "datasetName": "台灣中油_興建工程處洲際碼頭生態監測(CPC_KDX  KICT ecological survey 2023-2025)"
+    },
+    {
+      "month": 11,
+      "county": "高雄市",
+      "locality": null,
+      "lat": 22.51775,
+      "lon": 120.36625,
+      "generalization": null,
+      "datasetName": "台灣中油_興建工程處洲際碼頭生態監測(CPC_KDX  KICT ecological survey 2023-2025)"
+    },
+    {
+      "month": 11,
+      "county": "高雄市",
+      "locality": null,
+      "lat": 22.515389,
+      "lon": 120.354833,
+      "generalization": null,
+      "datasetName": "台灣中油_興建工程處洲際碼頭生態監測(CPC_KDX  KICT ecological survey 2023-2025)"
+    },
+    {
+      "month": 11,
+      "county": "花蓮縣",
+      "locality": "花蓮縣壽豐鄉",
+      "lat": 23.8833175,
+      "lon": 121.5060575,
+      "generalization": null,
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 11,
+      "county": "高雄市",
+      "locality": "高雄市鳥松區",
+      "lat": 22.6582467,
+      "lon": 120.3511,
+      "generalization": null,
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 11,
+      "county": "基隆市",
+      "locality": "基隆市仁愛區",
+      "lat": 25.1281324,
+      "lon": 121.7355611,
+      "generalization": null,
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 11,
+      "county": "臺北市",
+      "locality": "台北市大安區",
+      "lat": 25.0299282,
+      "lon": 121.5361476,
+      "generalization": null,
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 11,
+      "county": "臺中市",
+      "locality": "台中市大里區",
+      "lat": 24.1051179,
+      "lon": 120.6611683,
+      "generalization": null,
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 11,
+      "county": "臺北市",
+      "locality": "台北市北投區",
+      "lat": 25.1280927,
+      "lon": 121.477654,
+      "generalization": null,
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 11,
+      "county": "臺北市",
+      "locality": "台北市北投區",
+      "lat": 25.1256106,
+      "lon": 121.4793974,
+      "generalization": null,
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 11,
+      "county": "苗栗縣",
+      "locality": "苗栗縣通霄鎮",
+      "lat": 24.440225,
+      "lon": 120.703863,
+      "generalization": null,
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 11,
+      "county": "臺北市",
+      "locality": "台北市中正區",
+      "lat": 25.0319891,
+      "lon": 121.509347,
+      "generalization": null,
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 11,
+      "county": "臺北市",
+      "locality": "台北市中正區",
+      "lat": 25.0319891,
+      "lon": 121.509347,
+      "generalization": null,
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 12,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 25.024119,
+      "lon": 121.504899,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局公園路燈工程管理處生態化公園及重要濕地生態監測資料"
+    },
+    {
+      "month": 12,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 25.016675,
+      "lon": 121.557359,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局公園路燈工程管理處生態化公園及重要濕地生態監測資料"
+    },
+    {
+      "month": 12,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 25.016194,
+      "lon": 121.557415,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局公園路燈工程管理處生態化公園及重要濕地生態監測資料"
+    },
+    {
+      "month": 12,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 25.015262,
+      "lon": 121.557249,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局公園路燈工程管理處生態化公園及重要濕地生態監測資料"
+    },
+    {
+      "month": 12,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 25.079792,
+      "lon": 121.602696,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局公園路燈工程管理處生態化公園及重要濕地生態監測資料"
+    },
+    {
+      "month": 12,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 25.079595,
+      "lon": 121.606183,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局公園路燈工程管理處生態化公園及重要濕地生態監測資料"
+    },
+    {
+      "month": 12,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 25.082378,
+      "lon": 121.585208,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局公園路燈工程管理處生態化公園及重要濕地生態監測資料"
+    },
+    {
+      "month": 12,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 25.082424,
+      "lon": 121.584827,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局公園路燈工程管理處生態化公園及重要濕地生態監測資料"
+    },
+    {
+      "month": 12,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 25.082433,
+      "lon": 121.583736,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局公園路燈工程管理處生態化公園及重要濕地生態監測資料"
+    },
+    {
+      "month": 12,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 25.032137,
+      "lon": 121.579679,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局公園路燈工程管理處生態化公園及重要濕地生態監測資料"
+    },
+    {
+      "month": 12,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 25.063094,
+      "lon": 121.539111,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局公園路燈工程管理處生態化公園及重要濕地生態監測資料"
+    },
+    {
+      "month": 12,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 25.063556,
+      "lon": 121.539463,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局公園路燈工程管理處生態化公園及重要濕地生態監測資料"
+    },
+    {
+      "month": 12,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 25.047825,
+      "lon": 121.606666,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局公園路燈工程管理處生態化公園及重要濕地生態監測資料"
+    },
+    {
+      "month": 12,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 25.009392,
+      "lon": 121.532593,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局水利工程處轄管濕地及滯洪池生態監測資料"
+    },
+    {
+      "month": 12,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 25.010039,
+      "lon": 121.533012,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局水利工程處轄管濕地及滯洪池生態監測資料"
+    },
+    {
+      "month": 12,
+      "county": "新北市",
+      "locality": "新北市貢寮區",
+      "lat": 25.0188298015706,
+      "lon": 121.923823937331,
+      "generalization": null,
+      "datasetName": "114年度新北市田寮洋地區生態調查及棲地營造暨友善耕作轉作協力委託專業服務案"
+    },
+    {
+      "month": 12,
+      "county": "臺北市",
+      "locality": "Taipei, Taiwan",
+      "lat": 25.0202971667,
+      "lon": 121.537225,
+      "generalization": null,
+      "datasetName": "iNaturalist Research-grade Observations"
+    },
+    {
+      "month": 12,
+      "county": "高雄市",
+      "locality": "大樹人工重要濕地",
+      "lat": 22.654722,
+      "lon": 120.43027,
+      "generalization": null,
+      "datasetName": "114年度水鳥共榮，曠野生息-大樹舊鐵橋濕地保育計畫"
+    },
+    {
+      "month": 12,
+      "county": "新北市",
+      "locality": "Taipei",
+      "lat": 24.935474,
+      "lon": 121.498627,
+      "generalization": null,
+      "datasetName": "Observation.org, Nature data from around the World"
+    },
+    {
+      "month": 12,
+      "county": "臺中市",
+      "locality": "Taichung",
+      "lat": 24.246523,
+      "lon": 120.935432,
+      "generalization": null,
+      "datasetName": "Observation.org, Nature data from around the World"
+    },
+    {
+      "month": 12,
+      "county": "臺中市",
+      "locality": "Taichung",
+      "lat": 24.246818,
+      "lon": 120.936188,
+      "generalization": null,
+      "datasetName": "Observation.org, Nature data from around the World"
+    },
+    {
+      "month": 12,
+      "county": "臺中市",
+      "locality": "Taichung",
+      "lat": 24.274281,
+      "lon": 120.866135,
+      "generalization": null,
+      "datasetName": "Observation.org, Nature data from around the World"
+    },
+    {
+      "month": 12,
+      "county": "臺中市",
+      "locality": "Taichung",
+      "lat": 24.246647,
+      "lon": 120.935753,
+      "generalization": null,
+      "datasetName": "Observation.org, Nature data from around the World"
+    },
+    {
+      "month": 12,
+      "county": "臺南市",
+      "locality": "Kaohsiung, Taiwan",
+      "lat": 23.0243566,
+      "lon": 120.3552265997,
+      "generalization": null,
+      "datasetName": "iNaturalist Research-grade Observations"
+    },
+    {
+      "month": 12,
+      "county": "臺南市",
+      "locality": "Chiayi, Taiwan",
+      "lat": 23.2631936428,
+      "lon": 120.4988769424,
+      "generalization": null,
+      "datasetName": "iNaturalist Research-grade Observations"
+    },
+    {
+      "month": 12,
+      "county": "臺北市",
+      "locality": "Taipei, Taiwan",
+      "lat": 25.0149666667,
+      "lon": 121.55773,
+      "generalization": null,
+      "datasetName": "iNaturalist Research-grade Observations"
+    },
+    {
+      "month": 12,
+      "county": "高雄市",
+      "locality": "Kaohsiung, Taiwan",
+      "lat": 23.0636915984,
+      "lon": 120.7437262702,
+      "generalization": null,
+      "datasetName": "iNaturalist Research-grade Observations"
+    },
+    {
+      "month": 12,
+      "county": "高雄市",
+      "locality": "Kaohsiung, Taiwan",
+      "lat": 22.8835286147,
+      "lon": 120.614102168,
+      "generalization": null,
+      "datasetName": "iNaturalist Research-grade Observations"
+    },
+    {
+      "month": 12,
+      "county": "臺北市",
+      "locality": "Taipei, Taiwan",
+      "lat": 25.0296587,
+      "lon": 121.5362867,
+      "generalization": null,
+      "datasetName": "iNaturalist Research-grade Observations"
+    },
+    {
+      "month": 12,
+      "county": "臺北市",
+      "locality": "Taipei, Taiwan",
+      "lat": 25.0926367,
+      "lon": 121.5314926,
+      "generalization": null,
+      "datasetName": "iNaturalist Research-grade Observations"
+    },
+    {
+      "month": 12,
+      "county": "桃園市",
+      "locality": "Taipei, Taiwan",
+      "lat": 25.03109,
+      "lon": 121.3841,
+      "generalization": null,
+      "datasetName": "iNaturalist Research-grade Observations"
+    },
+    {
+      "month": 12,
+      "county": "屏東縣",
+      "locality": "Pingtung, Taiwan",
+      "lat": 21.9816773,
+      "lon": 120.7177725,
+      "generalization": null,
+      "datasetName": "iNaturalist Research-grade Observations"
+    },
+    {
+      "month": 12,
+      "county": "新竹縣",
+      "locality": "Hsinchu, Taiwan",
+      "lat": 24.6430798514,
+      "lon": 121.0126423363,
+      "generalization": null,
+      "datasetName": "iNaturalist Research-grade Observations"
+    },
+    {
+      "month": 12,
+      "county": "臺中市",
+      "locality": "Taichung old, Taiwan",
+      "lat": 24.1811802512,
+      "lon": 120.6079000351,
+      "generalization": null,
+      "datasetName": "iNaturalist Research-grade Observations"
+    },
+    {
+      "month": 12,
+      "county": "臺北市",
+      "locality": "Taipei, Taiwan",
+      "lat": 25.1379162459,
+      "lon": 121.4733221832,
+      "generalization": null,
+      "datasetName": "iNaturalist Research-grade Observations"
+    },
+    {
+      "month": 12,
+      "county": "臺北市",
+      "locality": "Taipei, Taiwan",
+      "lat": 25.0043472167,
+      "lon": 121.54432,
+      "generalization": null,
+      "datasetName": "iNaturalist Research-grade Observations"
+    },
+    {
+      "month": 12,
+      "county": "臺北市",
+      "locality": "Taipei, Taiwan",
+      "lat": 25.031771609,
+      "lon": 121.5098180712,
+      "generalization": null,
+      "datasetName": "iNaturalist Research-grade Observations"
+    },
+    {
+      "month": 12,
+      "county": "新北市",
+      "locality": "Taipei, Taiwan",
+      "lat": 24.9528766667,
+      "lon": 121.7128466667,
+      "generalization": null,
+      "datasetName": "iNaturalist Research-grade Observations"
+    },
+    {
+      "month": 12,
+      "county": "臺中市",
+      "locality": "Taichung old, Taiwan",
+      "lat": 24.2794527778,
+      "lon": 121.0256611111,
+      "generalization": null,
+      "datasetName": "iNaturalist Research-grade Observations"
+    },
+    {
+      "month": 12,
+      "county": "新竹縣",
+      "locality": "Taoyuan, Taiwan",
+      "lat": 24.6874395376,
+      "lon": 121.3044403406,
+      "generalization": null,
+      "datasetName": "iNaturalist Research-grade Observations"
+    },
+    {
+      "month": 12,
+      "county": "新竹縣",
+      "locality": "Taoyuan, Taiwan",
+      "lat": 24.6876446598,
+      "lon": 121.3043099886,
+      "generalization": null,
+      "datasetName": "iNaturalist Research-grade Observations"
+    },
+    {
+      "month": 12,
+      "county": "南投縣",
+      "locality": "Nantou, Taiwan",
+      "lat": 23.5564633071,
+      "lon": 120.9251868376,
+      "generalization": null,
+      "datasetName": "iNaturalist Research-grade Observations"
+    },
+    {
+      "month": 12,
+      "county": "臺東縣",
+      "locality": "Taitung, Taiwan",
+      "lat": 22.8845503,
+      "lon": 121.240448,
+      "generalization": null,
+      "datasetName": "iNaturalist Research-grade Observations"
+    },
+    {
+      "month": 12,
+      "county": "屏東縣",
+      "locality": "Pingtung, Taiwan",
+      "lat": 22.2044083333,
+      "lon": 120.8776233333,
+      "generalization": null,
+      "datasetName": "iNaturalist Research-grade Observations"
+    },
+    {
+      "month": 12,
+      "county": "屏東縣",
+      "locality": "Pingtung, Taiwan",
+      "lat": 22.2043183333,
+      "lon": 120.87774,
+      "generalization": null,
+      "datasetName": "iNaturalist Research-grade Observations"
+    },
+    {
+      "month": 12,
+      "county": "新竹縣",
+      "locality": "Hsinchu, Taiwan",
+      "lat": 24.5736710634,
+      "lon": 121.3088779705,
+      "generalization": null,
+      "datasetName": "iNaturalist Research-grade Observations"
+    },
+    {
+      "month": 12,
+      "county": "臺東縣",
+      "locality": "Taitung, Taiwan",
+      "lat": 22.5275333333,
+      "lon": 120.933205,
+      "generalization": null,
+      "datasetName": "iNaturalist Research-grade Observations"
+    },
+    {
+      "month": 12,
+      "county": "臺南市",
+      "locality": "Tainan old, Taiwan",
+      "lat": 23.1008477678,
+      "lon": 120.2706735619,
+      "generalization": null,
+      "datasetName": "iNaturalist Research-grade Observations"
+    },
+    {
+      "month": 12,
+      "county": "臺北市",
+      "locality": "Taipei, Taiwan",
+      "lat": 25.0294498001,
+      "lon": 121.5360538841,
+      "generalization": null,
+      "datasetName": "iNaturalist Research-grade Observations"
+    },
+    {
+      "month": 12,
+      "county": "臺北市",
+      "locality": "Taipei, Taiwan",
+      "lat": 25.0312664241,
+      "lon": 121.5344573992,
+      "generalization": null,
+      "datasetName": "iNaturalist Research-grade Observations"
+    }
+  ]
+}

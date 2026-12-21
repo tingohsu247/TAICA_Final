@@ -1,0 +1,5423 @@
+{
+  "scientific_name": "Acridotheres cristatellus",
+  "year": 2025,
+  "source": "TBIA API V2",
+  "total_in_db": 13523,
+  "total_fetched": 600,
+  "monthly_totals": {
+    "1": 1280,
+    "2": 892,
+    "3": 1200,
+    "4": 1538,
+    "5": 1523,
+    "6": 798,
+    "7": 822,
+    "8": 646,
+    "9": 779,
+    "10": 937,
+    "11": 1143,
+    "12": 1965
+  },
+  "records": [
+    {
+      "month": 1,
+      "county": "南投縣",
+      "locality": "南投縣埔里鎮",
+      "lat": 23.99,
+      "lon": 120.95,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 1,
+      "county": "新北市",
+      "locality": "台北市文山區",
+      "lat": 24.97,
+      "lon": 121.55,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 1,
+      "county": "臺北市",
+      "locality": "台北市北投區",
+      "lat": 25.12,
+      "lon": 121.47,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 1,
+      "county": "新北市",
+      "locality": "新北市金山區",
+      "lat": 25.23,
+      "lon": 121.63,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 1,
+      "county": "南投縣",
+      "locality": "南投縣埔里鎮",
+      "lat": 23.99,
+      "lon": 120.95,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 1,
+      "county": "臺北市",
+      "locality": "台北市文山區",
+      "lat": 24.99,
+      "lon": 121.57,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 1,
+      "county": "臺中市",
+      "locality": "台中市烏日區",
+      "lat": 24.05,
+      "lon": 120.64,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 1,
+      "county": "臺中市",
+      "locality": "台中市烏日區",
+      "lat": 24.05,
+      "lon": 120.64,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 1,
+      "county": "臺中市",
+      "locality": "台中市烏日區",
+      "lat": 24.05,
+      "lon": 120.64,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 1,
+      "county": "臺中市",
+      "locality": "台中市烏日區",
+      "lat": 24.05,
+      "lon": 120.64,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 1,
+      "county": "臺中市",
+      "locality": "台中市烏日區",
+      "lat": 24.05,
+      "lon": 120.64,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 1,
+      "county": "高雄市",
+      "locality": "高雄市仁武區",
+      "lat": 22.69,
+      "lon": 120.34,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 1,
+      "county": "臺中市",
+      "locality": "台中市烏日區",
+      "lat": 24.05,
+      "lon": 120.64,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 1,
+      "county": "臺北市",
+      "locality": "台北市文山區",
+      "lat": 24.99,
+      "lon": 121.57,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 1,
+      "county": "南投縣",
+      "locality": "南投縣埔里鎮",
+      "lat": 23.99,
+      "lon": 120.95,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 1,
+      "county": "南投縣",
+      "locality": "南投縣埔里鎮",
+      "lat": 23.99,
+      "lon": 120.95,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 1,
+      "county": "南投縣",
+      "locality": "南投縣埔里鎮",
+      "lat": 23.99,
+      "lon": 120.95,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 1,
+      "county": "南投縣",
+      "locality": "南投縣埔里鎮",
+      "lat": 23.99,
+      "lon": 120.95,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 1,
+      "county": "南投縣",
+      "locality": "南投縣埔里鎮",
+      "lat": 23.98,
+      "lon": 120.93,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 1,
+      "county": "臺北市",
+      "locality": "台北市北投區",
+      "lat": 25.12,
+      "lon": 121.48,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 1,
+      "county": "南投縣",
+      "locality": "南投縣埔里鎮",
+      "lat": 23.99,
+      "lon": 120.98,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 1,
+      "county": "臺北市",
+      "locality": "台北市大安區",
+      "lat": 25.01,
+      "lon": 121.53,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 1,
+      "county": "金門縣",
+      "locality": "金門縣金湖鎮",
+      "lat": 24.46,
+      "lon": 118.37,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 1,
+      "county": "宜蘭縣",
+      "locality": "宜蘭縣礁溪鄉",
+      "lat": 24.82,
+      "lon": 121.79,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 1,
+      "county": "桃園市",
+      "locality": "桃園市大園區",
+      "lat": 25.08,
+      "lon": 121.2,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 1,
+      "county": "宜蘭縣",
+      "locality": "宜蘭縣礁溪鄉",
+      "lat": 24.82,
+      "lon": 121.79,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 1,
+      "county": "宜蘭縣",
+      "locality": "宜蘭縣礁溪鄉",
+      "lat": 24.82,
+      "lon": 121.79,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 1,
+      "county": "南投縣",
+      "locality": "南投縣埔里鎮",
+      "lat": 23.99,
+      "lon": 120.98,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 1,
+      "county": "臺北市",
+      "locality": "台北市北投區",
+      "lat": 25.12,
+      "lon": 121.48,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 1,
+      "county": "臺北市",
+      "locality": "台北市北投區",
+      "lat": 25.12,
+      "lon": 121.48,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 1,
+      "county": "臺北市",
+      "locality": "台北市士林區",
+      "lat": 25.11,
+      "lon": 121.53,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 1,
+      "county": "臺北市",
+      "locality": "台北市萬華區",
+      "lat": 25.03,
+      "lon": 121.49,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 1,
+      "county": "臺北市",
+      "locality": "台北市北投區",
+      "lat": 25.12,
+      "lon": 121.47,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 1,
+      "county": "臺北市",
+      "locality": "台北市大安區",
+      "lat": 25.01,
+      "lon": 121.53,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 1,
+      "county": "金門縣",
+      "locality": "金門縣金寧鄉",
+      "lat": 24.46,
+      "lon": 118.35,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 1,
+      "county": "臺北市",
+      "locality": "台北市北投區",
+      "lat": 25.12,
+      "lon": 121.47,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 1,
+      "county": "新北市",
+      "locality": "新北市金山區",
+      "lat": 25.22,
+      "lon": 121.64,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 1,
+      "county": "桃園市",
+      "locality": "桃園市中壢區",
+      "lat": 25.0,
+      "lon": 121.18,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 1,
+      "county": "新北市",
+      "locality": "新北市板橋區",
+      "lat": 25.03,
+      "lon": 121.48,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 1,
+      "county": "臺北市",
+      "locality": "台北市北投區",
+      "lat": 25.12,
+      "lon": 121.48,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 1,
+      "county": "新北市",
+      "locality": "新北市板橋區",
+      "lat": 25.02,
+      "lon": 121.44,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 1,
+      "county": "臺北市",
+      "locality": "台北市北投區",
+      "lat": 25.12,
+      "lon": 121.48,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 1,
+      "county": "新北市",
+      "locality": "新北市板橋區",
+      "lat": 25.03,
+      "lon": 121.48,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 1,
+      "county": "金門縣",
+      "locality": "金門縣金湖鎮",
+      "lat": 24.43,
+      "lon": 118.38,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 1,
+      "county": "金門縣",
+      "locality": "金門縣金湖鎮",
+      "lat": 24.44,
+      "lon": 118.39,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 1,
+      "county": "金門縣",
+      "locality": "金門縣金湖鎮",
+      "lat": 24.44,
+      "lon": 118.39,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 1,
+      "county": "金門縣",
+      "locality": "金門縣金沙鎮",
+      "lat": 24.46,
+      "lon": 118.38,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 1,
+      "county": "金門縣",
+      "locality": "金門縣金沙鎮",
+      "lat": 24.46,
+      "lon": 118.38,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 1,
+      "county": "金門縣",
+      "locality": "金門縣金湖鎮",
+      "lat": 24.43,
+      "lon": 118.38,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 1,
+      "county": "金門縣",
+      "locality": "金門縣金湖鎮",
+      "lat": 24.45,
+      "lon": 118.38,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 2,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 25.11,
+      "lon": 121.49,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局水利工程處轄管濕地及滯洪池生態監測資料"
+    },
+    {
+      "month": 2,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 25.11,
+      "lon": 121.49,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局水利工程處轄管濕地及滯洪池生態監測資料"
+    },
+    {
+      "month": 2,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 25.11,
+      "lon": 121.49,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局水利工程處轄管濕地及滯洪池生態監測資料"
+    },
+    {
+      "month": 2,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 25.11,
+      "lon": 121.49,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局水利工程處轄管濕地及滯洪池生態監測資料"
+    },
+    {
+      "month": 2,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 25.11,
+      "lon": 121.49,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局水利工程處轄管濕地及滯洪池生態監測資料"
+    },
+    {
+      "month": 2,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 25.11,
+      "lon": 121.49,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局水利工程處轄管濕地及滯洪池生態監測資料"
+    },
+    {
+      "month": 2,
+      "county": "新竹縣",
+      "locality": "新竹縣竹東鎮",
+      "lat": 24.74,
+      "lon": 121.08,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 2,
+      "county": "臺北市",
+      "locality": "台北市北投區",
+      "lat": 25.12,
+      "lon": 121.48,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 2,
+      "county": "新北市",
+      "locality": "新北市淡水區",
+      "lat": 25.18,
+      "lon": 121.41,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 2,
+      "county": "臺北市",
+      "locality": "台北市北投區",
+      "lat": 25.12,
+      "lon": 121.48,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 2,
+      "county": "臺北市",
+      "locality": "台北市北投區",
+      "lat": 25.12,
+      "lon": 121.47,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 2,
+      "county": "新北市",
+      "locality": "新北市三重區",
+      "lat": 25.05,
+      "lon": 121.47,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 2,
+      "county": "臺北市",
+      "locality": "台北市北投區",
+      "lat": 25.12,
+      "lon": 121.48,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 2,
+      "county": "桃園市",
+      "locality": "桃園市桃園區",
+      "lat": 25.0,
+      "lon": 121.31,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 2,
+      "county": "臺北市",
+      "locality": "台北市文山區",
+      "lat": 24.99,
+      "lon": 121.57,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 2,
+      "county": "臺北市",
+      "locality": "台北市文山區",
+      "lat": 24.99,
+      "lon": 121.57,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 2,
+      "county": "臺北市",
+      "locality": "台北市文山區",
+      "lat": 24.99,
+      "lon": 121.57,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 2,
+      "county": "桃園市",
+      "locality": "桃園市中壢區",
+      "lat": 24.95,
+      "lon": 121.22,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 2,
+      "county": "屏東縣",
+      "locality": "屏東縣枋寮鄉",
+      "lat": 22.39,
+      "lon": 120.6,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 2,
+      "county": "新竹市",
+      "locality": "新竹市東區",
+      "lat": 24.79,
+      "lon": 121.01,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 2,
+      "county": "臺北市",
+      "locality": "台北市萬華區",
+      "lat": 25.03,
+      "lon": 121.49,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 2,
+      "county": "臺北市",
+      "locality": "台北市大安區",
+      "lat": 25.01,
+      "lon": 121.53,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 2,
+      "county": "臺北市",
+      "locality": "台北市大安區",
+      "lat": 25.01,
+      "lon": 121.53,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 2,
+      "county": "臺北市",
+      "locality": "台北市北投區",
+      "lat": 25.12,
+      "lon": 121.48,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 2,
+      "county": "金門縣",
+      "locality": "金門縣金湖鎮",
+      "lat": 24.43,
+      "lon": 118.42,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 2,
+      "county": "桃園市",
+      "locality": "桃園市八德區",
+      "lat": 24.95,
+      "lon": 121.28,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 2,
+      "county": "新竹縣",
+      "locality": "新竹縣竹東鎮",
+      "lat": 24.74,
+      "lon": 121.08,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 2,
+      "county": "桃園市",
+      "locality": "桃園市中壢區",
+      "lat": 24.96,
+      "lon": 121.21,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 2,
+      "county": "新竹市",
+      "locality": "新竹縣竹北市",
+      "lat": 24.83,
+      "lon": 120.97,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 2,
+      "county": "新竹市",
+      "locality": "新竹縣竹北市",
+      "lat": 24.83,
+      "lon": 120.97,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 2,
+      "county": "新竹市",
+      "locality": "新竹縣竹北市",
+      "lat": 24.83,
+      "lon": 120.97,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 2,
+      "county": "新北市",
+      "locality": "新北市蘆洲區",
+      "lat": 25.09,
+      "lon": 121.47,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 2,
+      "county": "高雄市",
+      "locality": "高雄市岡山區",
+      "lat": 22.79,
+      "lon": 120.26,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 2,
+      "county": "新竹市",
+      "locality": "新竹縣竹北市",
+      "lat": 24.83,
+      "lon": 120.97,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 2,
+      "county": "桃園市",
+      "locality": "桃園市楊梅區",
+      "lat": 24.88,
+      "lon": 121.13,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 2,
+      "county": "桃園市",
+      "locality": "桃園市楊梅區",
+      "lat": 24.9,
+      "lon": 121.14,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 2,
+      "county": "桃園市",
+      "locality": "桃園市中壢區",
+      "lat": 24.96,
+      "lon": 121.21,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 2,
+      "county": "南投縣",
+      "locality": "南投縣埔里鎮",
+      "lat": 23.97,
+      "lon": 120.95,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 2,
+      "county": "宜蘭縣",
+      "locality": "宜蘭縣五結鄉",
+      "lat": 24.7,
+      "lon": 121.77,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 2,
+      "county": "宜蘭縣",
+      "locality": "宜蘭縣五結鄉",
+      "lat": 24.7,
+      "lon": 121.77,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 2,
+      "county": "南投縣",
+      "locality": "南投縣埔里鎮",
+      "lat": 23.97,
+      "lon": 120.95,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 2,
+      "county": "桃園市",
+      "locality": "桃園市大溪區",
+      "lat": 24.92,
+      "lon": 121.28,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 2,
+      "county": "新竹市",
+      "locality": "新竹縣竹北市",
+      "lat": 24.83,
+      "lon": 120.97,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 2,
+      "county": "金門縣",
+      "locality": "金門縣金沙鎮",
+      "lat": 24.45,
+      "lon": 118.39,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 2,
+      "county": "臺北市",
+      "locality": "台北市北投區",
+      "lat": 25.12,
+      "lon": 121.48,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 2,
+      "county": "新北市",
+      "locality": "新北市蘆洲區",
+      "lat": 25.09,
+      "lon": 121.46,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 2,
+      "county": "臺北市",
+      "locality": "台北市北投區",
+      "lat": 25.13,
+      "lon": 121.49,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 2,
+      "county": "桃園市",
+      "locality": "桃園市大園區",
+      "lat": 25.08,
+      "lon": 121.19,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 2,
+      "county": "臺北市",
+      "locality": "台北市北投區",
+      "lat": 25.12,
+      "lon": 121.48,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 2,
+      "county": "臺北市",
+      "locality": "台北市士林區",
+      "lat": 25.11,
+      "lon": 121.49,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 3,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 25.11,
+      "lon": 121.49,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局水利工程處轄管濕地及滯洪池生態監測資料"
+    },
+    {
+      "month": 3,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 25.11,
+      "lon": 121.49,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局水利工程處轄管濕地及滯洪池生態監測資料"
+    },
+    {
+      "month": 3,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 25.11,
+      "lon": 121.49,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局水利工程處轄管濕地及滯洪池生態監測資料"
+    },
+    {
+      "month": 3,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 25.11,
+      "lon": 121.49,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局水利工程處轄管濕地及滯洪池生態監測資料"
+    },
+    {
+      "month": 3,
+      "county": "新北市",
+      "locality": "新北市八里區",
+      "lat": 25.14,
+      "lon": 121.44,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 3,
+      "county": "桃園市",
+      "locality": "桃園市桃園區",
+      "lat": 24.98,
+      "lon": 121.27,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 3,
+      "county": "金門縣",
+      "locality": "金門縣金寧鄉",
+      "lat": 24.47,
+      "lon": 118.3,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 3,
+      "county": "金門縣",
+      "locality": "金門縣金寧鄉",
+      "lat": 24.47,
+      "lon": 118.3,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 3,
+      "county": "臺北市",
+      "locality": "台北市信義區",
+      "lat": 25.04,
+      "lon": 121.57,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 3,
+      "county": "金門縣",
+      "locality": "金門縣金寧鄉",
+      "lat": 24.47,
+      "lon": 118.29,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 3,
+      "county": "金門縣",
+      "locality": "金門縣金寧鄉",
+      "lat": 24.47,
+      "lon": 118.29,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 3,
+      "county": "金門縣",
+      "locality": "金門縣金寧鄉",
+      "lat": 24.47,
+      "lon": 118.29,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 3,
+      "county": "金門縣",
+      "locality": "金門縣金寧鄉",
+      "lat": 24.47,
+      "lon": 118.29,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 3,
+      "county": "金門縣",
+      "locality": "金門縣金寧鄉",
+      "lat": 24.47,
+      "lon": 118.3,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 3,
+      "county": "金門縣",
+      "locality": "金門縣金寧鄉",
+      "lat": 24.47,
+      "lon": 118.3,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 3,
+      "county": "金門縣",
+      "locality": "金門縣金寧鄉",
+      "lat": 24.47,
+      "lon": 118.3,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 3,
+      "county": "金門縣",
+      "locality": "金門縣金寧鄉",
+      "lat": 24.47,
+      "lon": 118.3,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 3,
+      "county": "金門縣",
+      "locality": "金門縣金寧鄉",
+      "lat": 24.47,
+      "lon": 118.29,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 3,
+      "county": "新北市",
+      "locality": "新北市新店區",
+      "lat": 24.99,
+      "lon": 121.53,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 3,
+      "county": "金門縣",
+      "locality": "金門縣金寧鄉",
+      "lat": 24.47,
+      "lon": 118.29,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 3,
+      "county": "金門縣",
+      "locality": "金門縣金寧鄉",
+      "lat": 24.47,
+      "lon": 118.29,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 3,
+      "county": "金門縣",
+      "locality": "金門縣金寧鄉",
+      "lat": 24.47,
+      "lon": 118.29,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 3,
+      "county": "金門縣",
+      "locality": "金門縣金寧鄉",
+      "lat": 24.47,
+      "lon": 118.3,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 3,
+      "county": "金門縣",
+      "locality": "金門縣金寧鄉",
+      "lat": 24.47,
+      "lon": 118.3,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 3,
+      "county": "金門縣",
+      "locality": "金門縣金寧鄉",
+      "lat": 24.47,
+      "lon": 118.3,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 3,
+      "county": "金門縣",
+      "locality": "金門縣金寧鄉",
+      "lat": 24.47,
+      "lon": 118.3,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 3,
+      "county": "新北市",
+      "locality": "新北市金山區",
+      "lat": 25.22,
+      "lon": 121.63,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 3,
+      "county": "新北市",
+      "locality": "新北市板橋區",
+      "lat": 25.02,
+      "lon": 121.45,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 3,
+      "county": "南投縣",
+      "locality": "南投縣埔里鎮",
+      "lat": 23.95,
+      "lon": 120.96,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 3,
+      "county": "臺北市",
+      "locality": "台北市北投區",
+      "lat": 25.12,
+      "lon": 121.47,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 3,
+      "county": "臺北市",
+      "locality": "台北市北投區",
+      "lat": 25.12,
+      "lon": 121.47,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 3,
+      "county": "臺北市",
+      "locality": "台北市信義區",
+      "lat": 25.04,
+      "lon": 121.56,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 3,
+      "county": "臺北市",
+      "locality": "台北市北投區",
+      "lat": 25.13,
+      "lon": 121.47,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 3,
+      "county": "高雄市",
+      "locality": "高雄市鳳山區",
+      "lat": 22.59,
+      "lon": 120.35,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 3,
+      "county": "臺北市",
+      "locality": "台北市北投區",
+      "lat": 25.12,
+      "lon": 121.48,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 3,
+      "county": "臺北市",
+      "locality": "台北市北投區",
+      "lat": 25.12,
+      "lon": 121.48,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 3,
+      "county": "臺北市",
+      "locality": "台北市文山區",
+      "lat": 24.99,
+      "lon": 121.57,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 3,
+      "county": "桃園市",
+      "locality": "桃園市大園區",
+      "lat": 25.08,
+      "lon": 121.19,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 3,
+      "county": "臺北市",
+      "locality": "台北市北投區",
+      "lat": 25.12,
+      "lon": 121.48,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 3,
+      "county": "臺北市",
+      "locality": "台北市文山區",
+      "lat": 24.98,
+      "lon": 121.57,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 3,
+      "county": "新北市",
+      "locality": "新北市蘆洲區",
+      "lat": 25.09,
+      "lon": 121.46,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 3,
+      "county": "新北市",
+      "locality": "新北市板橋區",
+      "lat": 25.03,
+      "lon": 121.47,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 3,
+      "county": "臺北市",
+      "locality": "台北市文山區",
+      "lat": 24.99,
+      "lon": 121.57,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 3,
+      "county": "新北市",
+      "locality": "台北市文山區",
+      "lat": 24.97,
+      "lon": 121.55,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 3,
+      "county": "新北市",
+      "locality": "新北市蘆洲區",
+      "lat": 25.09,
+      "lon": 121.46,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 3,
+      "county": "金門縣",
+      "locality": "金門縣金寧鄉",
+      "lat": 24.47,
+      "lon": 118.31,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 3,
+      "county": "桃園市",
+      "locality": "桃園市大溪區",
+      "lat": 24.88,
+      "lon": 121.28,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 3,
+      "county": "臺北市",
+      "locality": "台北市士林區",
+      "lat": 25.11,
+      "lon": 121.49,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 3,
+      "county": "金門縣",
+      "locality": "金門縣烈嶼鄉",
+      "lat": 24.42,
+      "lon": 118.22,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 3,
+      "county": "金門縣",
+      "locality": "金門縣金城鎮",
+      "lat": 24.42,
+      "lon": 118.31,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 4,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 25.11,
+      "lon": 121.49,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局水利工程處轄管濕地及滯洪池生態監測資料"
+    },
+    {
+      "month": 4,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 25.11,
+      "lon": 121.49,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局水利工程處轄管濕地及滯洪池生態監測資料"
+    },
+    {
+      "month": 4,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 25.11,
+      "lon": 121.49,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局水利工程處轄管濕地及滯洪池生態監測資料"
+    },
+    {
+      "month": 4,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 25.11,
+      "lon": 121.49,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局水利工程處轄管濕地及滯洪池生態監測資料"
+    },
+    {
+      "month": 4,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 25.11,
+      "lon": 121.49,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局水利工程處轄管濕地及滯洪池生態監測資料"
+    },
+    {
+      "month": 4,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 25.11,
+      "lon": 121.49,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局水利工程處轄管濕地及滯洪池生態監測資料"
+    },
+    {
+      "month": 4,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 25.11,
+      "lon": 121.47,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局水利工程處轄管濕地及滯洪池生態監測資料"
+    },
+    {
+      "month": 4,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 25.11,
+      "lon": 121.49,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局水利工程處轄管濕地及滯洪池生態監測資料"
+    },
+    {
+      "month": 4,
+      "county": "臺中市",
+      "locality": "臺中市大雅區",
+      "lat": 24.2,
+      "lon": 120.62,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "林業及自然保育署臺中分署生態保育綠色網絡發展計畫(3)"
+    },
+    {
+      "month": 4,
+      "county": "臺中市",
+      "locality": "臺中市大雅區",
+      "lat": 24.2,
+      "lon": 120.62,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "林業及自然保育署臺中分署生態保育綠色網絡發展計畫(3)"
+    },
+    {
+      "month": 4,
+      "county": "臺中市",
+      "locality": "臺中市大雅區",
+      "lat": 24.21,
+      "lon": 120.62,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "林業及自然保育署臺中分署生態保育綠色網絡發展計畫(3)"
+    },
+    {
+      "month": 4,
+      "county": "臺中市",
+      "locality": "臺中市大雅區",
+      "lat": 24.2,
+      "lon": 120.62,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "林業及自然保育署臺中分署生態保育綠色網絡發展計畫(3)"
+    },
+    {
+      "month": 4,
+      "county": "連江縣",
+      "locality": "清水重要濕地",
+      "lat": 26.15,
+      "lon": 119.93,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "113-114年度清水重要濕地(國家級)監測、鳥類調查、互花米草移除及環境教育工作項目計畫-計畫書"
+    },
+    {
+      "month": 4,
+      "county": "連江縣",
+      "locality": "清水重要濕地",
+      "lat": 26.15,
+      "lon": 119.94,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "113-114年度清水重要濕地(國家級)監測、鳥類調查、互花米草移除及環境教育工作項目計畫-計畫書"
+    },
+    {
+      "month": 4,
+      "county": "連江縣",
+      "locality": "清水重要濕地",
+      "lat": 26.15,
+      "lon": 119.94,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "113-114年度清水重要濕地(國家級)監測、鳥類調查、互花米草移除及環境教育工作項目計畫-計畫書"
+    },
+    {
+      "month": 4,
+      "county": "臺北市",
+      "locality": "關渡重要濕地",
+      "lat": 25.11,
+      "lon": 121.47,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "113-114年度關渡及大漢新店重要濕地（國家級）核心保育區與環境教育區物種基礎調查計畫書"
+    },
+    {
+      "month": 4,
+      "county": "臺北市",
+      "locality": "大漢新店重要濕地",
+      "lat": 25.03,
+      "lon": 121.49,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "113-114年度關渡及大漢新店重要濕地（國家級）核心保育區與環境教育區物種基礎調查計畫書"
+    },
+    {
+      "month": 4,
+      "county": "金門縣",
+      "locality": "CPA",
+      "lat": 24.42,
+      "lon": 118.22,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "疑義資料測試"
+    },
+    {
+      "month": 4,
+      "county": "苗栗縣",
+      "locality": "苗栗縣苑裡鎮",
+      "lat": 24.45,
+      "lon": 120.64,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "114年苗栗縣瀕危物種及重要棲地生態服務給付推動計畫"
+    },
+    {
+      "month": 4,
+      "county": "苗栗縣",
+      "locality": "苗栗縣苑裡鎮",
+      "lat": 24.45,
+      "lon": 120.64,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "114年苗栗縣瀕危物種及重要棲地生態服務給付推動計畫"
+    },
+    {
+      "month": 4,
+      "county": "金門縣",
+      "locality": "金門國家公園",
+      "lat": 24.47,
+      "lon": 118.38,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "114年度金門國家公園重要物種監測計畫"
+    },
+    {
+      "month": 4,
+      "county": "金門縣",
+      "locality": "金門國家公園",
+      "lat": 24.42,
+      "lon": 118.22,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "114年度金門國家公園重要物種監測計畫"
+    },
+    {
+      "month": 4,
+      "county": "金門縣",
+      "locality": "CPA",
+      "lat": 24.47,
+      "lon": 118.38,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "疑義資料測試"
+    },
+    {
+      "month": 4,
+      "county": null,
+      "locality": "São Francisco Xavier, Macao",
+      "lat": 22.122115372,
+      "lon": 113.5690548748,
+      "generalization": null,
+      "datasetName": "iNaturalist Research-grade Observations"
+    },
+    {
+      "month": 4,
+      "county": null,
+      "locality": "Nossa Senhora do Carmo, Macao",
+      "lat": 22.1516195,
+      "lon": 113.5591133333,
+      "generalization": null,
+      "datasetName": "iNaturalist Research-grade Observations"
+    },
+    {
+      "month": 4,
+      "county": "高雄市",
+      "locality": "高雄市鳳山區",
+      "lat": 22.6,
+      "lon": 120.35,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 4,
+      "county": "金門縣",
+      "locality": "金門縣烈嶼鄉",
+      "lat": 24.43,
+      "lon": 118.25,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 4,
+      "county": "金門縣",
+      "locality": "金門縣烈嶼鄉",
+      "lat": 24.43,
+      "lon": 118.25,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 4,
+      "county": "金門縣",
+      "locality": "金門縣烈嶼鄉",
+      "lat": 24.44,
+      "lon": 118.25,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 4,
+      "county": "金門縣",
+      "locality": "金門縣烈嶼鄉",
+      "lat": 24.44,
+      "lon": 118.25,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 4,
+      "county": "金門縣",
+      "locality": "金門縣烈嶼鄉",
+      "lat": 24.42,
+      "lon": 118.22,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 4,
+      "county": "金門縣",
+      "locality": "金門縣烈嶼鄉",
+      "lat": 24.42,
+      "lon": 118.22,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 4,
+      "county": "金門縣",
+      "locality": "金門縣烈嶼鄉",
+      "lat": 24.42,
+      "lon": 118.24,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 4,
+      "county": "金門縣",
+      "locality": "金門縣烈嶼鄉",
+      "lat": 24.42,
+      "lon": 118.24,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 4,
+      "county": "金門縣",
+      "locality": "金門縣烈嶼鄉",
+      "lat": 24.42,
+      "lon": 118.25,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 4,
+      "county": "金門縣",
+      "locality": "金門縣烈嶼鄉",
+      "lat": 24.42,
+      "lon": 118.25,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 4,
+      "county": "金門縣",
+      "locality": "金門縣烈嶼鄉",
+      "lat": 24.43,
+      "lon": 118.23,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 4,
+      "county": "金門縣",
+      "locality": "金門縣烈嶼鄉",
+      "lat": 24.43,
+      "lon": 118.23,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 4,
+      "county": "金門縣",
+      "locality": "金門縣金沙鎮",
+      "lat": 24.47,
+      "lon": 118.38,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 4,
+      "county": "金門縣",
+      "locality": "金門縣金沙鎮",
+      "lat": 24.47,
+      "lon": 118.38,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 4,
+      "county": "新北市",
+      "locality": "新北市新店區",
+      "lat": 24.97,
+      "lon": 121.54,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 4,
+      "county": "金門縣",
+      "locality": "金門縣金寧鄉",
+      "lat": 24.45,
+      "lon": 118.3,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 4,
+      "county": "金門縣",
+      "locality": "金門縣金寧鄉",
+      "lat": 24.45,
+      "lon": 118.3,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 4,
+      "county": "金門縣",
+      "locality": "金門縣金城鎮",
+      "lat": 24.42,
+      "lon": 118.3,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 4,
+      "county": "金門縣",
+      "locality": "金門縣金城鎮",
+      "lat": 24.42,
+      "lon": 118.3,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 4,
+      "county": "新北市",
+      "locality": "新北市板橋區",
+      "lat": 25.02,
+      "lon": 121.44,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 4,
+      "county": "新北市",
+      "locality": "新北市淡水區",
+      "lat": 25.18,
+      "lon": 121.43,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 4,
+      "county": "宜蘭縣",
+      "locality": "宜蘭縣五結鄉",
+      "lat": 24.71,
+      "lon": 121.83,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 4,
+      "county": "新北市",
+      "locality": "新北市三峽區",
+      "lat": 24.94,
+      "lon": 121.37,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 4,
+      "county": "臺北市",
+      "locality": "台北市萬華區",
+      "lat": 25.03,
+      "lon": 121.49,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 5,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 25.11,
+      "lon": 121.49,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局水利工程處轄管濕地及滯洪池生態監測資料"
+    },
+    {
+      "month": 5,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 25.11,
+      "lon": 121.49,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局水利工程處轄管濕地及滯洪池生態監測資料"
+    },
+    {
+      "month": 5,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 25.11,
+      "lon": 121.47,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局水利工程處轄管濕地及滯洪池生態監測資料"
+    },
+    {
+      "month": 5,
+      "county": "臺中市",
+      "locality": "臺中市大雅區",
+      "lat": 24.2,
+      "lon": 120.62,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "林業及自然保育署臺中分署生態保育綠色網絡發展計畫(3)"
+    },
+    {
+      "month": 5,
+      "county": "臺中市",
+      "locality": "高美重要濕地",
+      "lat": 24.34,
+      "lon": 120.55,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "113-114年度高美重要濕地(國家級)生物資源及環境監測"
+    },
+    {
+      "month": 5,
+      "county": "臺北市",
+      "locality": "關渡重要濕地",
+      "lat": 25.11,
+      "lon": 121.47,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "113-114年度關渡及大漢新店重要濕地（國家級）核心保育區與環境教育區物種基礎調查計畫書"
+    },
+    {
+      "month": 5,
+      "county": "臺北市",
+      "locality": "大漢新店重要濕地",
+      "lat": 25.03,
+      "lon": 121.49,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "113-114年度關渡及大漢新店重要濕地（國家級）核心保育區與環境教育區物種基礎調查計畫書"
+    },
+    {
+      "month": 5,
+      "county": "臺東縣",
+      "locality": null,
+      "lat": 22.675,
+      "lon": 121.469,
+      "generalization": null,
+      "datasetName": "LTSER Lyudao - Terrestrial soundscape monitoring – bird sound identification"
+    },
+    {
+      "month": 5,
+      "county": "金門縣",
+      "locality": "金門國家公園",
+      "lat": 24.42,
+      "lon": 118.22,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "114年度金門國家公園重要物種監測計畫"
+    },
+    {
+      "month": 5,
+      "county": "金門縣",
+      "locality": "CPA",
+      "lat": 24.42,
+      "lon": 118.22,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "疑義資料測試"
+    },
+    {
+      "month": 5,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 25.11,
+      "lon": 121.49,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局水利工程處轄管濕地及滯洪池生態監測資料"
+    },
+    {
+      "month": 5,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 25.11,
+      "lon": 121.49,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局水利工程處轄管濕地及滯洪池生態監測資料"
+    },
+    {
+      "month": 5,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 25.11,
+      "lon": 121.47,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局水利工程處轄管濕地及滯洪池生態監測資料"
+    },
+    {
+      "month": 5,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 25.11,
+      "lon": 121.47,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局水利工程處轄管濕地及滯洪池生態監測資料"
+    },
+    {
+      "month": 5,
+      "county": null,
+      "locality": "Shangrao, China",
+      "lat": 29.10017,
+      "lon": 117.79914,
+      "generalization": null,
+      "datasetName": "iNaturalist Research-grade Observations"
+    },
+    {
+      "month": 5,
+      "county": "新竹市",
+      "locality": "新竹市東區",
+      "lat": 24.82,
+      "lon": 120.99,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "114年度新竹分署轄野生動物自動相機長期影像監測委託辦理專業技術服務"
+    },
+    {
+      "month": 5,
+      "county": "新竹市",
+      "locality": "新竹市東區",
+      "lat": 24.82,
+      "lon": 120.99,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "114年度新竹分署轄野生動物自動相機長期影像監測委託辦理專業技術服務"
+    },
+    {
+      "month": 5,
+      "county": "金門縣",
+      "locality": null,
+      "lat": 24.42744292,
+      "lon": 118.4285908,
+      "generalization": null,
+      "datasetName": "台灣中油_油銷事業部巴陵、金門加油站監測(CPC_OM ecological survey 2023-2025)"
+    },
+    {
+      "month": 5,
+      "county": "基隆市",
+      "locality": "基隆市仁愛區",
+      "lat": 25.12,
+      "lon": 121.73,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 5,
+      "county": "南投縣",
+      "locality": "南投縣埔里鎮",
+      "lat": 23.97,
+      "lon": 120.95,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 5,
+      "county": "南投縣",
+      "locality": "南投縣埔里鎮",
+      "lat": 23.97,
+      "lon": 120.95,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 5,
+      "county": "臺北市",
+      "locality": "台北市士林區",
+      "lat": 25.11,
+      "lon": 121.49,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 5,
+      "county": "苗栗縣",
+      "locality": "苗栗縣苗栗市",
+      "lat": 24.58,
+      "lon": 120.83,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 5,
+      "county": "臺北市",
+      "locality": "台北市士林區",
+      "lat": 25.11,
+      "lon": 121.49,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 5,
+      "county": "臺北市",
+      "locality": "台北市文山區",
+      "lat": 24.98,
+      "lon": 121.57,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 5,
+      "county": "新北市",
+      "locality": "新北市金山區",
+      "lat": 25.23,
+      "lon": 121.63,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 5,
+      "county": "臺北市",
+      "locality": "台北市士林區",
+      "lat": 25.11,
+      "lon": 121.49,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 5,
+      "county": "臺北市",
+      "locality": "台北市北投區",
+      "lat": 25.12,
+      "lon": 121.48,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 5,
+      "county": "臺北市",
+      "locality": "台北市北投區",
+      "lat": 25.12,
+      "lon": 121.47,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 5,
+      "county": "臺北市",
+      "locality": "台北市北投區",
+      "lat": 25.12,
+      "lon": 121.48,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 5,
+      "county": "臺北市",
+      "locality": "台北市北投區",
+      "lat": 25.12,
+      "lon": 121.48,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 5,
+      "county": "南投縣",
+      "locality": "南投縣埔里鎮",
+      "lat": 23.97,
+      "lon": 120.96,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 5,
+      "county": "臺北市",
+      "locality": "台北市松山區",
+      "lat": 25.06,
+      "lon": 121.56,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 5,
+      "county": "宜蘭縣",
+      "locality": "宜蘭縣壯圍鄉",
+      "lat": 24.71,
+      "lon": 121.8,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 5,
+      "county": "新北市",
+      "locality": "新北市淡水區",
+      "lat": 25.18,
+      "lon": 121.44,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 5,
+      "county": "臺北市",
+      "locality": "台北市大安區",
+      "lat": 25.01,
+      "lon": 121.54,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 5,
+      "county": "苗栗縣",
+      "locality": "苗栗縣三義鄉",
+      "lat": 24.34,
+      "lon": 120.76,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 5,
+      "county": "南投縣",
+      "locality": "南投縣埔里鎮",
+      "lat": 23.97,
+      "lon": 120.95,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 5,
+      "county": "南投縣",
+      "locality": "南投縣埔里鎮",
+      "lat": 23.97,
+      "lon": 120.95,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 5,
+      "county": "新北市",
+      "locality": "台北市南港區",
+      "lat": 25.05,
+      "lon": 121.62,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 5,
+      "county": "連江縣",
+      "locality": "連江縣南竿鄉",
+      "lat": 26.15,
+      "lon": 119.93,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 5,
+      "county": "臺北市",
+      "locality": "台北市文山區",
+      "lat": 24.98,
+      "lon": 121.57,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 5,
+      "county": "臺北市",
+      "locality": "台北市士林區",
+      "lat": 25.11,
+      "lon": 121.49,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 5,
+      "county": "新北市",
+      "locality": "新北市新店區",
+      "lat": 24.97,
+      "lon": 121.54,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 5,
+      "county": "宜蘭縣",
+      "locality": "宜蘭縣壯圍鄉",
+      "lat": 24.73,
+      "lon": 121.78,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 5,
+      "county": "金門縣",
+      "locality": "金門縣金湖鎮",
+      "lat": 24.43,
+      "lon": 118.36,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 5,
+      "county": "金門縣",
+      "locality": "金門縣金寧鄉",
+      "lat": 24.44,
+      "lon": 118.33,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 5,
+      "county": "新北市",
+      "locality": "新北市三峽區",
+      "lat": 24.93,
+      "lon": 121.4,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 5,
+      "county": "金門縣",
+      "locality": "金門縣金寧鄉",
+      "lat": 24.45,
+      "lon": 118.3,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 5,
+      "county": "新北市",
+      "locality": "新北市蘆洲區",
+      "lat": 25.09,
+      "lon": 121.48,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 6,
+      "county": "臺北市",
+      "locality": "關渡重要濕地",
+      "lat": 25.11,
+      "lon": 121.47,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "113-114年度關渡及大漢新店重要濕地（國家級）核心保育區與環境教育區物種基礎調查計畫書"
+    },
+    {
+      "month": 6,
+      "county": "臺北市",
+      "locality": "大漢新店重要濕地",
+      "lat": 25.03,
+      "lon": 121.49,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "113-114年度關渡及大漢新店重要濕地（國家級）核心保育區與環境教育區物種基礎調查計畫書"
+    },
+    {
+      "month": 6,
+      "county": "臺東縣",
+      "locality": null,
+      "lat": 22.675,
+      "lon": 121.469,
+      "generalization": null,
+      "datasetName": "LTSER Lyudao - Terrestrial soundscape monitoring – bird sound identification"
+    },
+    {
+      "month": 6,
+      "county": "臺東縣",
+      "locality": null,
+      "lat": 22.675,
+      "lon": 121.469,
+      "generalization": null,
+      "datasetName": "LTSER Lyudao - Terrestrial soundscape monitoring – bird sound identification"
+    },
+    {
+      "month": 6,
+      "county": "金門縣",
+      "locality": "金門國家公園",
+      "lat": 24.47,
+      "lon": 118.38,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "114年度金門國家公園重要物種監測計畫"
+    },
+    {
+      "month": 6,
+      "county": "金門縣",
+      "locality": "CPA",
+      "lat": 24.47,
+      "lon": 118.38,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "疑義資料測試"
+    },
+    {
+      "month": 6,
+      "county": "金門縣",
+      "locality": "金門國家公園",
+      "lat": 24.41,
+      "lon": 118.22,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "114年度金門國家公園重要物種監測計畫"
+    },
+    {
+      "month": 6,
+      "county": "金門縣",
+      "locality": "CPA",
+      "lat": 24.41,
+      "lon": 118.22,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "疑義資料測試"
+    },
+    {
+      "month": 6,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 25.11,
+      "lon": 121.49,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局水利工程處轄管濕地及滯洪池生態監測資料"
+    },
+    {
+      "month": 6,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 25.11,
+      "lon": 121.49,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局水利工程處轄管濕地及滯洪池生態監測資料"
+    },
+    {
+      "month": 6,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 25.11,
+      "lon": 121.49,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局水利工程處轄管濕地及滯洪池生態監測資料"
+    },
+    {
+      "month": 6,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 25.01,
+      "lon": 121.53,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局水利工程處轄管濕地及滯洪池生態監測資料"
+    },
+    {
+      "month": 6,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 24.99,
+      "lon": 121.58,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局水利工程處轄管濕地及滯洪池生態監測資料"
+    },
+    {
+      "month": 6,
+      "county": "苗栗縣",
+      "locality": "苗栗縣苑裡鎮",
+      "lat": 24.45,
+      "lon": 120.64,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "114年苗栗縣瀕危物種及重要棲地生態服務給付推動計畫"
+    },
+    {
+      "month": 6,
+      "county": "金門縣",
+      "locality": "金門縣, China",
+      "lat": 24.3930192174,
+      "lon": 118.1597279333,
+      "generalization": null,
+      "datasetName": "iNaturalist Research-grade Observations"
+    },
+    {
+      "month": 6,
+      "county": null,
+      "locality": "金門縣, China",
+      "lat": 24.3877089958,
+      "lon": 118.1719969921,
+      "generalization": null,
+      "datasetName": "iNaturalist Research-grade Observations"
+    },
+    {
+      "month": 6,
+      "county": null,
+      "locality": "Sanya, China",
+      "lat": 18.210012949,
+      "lon": 109.4803904411,
+      "generalization": null,
+      "datasetName": "iNaturalist Research-grade Observations"
+    },
+    {
+      "month": 6,
+      "county": "新竹縣",
+      "locality": "新竹縣竹東鎮",
+      "lat": 24.74,
+      "lon": 121.08,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 6,
+      "county": "金門縣",
+      "locality": "金門縣金湖鎮",
+      "lat": 24.45,
+      "lon": 118.43,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 6,
+      "county": "金門縣",
+      "locality": "金門縣金沙鎮",
+      "lat": 24.45,
+      "lon": 118.44,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 6,
+      "county": "金門縣",
+      "locality": "金門縣金寧鄉",
+      "lat": 24.47,
+      "lon": 118.29,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 6,
+      "county": "金門縣",
+      "locality": "金門縣金寧鄉",
+      "lat": 24.47,
+      "lon": 118.29,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 6,
+      "county": "金門縣",
+      "locality": "金門縣金寧鄉",
+      "lat": 24.47,
+      "lon": 118.29,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 6,
+      "county": "金門縣",
+      "locality": "金門縣金寧鄉",
+      "lat": 24.47,
+      "lon": 118.31,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 6,
+      "county": "金門縣",
+      "locality": "金門縣金寧鄉",
+      "lat": 24.47,
+      "lon": 118.31,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 6,
+      "county": "金門縣",
+      "locality": "金門縣金寧鄉",
+      "lat": 24.44,
+      "lon": 118.31,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 6,
+      "county": "金門縣",
+      "locality": "金門縣金寧鄉",
+      "lat": 24.44,
+      "lon": 118.31,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 6,
+      "county": "金門縣",
+      "locality": "金門縣金城鎮",
+      "lat": 24.42,
+      "lon": 118.3,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 6,
+      "county": "金門縣",
+      "locality": "金門縣金城鎮",
+      "lat": 24.42,
+      "lon": 118.3,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 6,
+      "county": "金門縣",
+      "locality": "金門縣金寧鄉",
+      "lat": 24.47,
+      "lon": 118.29,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 6,
+      "county": "金門縣",
+      "locality": "金門縣金寧鄉",
+      "lat": 24.47,
+      "lon": 118.29,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 6,
+      "county": "臺北市",
+      "locality": "台北市信義區",
+      "lat": 25.04,
+      "lon": 121.57,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 6,
+      "county": "金門縣",
+      "locality": "金門縣金寧鄉",
+      "lat": 24.47,
+      "lon": 118.29,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 6,
+      "county": "臺北市",
+      "locality": "台北市大安區",
+      "lat": 25.02,
+      "lon": 121.53,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 6,
+      "county": "新北市",
+      "locality": "新北市板橋區",
+      "lat": 25.03,
+      "lon": 121.48,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 6,
+      "county": "南投縣",
+      "locality": "南投縣埔里鎮",
+      "lat": 23.96,
+      "lon": 120.94,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 6,
+      "county": "臺北市",
+      "locality": "台北市北投區",
+      "lat": 25.12,
+      "lon": 121.48,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 6,
+      "county": "新北市",
+      "locality": "台北市士林區",
+      "lat": 25.1,
+      "lon": 121.47,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 6,
+      "county": "桃園市",
+      "locality": "桃園市八德區",
+      "lat": 24.92,
+      "lon": 121.28,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 6,
+      "county": "金門縣",
+      "locality": "金門縣金寧鄉",
+      "lat": 24.43,
+      "lon": 118.3,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 6,
+      "county": "宜蘭縣",
+      "locality": "宜蘭縣宜蘭市",
+      "lat": 24.72,
+      "lon": 121.74,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 6,
+      "county": "臺北市",
+      "locality": "台北市士林區",
+      "lat": 25.11,
+      "lon": 121.49,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 6,
+      "county": "新北市",
+      "locality": "新北市五股區",
+      "lat": 25.09,
+      "lon": 121.45,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 6,
+      "county": "金門縣",
+      "locality": "金門縣金城鎮",
+      "lat": 24.4,
+      "lon": 118.28,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 6,
+      "county": "臺北市",
+      "locality": "台北市文山區",
+      "lat": 24.98,
+      "lon": 121.56,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 6,
+      "county": "金門縣",
+      "locality": "金門縣金寧鄉",
+      "lat": 24.47,
+      "lon": 118.29,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 6,
+      "county": "新北市",
+      "locality": "新北市三峽區",
+      "lat": 24.93,
+      "lon": 121.37,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 6,
+      "county": "金門縣",
+      "locality": "金門縣金寧鄉",
+      "lat": 24.47,
+      "lon": 118.29,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 6,
+      "county": "金門縣",
+      "locality": "金門縣金寧鄉",
+      "lat": 24.47,
+      "lon": 118.29,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 6,
+      "county": "金門縣",
+      "locality": "金門縣金寧鄉",
+      "lat": 24.47,
+      "lon": 118.29,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 7,
+      "county": "臺北市",
+      "locality": "大漢新店重要濕地",
+      "lat": 25.03,
+      "lon": 121.49,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "113-114年度關渡及大漢新店重要濕地（國家級）核心保育區與環境教育區物種基礎調查計畫書"
+    },
+    {
+      "month": 7,
+      "county": "金門縣",
+      "locality": "金門國家公園",
+      "lat": 24.42,
+      "lon": 118.22,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "114年度金門國家公園重要物種監測計畫"
+    },
+    {
+      "month": 7,
+      "county": "金門縣",
+      "locality": "金門國家公園",
+      "lat": 24.47,
+      "lon": 118.38,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "114年度金門國家公園重要物種監測計畫"
+    },
+    {
+      "month": 7,
+      "county": "金門縣",
+      "locality": "CPA",
+      "lat": 24.42,
+      "lon": 118.22,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "疑義資料測試"
+    },
+    {
+      "month": 7,
+      "county": "金門縣",
+      "locality": "金門國家公園",
+      "lat": 24.47,
+      "lon": 118.38,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "114年度金門國家公園重要物種監測計畫"
+    },
+    {
+      "month": 7,
+      "county": "苗栗縣",
+      "locality": "苗栗縣苑裡鎮",
+      "lat": 24.45,
+      "lon": 120.64,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "114年苗栗縣瀕危物種及重要棲地生態服務給付推動計畫"
+    },
+    {
+      "month": 7,
+      "county": "金門縣",
+      "locality": "CPA",
+      "lat": 24.47,
+      "lon": 118.38,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "疑義資料測試"
+    },
+    {
+      "month": 7,
+      "county": "金門縣",
+      "locality": "CPA",
+      "lat": 24.47,
+      "lon": 118.38,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "疑義資料測試"
+    },
+    {
+      "month": 7,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 24.99,
+      "lon": 121.58,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局水利工程處轄管濕地及滯洪池生態監測資料"
+    },
+    {
+      "month": 7,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 25.11,
+      "lon": 121.49,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局水利工程處轄管濕地及滯洪池生態監測資料"
+    },
+    {
+      "month": 7,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 25.11,
+      "lon": 121.49,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局水利工程處轄管濕地及滯洪池生態監測資料"
+    },
+    {
+      "month": 7,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 25.11,
+      "lon": 121.49,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局水利工程處轄管濕地及滯洪池生態監測資料"
+    },
+    {
+      "month": 7,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 25.11,
+      "lon": 121.49,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局水利工程處轄管濕地及滯洪池生態監測資料"
+    },
+    {
+      "month": 7,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 25.11,
+      "lon": 121.49,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局水利工程處轄管濕地及滯洪池生態監測資料"
+    },
+    {
+      "month": 7,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 25.11,
+      "lon": 121.49,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局水利工程處轄管濕地及滯洪池生態監測資料"
+    },
+    {
+      "month": 7,
+      "county": null,
+      "locality": "Beijing, China",
+      "lat": 39.8834759687,
+      "lon": 116.406976179,
+      "generalization": null,
+      "datasetName": "iNaturalist Research-grade Observations"
+    },
+    {
+      "month": 7,
+      "county": "苗栗縣",
+      "locality": "苗栗縣苑裡鎮",
+      "lat": 24.45,
+      "lon": 120.64,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "114年度新竹分署轄野生動物自動相機長期影像監測委託辦理專業技術服務"
+    },
+    {
+      "month": 7,
+      "county": "新竹縣",
+      "locality": "新竹縣竹東鎮",
+      "lat": 24.74,
+      "lon": 121.08,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 7,
+      "county": "新竹縣",
+      "locality": "新竹縣竹東鎮",
+      "lat": 24.74,
+      "lon": 121.08,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 7,
+      "county": "金門縣",
+      "locality": "金門縣金寧鄉",
+      "lat": 24.43,
+      "lon": 118.35,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 7,
+      "county": "金門縣",
+      "locality": "金門縣金寧鄉",
+      "lat": 24.43,
+      "lon": 118.35,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 7,
+      "county": "金門縣",
+      "locality": "金門縣金寧鄉",
+      "lat": 24.44,
+      "lon": 118.33,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 7,
+      "county": "金門縣",
+      "locality": "金門縣金寧鄉",
+      "lat": 24.44,
+      "lon": 118.33,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 7,
+      "county": "新北市",
+      "locality": "新北市五股區",
+      "lat": 25.1,
+      "lon": 121.45,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 7,
+      "county": "新北市",
+      "locality": "新北市新店區",
+      "lat": 24.98,
+      "lon": 121.53,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 7,
+      "county": "新北市",
+      "locality": "新北市新店區",
+      "lat": 24.98,
+      "lon": 121.53,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 7,
+      "county": "金門縣",
+      "locality": "金門縣金湖鎮",
+      "lat": 24.45,
+      "lon": 118.42,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 7,
+      "county": "金門縣",
+      "locality": "金門縣",
+      "lat": 24.43,
+      "lon": 118.4,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 7,
+      "county": "金門縣",
+      "locality": "金門縣",
+      "lat": 24.43,
+      "lon": 118.4,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 7,
+      "county": "金門縣",
+      "locality": "金門縣金湖鎮",
+      "lat": 24.43,
+      "lon": 118.42,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 7,
+      "county": "金門縣",
+      "locality": "金門縣金湖鎮",
+      "lat": 24.43,
+      "lon": 118.37,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 7,
+      "county": "金門縣",
+      "locality": "金門縣金湖鎮",
+      "lat": 24.43,
+      "lon": 118.37,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 7,
+      "county": "金門縣",
+      "locality": "金門縣金寧鄉",
+      "lat": 24.45,
+      "lon": 118.34,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 7,
+      "county": "金門縣",
+      "locality": "金門縣金寧鄉",
+      "lat": 24.45,
+      "lon": 118.34,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 7,
+      "county": "臺北市",
+      "locality": "台北市大安區",
+      "lat": 25.02,
+      "lon": 121.53,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 7,
+      "county": "臺北市",
+      "locality": "台北市中正區",
+      "lat": 25.03,
+      "lon": 121.51,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 7,
+      "county": "臺東縣",
+      "locality": "台東縣綠島鄉",
+      "lat": 22.65,
+      "lon": 121.48,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 7,
+      "county": "臺東縣",
+      "locality": "台東縣綠島鄉",
+      "lat": 22.64,
+      "lon": 121.47,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 7,
+      "county": "高雄市",
+      "locality": "高雄市彌陀區",
+      "lat": 22.76,
+      "lon": 120.24,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 7,
+      "county": "金門縣",
+      "locality": "金門縣金湖鎮",
+      "lat": 24.45,
+      "lon": 118.37,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 7,
+      "county": "金門縣",
+      "locality": "金門縣金湖鎮",
+      "lat": 24.45,
+      "lon": 118.37,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 7,
+      "county": "金門縣",
+      "locality": "金門縣金沙鎮",
+      "lat": 24.45,
+      "lon": 118.39,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 7,
+      "county": "金門縣",
+      "locality": "金門縣金沙鎮",
+      "lat": 24.45,
+      "lon": 118.39,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 7,
+      "county": "宜蘭縣",
+      "locality": "宜蘭縣宜蘭市",
+      "lat": 24.73,
+      "lon": 121.74,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 7,
+      "county": "新北市",
+      "locality": "新北市新店區",
+      "lat": 24.97,
+      "lon": 121.54,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 7,
+      "county": "新北市",
+      "locality": "台北市文山區",
+      "lat": 24.98,
+      "lon": 121.55,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 7,
+      "county": "南投縣",
+      "locality": "南投縣埔里鎮",
+      "lat": 23.97,
+      "lon": 120.96,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 7,
+      "county": "新北市",
+      "locality": "新北市土城區",
+      "lat": 24.95,
+      "lon": 121.41,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 7,
+      "county": "桃園市",
+      "locality": "桃園市桃園區",
+      "lat": 24.98,
+      "lon": 121.28,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 7,
+      "county": "臺北市",
+      "locality": "台北市文山區",
+      "lat": 24.99,
+      "lon": 121.59,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 8,
+      "county": "臺北市",
+      "locality": "大漢新店重要濕地",
+      "lat": 25.03,
+      "lon": 121.49,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "113-114年度關渡及大漢新店重要濕地（國家級）核心保育區與環境教育區物種基礎調查計畫書"
+    },
+    {
+      "month": 8,
+      "county": "臺東縣",
+      "locality": null,
+      "lat": 22.666,
+      "lon": 121.508,
+      "generalization": null,
+      "datasetName": "LTSER Lyudao - Terrestrial soundscape monitoring – bird sound identification"
+    },
+    {
+      "month": 8,
+      "county": "臺東縣",
+      "locality": null,
+      "lat": 22.666,
+      "lon": 121.508,
+      "generalization": null,
+      "datasetName": "LTSER Lyudao - Terrestrial soundscape monitoring – bird sound identification"
+    },
+    {
+      "month": 8,
+      "county": "臺東縣",
+      "locality": null,
+      "lat": 22.666,
+      "lon": 121.508,
+      "generalization": null,
+      "datasetName": "LTSER Lyudao - Terrestrial soundscape monitoring – bird sound identification"
+    },
+    {
+      "month": 8,
+      "county": "臺東縣",
+      "locality": null,
+      "lat": 22.666,
+      "lon": 121.508,
+      "generalization": null,
+      "datasetName": "LTSER Lyudao - Terrestrial soundscape monitoring – bird sound identification"
+    },
+    {
+      "month": 8,
+      "county": "臺東縣",
+      "locality": null,
+      "lat": 22.666,
+      "lon": 121.508,
+      "generalization": null,
+      "datasetName": "LTSER Lyudao - Terrestrial soundscape monitoring – bird sound identification"
+    },
+    {
+      "month": 8,
+      "county": "臺東縣",
+      "locality": null,
+      "lat": 22.675,
+      "lon": 121.469,
+      "generalization": null,
+      "datasetName": "LTSER Lyudao - Terrestrial soundscape monitoring – bird sound identification"
+    },
+    {
+      "month": 8,
+      "county": "臺東縣",
+      "locality": null,
+      "lat": 22.675,
+      "lon": 121.469,
+      "generalization": null,
+      "datasetName": "LTSER Lyudao - Terrestrial soundscape monitoring – bird sound identification"
+    },
+    {
+      "month": 8,
+      "county": "金門縣",
+      "locality": "CPA",
+      "lat": 24.42,
+      "lon": 118.22,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "疑義資料測試"
+    },
+    {
+      "month": 8,
+      "county": "金門縣",
+      "locality": "金門國家公園",
+      "lat": 24.47,
+      "lon": 118.38,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "114年度金門國家公園重要物種監測計畫"
+    },
+    {
+      "month": 8,
+      "county": "金門縣",
+      "locality": "CPA",
+      "lat": 24.47,
+      "lon": 118.38,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "疑義資料測試"
+    },
+    {
+      "month": 8,
+      "county": "金門縣",
+      "locality": "金門國家公園",
+      "lat": 24.42,
+      "lon": 118.22,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "114年度金門國家公園重要物種監測計畫"
+    },
+    {
+      "month": 8,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 25.11,
+      "lon": 121.49,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局水利工程處轄管濕地及滯洪池生態監測資料"
+    },
+    {
+      "month": 8,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 25.11,
+      "lon": 121.49,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局水利工程處轄管濕地及滯洪池生態監測資料"
+    },
+    {
+      "month": 8,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 25.11,
+      "lon": 121.49,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局水利工程處轄管濕地及滯洪池生態監測資料"
+    },
+    {
+      "month": 8,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 25.11,
+      "lon": 121.49,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局水利工程處轄管濕地及滯洪池生態監測資料"
+    },
+    {
+      "month": 8,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 25.11,
+      "lon": 121.49,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局水利工程處轄管濕地及滯洪池生態監測資料"
+    },
+    {
+      "month": 8,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 25.11,
+      "lon": 121.49,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局水利工程處轄管濕地及滯洪池生態監測資料"
+    },
+    {
+      "month": 8,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 25.11,
+      "lon": 121.49,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局水利工程處轄管濕地及滯洪池生態監測資料"
+    },
+    {
+      "month": 8,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 24.99,
+      "lon": 121.58,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局水利工程處轄管濕地及滯洪池生態監測資料"
+    },
+    {
+      "month": 8,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 25.11,
+      "lon": 121.49,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局水利工程處轄管濕地及滯洪池生態監測資料"
+    },
+    {
+      "month": 8,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 25.11,
+      "lon": 121.49,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局水利工程處轄管濕地及滯洪池生態監測資料"
+    },
+    {
+      "month": 8,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 25.11,
+      "lon": 121.49,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局水利工程處轄管濕地及滯洪池生態監測資料"
+    },
+    {
+      "month": 8,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 25.11,
+      "lon": 121.48,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局水利工程處轄管濕地及滯洪池生態監測資料"
+    },
+    {
+      "month": 8,
+      "county": "金門縣",
+      "locality": null,
+      "lat": 24.42744292,
+      "lon": 118.4285908,
+      "generalization": null,
+      "datasetName": "台灣中油_油銷事業部巴陵、金門加油站監測(CPC_OM ecological survey 2023-2025)"
+    },
+    {
+      "month": 8,
+      "county": "新北市",
+      "locality": "新北市淡水區",
+      "lat": 25.17,
+      "lon": 121.42,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 8,
+      "county": "新北市",
+      "locality": "新北市淡水區",
+      "lat": 25.16,
+      "lon": 121.44,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 8,
+      "county": "金門縣",
+      "locality": "金門縣金沙鎮",
+      "lat": 24.47,
+      "lon": 118.38,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 8,
+      "county": "金門縣",
+      "locality": "金門縣金沙鎮",
+      "lat": 24.51,
+      "lon": 118.41,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 8,
+      "county": "金門縣",
+      "locality": "金門縣金沙鎮",
+      "lat": 24.5,
+      "lon": 118.4,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 8,
+      "county": "金門縣",
+      "locality": "金門縣金沙鎮",
+      "lat": 24.5,
+      "lon": 118.43,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 8,
+      "county": "金門縣",
+      "locality": "金門縣金沙鎮",
+      "lat": 24.5,
+      "lon": 118.42,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 8,
+      "county": "臺北市",
+      "locality": "台北市大安區",
+      "lat": 25.01,
+      "lon": 121.53,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 8,
+      "county": "臺北市",
+      "locality": "台北市北投區",
+      "lat": 25.12,
+      "lon": 121.47,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 8,
+      "county": "臺北市",
+      "locality": "台北市北投區",
+      "lat": 25.12,
+      "lon": 121.48,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 8,
+      "county": "臺北市",
+      "locality": "台北市北投區",
+      "lat": 25.12,
+      "lon": 121.47,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 8,
+      "county": "新北市",
+      "locality": "新北市五股區",
+      "lat": 25.09,
+      "lon": 121.45,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 8,
+      "county": "新北市",
+      "locality": "新北市五股區",
+      "lat": 25.09,
+      "lon": 121.45,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 8,
+      "county": "新北市",
+      "locality": "新北市五股區",
+      "lat": 25.09,
+      "lon": 121.45,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 8,
+      "county": "新竹縣",
+      "locality": "新竹縣竹東鎮",
+      "lat": 24.74,
+      "lon": 121.08,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 8,
+      "county": "新北市",
+      "locality": "新北市五股區",
+      "lat": 25.09,
+      "lon": 121.45,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 8,
+      "county": "臺北市",
+      "locality": "台北市北投區",
+      "lat": 25.12,
+      "lon": 121.47,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 8,
+      "county": "金門縣",
+      "locality": "金門縣金湖鎮",
+      "lat": 24.46,
+      "lon": 118.37,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 8,
+      "county": "金門縣",
+      "locality": "金門縣金湖鎮",
+      "lat": 24.46,
+      "lon": 118.37,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 8,
+      "county": "金門縣",
+      "locality": "金門縣金湖鎮",
+      "lat": 24.46,
+      "lon": 118.41,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 8,
+      "county": "金門縣",
+      "locality": "金門縣金湖鎮",
+      "lat": 24.46,
+      "lon": 118.41,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 8,
+      "county": "金門縣",
+      "locality": "金門縣金湖鎮",
+      "lat": 24.46,
+      "lon": 118.42,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 8,
+      "county": "金門縣",
+      "locality": "金門縣金湖鎮",
+      "lat": 24.46,
+      "lon": 118.42,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 8,
+      "county": "金門縣",
+      "locality": "金門縣金湖鎮",
+      "lat": 24.45,
+      "lon": 118.37,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 8,
+      "county": "金門縣",
+      "locality": "金門縣金湖鎮",
+      "lat": 24.45,
+      "lon": 118.37,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 9,
+      "county": "臺北市",
+      "locality": "關渡重要濕地",
+      "lat": 25.11,
+      "lon": 121.47,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "113-114年度關渡及大漢新店重要濕地（國家級）核心保育區與環境教育區物種基礎調查計畫書"
+    },
+    {
+      "month": 9,
+      "county": "臺北市",
+      "locality": "大漢新店重要濕地",
+      "lat": 25.03,
+      "lon": 121.49,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "113-114年度關渡及大漢新店重要濕地（國家級）核心保育區與環境教育區物種基礎調查計畫書"
+    },
+    {
+      "month": 9,
+      "county": "金門縣",
+      "locality": "CPA",
+      "lat": 24.42,
+      "lon": 118.22,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "疑義資料測試"
+    },
+    {
+      "month": 9,
+      "county": "金門縣",
+      "locality": "金門國家公園",
+      "lat": 24.47,
+      "lon": 118.38,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "114年度金門國家公園重要物種監測計畫"
+    },
+    {
+      "month": 9,
+      "county": "金門縣",
+      "locality": "CPA",
+      "lat": 24.47,
+      "lon": 118.38,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "疑義資料測試"
+    },
+    {
+      "month": 9,
+      "county": "金門縣",
+      "locality": "金門國家公園",
+      "lat": 24.42,
+      "lon": 118.22,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "114年度金門國家公園重要物種監測計畫"
+    },
+    {
+      "month": 9,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 25.11,
+      "lon": 121.49,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局水利工程處轄管濕地及滯洪池生態監測資料"
+    },
+    {
+      "month": 9,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 25.11,
+      "lon": 121.49,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局水利工程處轄管濕地及滯洪池生態監測資料"
+    },
+    {
+      "month": 9,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 25.11,
+      "lon": 121.49,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局水利工程處轄管濕地及滯洪池生態監測資料"
+    },
+    {
+      "month": 9,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 25.11,
+      "lon": 121.49,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局水利工程處轄管濕地及滯洪池生態監測資料"
+    },
+    {
+      "month": 9,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 25.11,
+      "lon": 121.47,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局水利工程處轄管濕地及滯洪池生態監測資料"
+    },
+    {
+      "month": 9,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 25.11,
+      "lon": 121.53,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局水利工程處轄管濕地及滯洪池生態監測資料"
+    },
+    {
+      "month": 9,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 25.11,
+      "lon": 121.53,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局水利工程處轄管濕地及滯洪池生態監測資料"
+    },
+    {
+      "month": 9,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 25.11,
+      "lon": 121.52,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局水利工程處轄管濕地及滯洪池生態監測資料"
+    },
+    {
+      "month": 9,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 25.11,
+      "lon": 121.52,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局水利工程處轄管濕地及滯洪池生態監測資料"
+    },
+    {
+      "month": 9,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 25.11,
+      "lon": 121.52,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局水利工程處轄管濕地及滯洪池生態監測資料"
+    },
+    {
+      "month": 9,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 25.11,
+      "lon": 121.52,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局水利工程處轄管濕地及滯洪池生態監測資料"
+    },
+    {
+      "month": 9,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 25.11,
+      "lon": 121.49,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局水利工程處轄管濕地及滯洪池生態監測資料"
+    },
+    {
+      "month": 9,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 25.11,
+      "lon": 121.49,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局水利工程處轄管濕地及滯洪池生態監測資料"
+    },
+    {
+      "month": 9,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 25.06,
+      "lon": 121.57,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局水利工程處轄管濕地及滯洪池生態監測資料"
+    },
+    {
+      "month": 9,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 24.99,
+      "lon": 121.58,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局水利工程處轄管濕地及滯洪池生態監測資料"
+    },
+    {
+      "month": 9,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 25.11,
+      "lon": 121.47,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局水利工程處轄管濕地及滯洪池生態監測資料"
+    },
+    {
+      "month": 9,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 25.11,
+      "lon": 121.47,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局水利工程處轄管濕地及滯洪池生態監測資料"
+    },
+    {
+      "month": 9,
+      "county": null,
+      "locality": "Sanya, China",
+      "lat": 18.2075737853,
+      "lon": 109.5006215817,
+      "generalization": null,
+      "datasetName": "iNaturalist Research-grade Observations"
+    },
+    {
+      "month": 9,
+      "county": "臺北市",
+      "locality": "台北市士林區",
+      "lat": 25.11,
+      "lon": 121.49,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 9,
+      "county": "臺北市",
+      "locality": "台北市士林區",
+      "lat": 25.11,
+      "lon": 121.49,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 9,
+      "county": "南投縣",
+      "locality": "南投縣埔里鎮",
+      "lat": 23.97,
+      "lon": 120.96,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 9,
+      "county": "金門縣",
+      "locality": "金門縣金沙鎮",
+      "lat": 24.48,
+      "lon": 118.38,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 9,
+      "county": "金門縣",
+      "locality": "金門縣金沙鎮",
+      "lat": 24.51,
+      "lon": 118.41,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 9,
+      "county": "金門縣",
+      "locality": "金門縣金沙鎮",
+      "lat": 24.51,
+      "lon": 118.41,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 9,
+      "county": "金門縣",
+      "locality": "金門縣金沙鎮",
+      "lat": 24.52,
+      "lon": 118.41,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 9,
+      "county": "金門縣",
+      "locality": "金門縣金沙鎮",
+      "lat": 24.52,
+      "lon": 118.41,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 9,
+      "county": "金門縣",
+      "locality": "金門縣金沙鎮",
+      "lat": 24.47,
+      "lon": 118.38,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 9,
+      "county": "金門縣",
+      "locality": "金門縣金沙鎮",
+      "lat": 24.47,
+      "lon": 118.38,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 9,
+      "county": "金門縣",
+      "locality": "金門縣金沙鎮",
+      "lat": 24.47,
+      "lon": 118.38,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 9,
+      "county": "金門縣",
+      "locality": "金門縣金沙鎮",
+      "lat": 24.48,
+      "lon": 118.38,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 9,
+      "county": "金門縣",
+      "locality": "金門縣金沙鎮",
+      "lat": 24.47,
+      "lon": 118.38,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 9,
+      "county": "金門縣",
+      "locality": "金門縣金湖鎮",
+      "lat": 24.45,
+      "lon": 118.37,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 9,
+      "county": "金門縣",
+      "locality": "金門縣金湖鎮",
+      "lat": 24.45,
+      "lon": 118.37,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 9,
+      "county": "金門縣",
+      "locality": "金門縣金沙鎮",
+      "lat": 24.46,
+      "lon": 118.38,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 9,
+      "county": "金門縣",
+      "locality": "金門縣金沙鎮",
+      "lat": 24.46,
+      "lon": 118.38,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 9,
+      "county": "金門縣",
+      "locality": "金門縣金湖鎮",
+      "lat": 24.46,
+      "lon": 118.37,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 9,
+      "county": "金門縣",
+      "locality": "金門縣金湖鎮",
+      "lat": 24.46,
+      "lon": 118.37,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 9,
+      "county": "桃園市",
+      "locality": "桃園市大園區",
+      "lat": 25.07,
+      "lon": 121.2,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 9,
+      "county": "桃園市",
+      "locality": "桃園市大園區",
+      "lat": 25.08,
+      "lon": 121.19,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 9,
+      "county": "臺北市",
+      "locality": "台北市士林區",
+      "lat": 25.11,
+      "lon": 121.49,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 9,
+      "county": "新北市",
+      "locality": "新北市三重區",
+      "lat": 25.09,
+      "lon": 121.49,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 9,
+      "county": "臺南市",
+      "locality": "台南市新市區",
+      "lat": 23.08,
+      "lon": 120.28,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 9,
+      "county": "新北市",
+      "locality": "新北市板橋區",
+      "lat": 25.02,
+      "lon": 121.45,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 9,
+      "county": "臺北市",
+      "locality": "台北市北投區",
+      "lat": 25.12,
+      "lon": 121.47,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 10,
+      "county": "金門縣",
+      "locality": "金門國家公園",
+      "lat": 24.47,
+      "lon": 118.38,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "114年度金門國家公園重要物種監測計畫"
+    },
+    {
+      "month": 10,
+      "county": "金門縣",
+      "locality": "金門國家公園",
+      "lat": 24.42,
+      "lon": 118.22,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "114年度金門國家公園重要物種監測計畫"
+    },
+    {
+      "month": 10,
+      "county": "金門縣",
+      "locality": "CPA",
+      "lat": 24.47,
+      "lon": 118.38,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "疑義資料測試"
+    },
+    {
+      "month": 10,
+      "county": "金門縣",
+      "locality": "CPA",
+      "lat": 24.42,
+      "lon": 118.22,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "疑義資料測試"
+    },
+    {
+      "month": 10,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 25.12,
+      "lon": 121.52,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局水利工程處轄管濕地及滯洪池生態監測資料"
+    },
+    {
+      "month": 10,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 25.11,
+      "lon": 121.53,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局水利工程處轄管濕地及滯洪池生態監測資料"
+    },
+    {
+      "month": 10,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 25.11,
+      "lon": 121.53,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局水利工程處轄管濕地及滯洪池生態監測資料"
+    },
+    {
+      "month": 10,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 25.11,
+      "lon": 121.52,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局水利工程處轄管濕地及滯洪池生態監測資料"
+    },
+    {
+      "month": 10,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 25.11,
+      "lon": 121.52,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局水利工程處轄管濕地及滯洪池生態監測資料"
+    },
+    {
+      "month": 10,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 25.11,
+      "lon": 121.52,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局水利工程處轄管濕地及滯洪池生態監測資料"
+    },
+    {
+      "month": 10,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 25.1,
+      "lon": 121.52,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局水利工程處轄管濕地及滯洪池生態監測資料"
+    },
+    {
+      "month": 10,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 25.11,
+      "lon": 121.49,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局水利工程處轄管濕地及滯洪池生態監測資料"
+    },
+    {
+      "month": 10,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 25.11,
+      "lon": 121.47,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局水利工程處轄管濕地及滯洪池生態監測資料"
+    },
+    {
+      "month": 10,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 25.11,
+      "lon": 121.49,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局水利工程處轄管濕地及滯洪池生態監測資料"
+    },
+    {
+      "month": 10,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 25.11,
+      "lon": 121.49,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局水利工程處轄管濕地及滯洪池生態監測資料"
+    },
+    {
+      "month": 10,
+      "county": "臺北市",
+      "locality": "台北市文山區",
+      "lat": 24.98,
+      "lon": 121.57,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 10,
+      "county": "金門縣",
+      "locality": "金門縣金城鎮",
+      "lat": 24.42,
+      "lon": 118.31,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 10,
+      "county": "金門縣",
+      "locality": "金門縣金城鎮",
+      "lat": 24.42,
+      "lon": 118.31,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 10,
+      "county": "金門縣",
+      "locality": "金門縣金城鎮",
+      "lat": 24.43,
+      "lon": 118.3,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 10,
+      "county": "金門縣",
+      "locality": "金門縣金城鎮",
+      "lat": 24.43,
+      "lon": 118.3,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 10,
+      "county": "金門縣",
+      "locality": "金門縣金城鎮",
+      "lat": 24.42,
+      "lon": 118.3,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 10,
+      "county": "金門縣",
+      "locality": "金門縣金城鎮",
+      "lat": 24.42,
+      "lon": 118.3,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 10,
+      "county": "金門縣",
+      "locality": "金門縣金城鎮",
+      "lat": 24.42,
+      "lon": 118.31,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 10,
+      "county": "金門縣",
+      "locality": "金門縣金城鎮",
+      "lat": 24.42,
+      "lon": 118.31,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 10,
+      "county": "桃園市",
+      "locality": "桃園市大園區",
+      "lat": 25.08,
+      "lon": 121.19,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 10,
+      "county": "臺北市",
+      "locality": "台北市中正區",
+      "lat": 25.01,
+      "lon": 121.53,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 10,
+      "county": "金門縣",
+      "locality": "金門縣金沙鎮",
+      "lat": 24.46,
+      "lon": 118.4,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 10,
+      "county": "金門縣",
+      "locality": "金門縣金沙鎮",
+      "lat": 24.46,
+      "lon": 118.4,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 10,
+      "county": "金門縣",
+      "locality": "金門縣金沙鎮",
+      "lat": 24.46,
+      "lon": 118.4,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 10,
+      "county": "金門縣",
+      "locality": "金門縣金沙鎮",
+      "lat": 24.46,
+      "lon": 118.4,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 10,
+      "county": "臺北市",
+      "locality": "台北市北投區",
+      "lat": 25.13,
+      "lon": 121.49,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 10,
+      "county": "臺北市",
+      "locality": "台北市文山區",
+      "lat": 24.98,
+      "lon": 121.57,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 10,
+      "county": "新北市",
+      "locality": "新北市三重區",
+      "lat": 25.09,
+      "lon": 121.49,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 10,
+      "county": "臺北市",
+      "locality": "台北市北投區",
+      "lat": 25.12,
+      "lon": 121.47,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 10,
+      "county": "桃園市",
+      "locality": "桃園市大園區",
+      "lat": 25.07,
+      "lon": 121.2,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 10,
+      "county": "金門縣",
+      "locality": "金門縣金寧鄉",
+      "lat": 24.47,
+      "lon": 118.3,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 10,
+      "county": "金門縣",
+      "locality": "金門縣金寧鄉",
+      "lat": 24.47,
+      "lon": 118.3,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 10,
+      "county": "金門縣",
+      "locality": "金門縣金寧鄉",
+      "lat": 24.47,
+      "lon": 118.29,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 10,
+      "county": "金門縣",
+      "locality": "金門縣金寧鄉",
+      "lat": 24.47,
+      "lon": 118.29,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 10,
+      "county": "金門縣",
+      "locality": "金門縣金寧鄉",
+      "lat": 24.47,
+      "lon": 118.31,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 10,
+      "county": "金門縣",
+      "locality": "金門縣金寧鄉",
+      "lat": 24.47,
+      "lon": 118.31,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 10,
+      "county": "金門縣",
+      "locality": "金門縣金寧鄉",
+      "lat": 24.46,
+      "lon": 118.3,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 10,
+      "county": "金門縣",
+      "locality": "金門縣金寧鄉",
+      "lat": 24.46,
+      "lon": 118.3,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 10,
+      "county": "金門縣",
+      "locality": "金門縣金寧鄉",
+      "lat": 24.47,
+      "lon": 118.31,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 10,
+      "county": "金門縣",
+      "locality": "金門縣金寧鄉",
+      "lat": 24.47,
+      "lon": 118.31,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 10,
+      "county": "新竹縣",
+      "locality": "新竹縣竹東鎮",
+      "lat": 24.74,
+      "lon": 121.08,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 10,
+      "county": "金門縣",
+      "locality": "金門縣金沙鎮",
+      "lat": 24.45,
+      "lon": 118.45,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 10,
+      "county": "金門縣",
+      "locality": "金門縣金沙鎮",
+      "lat": 24.45,
+      "lon": 118.45,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 10,
+      "county": "金門縣",
+      "locality": "金門縣金沙鎮",
+      "lat": 24.47,
+      "lon": 118.45,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 10,
+      "county": "金門縣",
+      "locality": "金門縣金沙鎮",
+      "lat": 24.47,
+      "lon": 118.45,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 11,
+      "county": "金門縣",
+      "locality": "金門國家公園",
+      "lat": 24.47,
+      "lon": 118.38,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "114年度金門國家公園重要物種監測計畫"
+    },
+    {
+      "month": 11,
+      "county": "金門縣",
+      "locality": "CPA",
+      "lat": 24.47,
+      "lon": 118.38,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "疑義資料測試"
+    },
+    {
+      "month": 11,
+      "county": "金門縣",
+      "locality": "CPA",
+      "lat": 24.42,
+      "lon": 118.22,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "疑義資料測試"
+    },
+    {
+      "month": 11,
+      "county": "金門縣",
+      "locality": "金門國家公園",
+      "lat": 24.42,
+      "lon": 118.22,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "114年度金門國家公園重要物種監測計畫"
+    },
+    {
+      "month": 11,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 25.06,
+      "lon": 121.57,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局水利工程處轄管濕地及滯洪池生態監測資料"
+    },
+    {
+      "month": 11,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 24.99,
+      "lon": 121.58,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局水利工程處轄管濕地及滯洪池生態監測資料"
+    },
+    {
+      "month": 11,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 25.11,
+      "lon": 121.47,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局水利工程處轄管濕地及滯洪池生態監測資料"
+    },
+    {
+      "month": 11,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 25.11,
+      "lon": 121.49,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局水利工程處轄管濕地及滯洪池生態監測資料"
+    },
+    {
+      "month": 11,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 25.11,
+      "lon": 121.49,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局水利工程處轄管濕地及滯洪池生態監測資料"
+    },
+    {
+      "month": 11,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 25.11,
+      "lon": 121.49,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局水利工程處轄管濕地及滯洪池生態監測資料"
+    },
+    {
+      "month": 11,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 25.11,
+      "lon": 121.49,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局水利工程處轄管濕地及滯洪池生態監測資料"
+    },
+    {
+      "month": 11,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 25.11,
+      "lon": 121.49,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局水利工程處轄管濕地及滯洪池生態監測資料"
+    },
+    {
+      "month": 11,
+      "county": "金門縣",
+      "locality": null,
+      "lat": 24.42744292,
+      "lon": 118.4285908,
+      "generalization": null,
+      "datasetName": "台灣中油_油銷事業部巴陵、金門加油站監測(CPC_OM ecological survey 2023-2025)"
+    },
+    {
+      "month": 11,
+      "county": "新竹市",
+      "locality": "新竹市東區",
+      "lat": 24.79,
+      "lon": 121.01,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 11,
+      "county": "南投縣",
+      "locality": "南投縣埔里鎮",
+      "lat": 23.97,
+      "lon": 120.96,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 11,
+      "county": "金門縣",
+      "locality": "金門縣金寧鄉",
+      "lat": 24.46,
+      "lon": 118.3,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 11,
+      "county": "金門縣",
+      "locality": "金門縣金寧鄉",
+      "lat": 24.47,
+      "lon": 118.31,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 11,
+      "county": "金門縣",
+      "locality": "金門縣金寧鄉",
+      "lat": 24.47,
+      "lon": 118.29,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 11,
+      "county": "金門縣",
+      "locality": "金門縣金寧鄉",
+      "lat": 24.47,
+      "lon": 118.29,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 11,
+      "county": "金門縣",
+      "locality": "金門縣金寧鄉",
+      "lat": 24.47,
+      "lon": 118.31,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 11,
+      "county": "金門縣",
+      "locality": "金門縣金寧鄉",
+      "lat": 24.46,
+      "lon": 118.3,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 11,
+      "county": "臺北市",
+      "locality": "台北市北投區",
+      "lat": 25.12,
+      "lon": 121.47,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 11,
+      "county": "臺北市",
+      "locality": "台北市信義區",
+      "lat": 25.04,
+      "lon": 121.57,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 11,
+      "county": "臺北市",
+      "locality": "台北市北投區",
+      "lat": 25.12,
+      "lon": 121.47,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 11,
+      "county": "金門縣",
+      "locality": "金門縣金寧鄉",
+      "lat": 24.46,
+      "lon": 118.31,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 11,
+      "county": "金門縣",
+      "locality": "金門縣金寧鄉",
+      "lat": 24.46,
+      "lon": 118.31,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 11,
+      "county": "新北市",
+      "locality": "新北市三峽區",
+      "lat": 24.93,
+      "lon": 121.37,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 11,
+      "county": "臺北市",
+      "locality": "台北市北投區",
+      "lat": 25.12,
+      "lon": 121.47,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 11,
+      "county": "臺中市",
+      "locality": "台中市西屯區",
+      "lat": 24.18,
+      "lon": 120.62,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 11,
+      "county": "臺中市",
+      "locality": "台中市西屯區",
+      "lat": 24.18,
+      "lon": 120.62,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 11,
+      "county": "臺中市",
+      "locality": "台中市西屯區",
+      "lat": 24.18,
+      "lon": 120.62,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 11,
+      "county": "臺北市",
+      "locality": "台北市北投區",
+      "lat": 25.13,
+      "lon": 121.47,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 11,
+      "county": "新北市",
+      "locality": "新北市新莊區",
+      "lat": 25.02,
+      "lon": 121.42,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 11,
+      "county": "新北市",
+      "locality": "新北市金山區",
+      "lat": 25.23,
+      "lon": 121.63,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 11,
+      "county": "臺北市",
+      "locality": "台北市北投區",
+      "lat": 25.12,
+      "lon": 121.48,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 11,
+      "county": "臺北市",
+      "locality": "台北市北投區",
+      "lat": 25.12,
+      "lon": 121.48,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 11,
+      "county": "臺北市",
+      "locality": "台北市北投區",
+      "lat": 25.12,
+      "lon": 121.47,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 11,
+      "county": "臺北市",
+      "locality": "台北市北投區",
+      "lat": 25.12,
+      "lon": 121.47,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 11,
+      "county": "臺北市",
+      "locality": "台北市北投區",
+      "lat": 25.13,
+      "lon": 121.47,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 11,
+      "county": "臺北市",
+      "locality": "台北市北投區",
+      "lat": 25.11,
+      "lon": 121.47,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 11,
+      "county": "桃園市",
+      "locality": "桃園市桃園區",
+      "lat": 24.99,
+      "lon": 121.3,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 11,
+      "county": "臺北市",
+      "locality": "台北市北投區",
+      "lat": 25.12,
+      "lon": 121.48,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 11,
+      "county": "臺北市",
+      "locality": "台北市北投區",
+      "lat": 25.12,
+      "lon": 121.47,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 11,
+      "county": "臺北市",
+      "locality": "台北市北投區",
+      "lat": 25.12,
+      "lon": 121.47,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 11,
+      "county": "臺北市",
+      "locality": "台北市北投區",
+      "lat": 25.12,
+      "lon": 121.47,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 11,
+      "county": "臺中市",
+      "locality": "台中市西屯區",
+      "lat": 24.18,
+      "lon": 120.62,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 11,
+      "county": "臺北市",
+      "locality": "台北市北投區",
+      "lat": 25.12,
+      "lon": 121.47,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 11,
+      "county": "臺北市",
+      "locality": "台北市士林區",
+      "lat": 25.11,
+      "lon": 121.49,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 11,
+      "county": "臺北市",
+      "locality": "台北市北投區",
+      "lat": 25.12,
+      "lon": 121.47,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 11,
+      "county": "臺北市",
+      "locality": "台北市北投區",
+      "lat": 25.12,
+      "lon": 121.48,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 12,
+      "county": "金門縣",
+      "locality": "金門國家公園",
+      "lat": 24.47,
+      "lon": 118.38,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "114年度金門國家公園重要物種監測計畫"
+    },
+    {
+      "month": 12,
+      "county": "金門縣",
+      "locality": "金門國家公園",
+      "lat": 24.42,
+      "lon": 118.22,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "114年度金門國家公園重要物種監測計畫"
+    },
+    {
+      "month": 12,
+      "county": "金門縣",
+      "locality": "CPA",
+      "lat": 24.42,
+      "lon": 118.22,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "疑義資料測試"
+    },
+    {
+      "month": 12,
+      "county": "金門縣",
+      "locality": "CPA",
+      "lat": 24.47,
+      "lon": 118.38,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "疑義資料測試"
+    },
+    {
+      "month": 12,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 25.05,
+      "lon": 121.59,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局公園路燈工程管理處生態化公園及重要濕地生態監測資料"
+    },
+    {
+      "month": 12,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 25.11,
+      "lon": 121.49,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局水利工程處轄管濕地及滯洪池生態監測資料"
+    },
+    {
+      "month": 12,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 25.11,
+      "lon": 121.49,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局水利工程處轄管濕地及滯洪池生態監測資料"
+    },
+    {
+      "month": 12,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 25.11,
+      "lon": 121.49,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局水利工程處轄管濕地及滯洪池生態監測資料"
+    },
+    {
+      "month": 12,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 25.11,
+      "lon": 121.49,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局水利工程處轄管濕地及滯洪池生態監測資料"
+    },
+    {
+      "month": 12,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 25.11,
+      "lon": 121.49,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局水利工程處轄管濕地及滯洪池生態監測資料"
+    },
+    {
+      "month": 12,
+      "county": "臺北市",
+      "locality": null,
+      "lat": 25.06,
+      "lon": 121.57,
+      "generalization": null,
+      "datasetName": "臺北市政府工務局水利工程處轄管濕地及滯洪池生態監測資料"
+    },
+    {
+      "month": 12,
+      "county": "臺北市",
+      "locality": "Taipei",
+      "lat": 25.132557,
+      "lon": 121.491745,
+      "generalization": null,
+      "datasetName": "Observation.org, Nature data from around the World"
+    },
+    {
+      "month": 12,
+      "county": null,
+      "locality": "Timur Laut, Malaysia",
+      "lat": 5.4119166667,
+      "lon": 100.338945,
+      "generalization": null,
+      "datasetName": "iNaturalist Research-grade Observations"
+    },
+    {
+      "month": 12,
+      "county": "臺北市",
+      "locality": "台北市文山區",
+      "lat": 24.98,
+      "lon": 121.56,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 12,
+      "county": "金門縣",
+      "locality": "金門縣金城鎮",
+      "lat": 24.43,
+      "lon": 118.3,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 12,
+      "county": "金門縣",
+      "locality": "金門縣金城鎮",
+      "lat": 24.43,
+      "lon": 118.3,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 12,
+      "county": "金門縣",
+      "locality": "金門縣金城鎮",
+      "lat": 24.42,
+      "lon": 118.31,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 12,
+      "county": "金門縣",
+      "locality": "金門縣金城鎮",
+      "lat": 24.42,
+      "lon": 118.31,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 12,
+      "county": "金門縣",
+      "locality": "金門縣金城鎮",
+      "lat": 24.42,
+      "lon": 118.31,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 12,
+      "county": "金門縣",
+      "locality": "金門縣金城鎮",
+      "lat": 24.42,
+      "lon": 118.31,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 12,
+      "county": "金門縣",
+      "locality": "金門縣金城鎮",
+      "lat": 24.42,
+      "lon": 118.3,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 12,
+      "county": "金門縣",
+      "locality": "金門縣金城鎮",
+      "lat": 24.42,
+      "lon": 118.3,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 12,
+      "county": "南投縣",
+      "locality": "南投縣埔里鎮",
+      "lat": 23.97,
+      "lon": 120.95,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 12,
+      "county": "南投縣",
+      "locality": "南投縣埔里鎮",
+      "lat": 23.97,
+      "lon": 120.95,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 12,
+      "county": "臺北市",
+      "locality": "台北市文山區",
+      "lat": 24.99,
+      "lon": 121.57,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 12,
+      "county": "高雄市",
+      "locality": "高雄市茄萣區",
+      "lat": 22.88,
+      "lon": 120.19,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 12,
+      "county": "臺北市",
+      "locality": "台北市北投區",
+      "lat": 25.13,
+      "lon": 121.49,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 12,
+      "county": "金門縣",
+      "locality": "金門縣烈嶼鄉",
+      "lat": 24.42,
+      "lon": 118.22,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 12,
+      "county": "金門縣",
+      "locality": "金門縣金城鎮",
+      "lat": 24.42,
+      "lon": 118.3,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 12,
+      "county": "金門縣",
+      "locality": "金門縣金城鎮",
+      "lat": 24.42,
+      "lon": 118.3,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 12,
+      "county": "金門縣",
+      "locality": "金門縣金城鎮",
+      "lat": 24.42,
+      "lon": 118.3,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 12,
+      "county": "金門縣",
+      "locality": "金門縣金湖鎮",
+      "lat": 24.46,
+      "lon": 118.43,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 12,
+      "county": "金門縣",
+      "locality": "金門縣金寧鄉",
+      "lat": 24.47,
+      "lon": 118.31,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 12,
+      "county": "宜蘭縣",
+      "locality": "宜蘭縣宜蘭市",
+      "lat": 24.72,
+      "lon": 121.76,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 12,
+      "county": "金門縣",
+      "locality": "金門縣金城鎮",
+      "lat": 24.4,
+      "lon": 118.28,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 12,
+      "county": "金門縣",
+      "locality": "金門縣金寧鄉",
+      "lat": 24.43,
+      "lon": 118.35,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 12,
+      "county": "金門縣",
+      "locality": "金門縣金城鎮",
+      "lat": 24.4,
+      "lon": 118.29,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 12,
+      "county": "金門縣",
+      "locality": "金門縣金城鎮",
+      "lat": 24.4,
+      "lon": 118.29,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 12,
+      "county": "金門縣",
+      "locality": "金門縣金寧鄉",
+      "lat": 24.47,
+      "lon": 118.3,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 12,
+      "county": "金門縣",
+      "locality": "金門縣金寧鄉",
+      "lat": 24.47,
+      "lon": 118.3,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 12,
+      "county": "金門縣",
+      "locality": "金門縣金寧鄉",
+      "lat": 24.47,
+      "lon": 118.31,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 12,
+      "county": "金門縣",
+      "locality": "金門縣金寧鄉",
+      "lat": 24.47,
+      "lon": 118.31,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 12,
+      "county": "金門縣",
+      "locality": "金門縣金寧鄉",
+      "lat": 24.48,
+      "lon": 118.31,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 12,
+      "county": "金門縣",
+      "locality": "金門縣金寧鄉",
+      "lat": 24.48,
+      "lon": 118.31,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 12,
+      "county": "金門縣",
+      "locality": "金門縣金寧鄉",
+      "lat": 24.46,
+      "lon": 118.32,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 12,
+      "county": "金門縣",
+      "locality": "金門縣金寧鄉",
+      "lat": 24.46,
+      "lon": 118.32,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 12,
+      "county": "金門縣",
+      "locality": "金門縣金寧鄉",
+      "lat": 24.47,
+      "lon": 118.32,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 12,
+      "county": "金門縣",
+      "locality": "金門縣金寧鄉",
+      "lat": 24.47,
+      "lon": 118.32,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 12,
+      "county": "新北市",
+      "locality": "新北市樹林區",
+      "lat": 24.98,
+      "lon": 121.42,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    },
+    {
+      "month": 12,
+      "county": "新北市",
+      "locality": "新北市金山區",
+      "lat": 25.23,
+      "lon": 121.63,
+      "generalization": "公開座標由 TBIA 統一模糊化，取至小數點後 2 位",
+      "datasetName": "eBird Taiwan - 鳥類觀察資料集"
+    }
+  ]
+}
