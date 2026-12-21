@@ -190,7 +190,8 @@
       wikiContent.innerHTML = `<p class="text-slate-400 text-xs">載入 ${props.md_path} 中...</p>`;
 
       try {
-        const res = await fetch(encodeURI(`./${props.md_path}`));
+        const RAW_BASE = "https://raw.githubusercontent.com/tingohsu247/TAICA_Final/main/";
+        const res = await fetch(encodeURI(`${RAW_BASE}${props.md_path}`));
         if (!res.ok) throw new Error(`HTTP ${res.status}`);
         let md = await res.text();
 
